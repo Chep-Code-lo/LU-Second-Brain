@@ -88,7 +88,7 @@
     "globals": "^17.14.0",
     "jsdom": "^30.0.1",
     "madge": "^8.0.0",
-    "typescript": "~5.9.3",
+    "typescript": "~7.0.2",
     "typescript-eslint": "^8.72.2",
     "vite": "8.3.8",
     "vitest": "^4.1.12"
