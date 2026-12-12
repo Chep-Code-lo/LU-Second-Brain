@@ -1,0 +1,5 @@
+Atlas là một dự án minh họa. Bộ dựng bản nháp có tên là Prism.
+
+entity | project | Atlas | dự án minh họa | AtlasDemo
+entity | technology | Prism | bộ dựng bản nháp | PrismEngine
+edge | Atlas | DEPENDS_ON | Prism
