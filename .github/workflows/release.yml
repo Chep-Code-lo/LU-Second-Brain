@@ -336,7 +336,7 @@ jobs:
         # target/ and of target/release, keep build/, .fingerprint/ and deps/,
         # and inside those only what belongs to those packages.
         if: ${{ !(matrix.platform == 'windows-latest' && vars.SIGNPATH_SIGNING_POLICY_SLUG != '' && !inputs.dry_run) }}
-        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           # Must match LLAMA_BUILD_CACHE below, or Windows caches an empty
           # ./.llama-build while the real build sits in D:/lb — every run then
@@ -1496,7 +1496,7 @@ jobs:
       # companion libraries, so there is no resources/llama directory and no
       # ISA guard on this platform: the guard is about x86-64 dispatch.
       - name: Sidecar build cache
-        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .llama-build
           # The deployment target is part of the key: a cached binary built
