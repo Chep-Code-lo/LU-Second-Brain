@@ -899,7 +899,7 @@ jobs:
         # attaches to it and writes latest.json, and the one that is handed
         # the release's updater key. The dry run has built by then, in its own steps right after `npm ci`.
         if: ${{ !inputs.dry_run && (matrix.platform != 'windows-latest' || steps.signcfg.outputs.signpath != 'true') }}
-        uses: tauri-apps/tauri-action@51a9f1156b33df106d827c3a78f8f894946c5faa # v0.5.25
+        uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
@@ -1994,7 +1994,7 @@ jobs:
       # job only attaches to it.
       - name: Attach the verified Mac app to the release
         if: ${{ env.MAC_DRY_RUN != 'true' }}
-        uses: tauri-apps/tauri-action@51a9f1156b33df106d827c3a78f8f894946c5faa # v0.5.25
+        uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
