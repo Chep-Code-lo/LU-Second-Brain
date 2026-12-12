@@ -136,7 +136,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 20
@@ -263,7 +263,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # The tag, and only the tag. `target_commitish` is a BRANCH name, so
           # the old value built whatever master happened to point at when the
@@ -1441,7 +1441,7 @@ jobs:
           node -e 'const d=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));const want=process.argv[2].replace(/^v/,"");if(d.version!==want){console.error("::error::latest.json of "+process.argv[2]+" says version "+d.version);process.exit(1)}console.log("OK: latest.json is version "+d.version+" with "+Object.keys(d.platforms||{}).join(", "))' "$json" "$RELEASE_TAG"
 
       - name: Checkout repository
-        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # A release: the tag, and only the tag, same reasoning as in
           # build-tauri. A dry run: the commit the run was started on, since
@@ -2108,7 +2108,7 @@ jobs:
       RELEASE_TAG: ${{ github.event.release.tag_name || github.event.inputs.tag }}
       MAC_ONLY: ${{ inputs.mac_only && 'true' || 'false' }}
     steps:
-      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.release.tag_name || github.event.inputs.tag }}
           persist-credentials: false
@@ -2176,7 +2176,7 @@ jobs:
     if: ${{ always() && !inputs.mac_dry_run && !inputs.dry_run }}
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 20
