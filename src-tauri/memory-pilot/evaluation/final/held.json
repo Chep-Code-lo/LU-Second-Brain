@@ -1,0 +1,4387 @@
+{
+ "split": "held",
+ "records": [
+  {
+   "id": "unit0",
+   "title": "Saffron ZX-20",
+   "body": "The recorded voltage for Saffron ZX-20 is 12 V.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux0",
+   "title": "Saffron ZX-20",
+   "body": "Saffron ZX-20 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old0",
+   "title": "Saffron ZX-20",
+   "body": "Saffron ZX-20 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del0",
+   "title": "Saffron ZX-20X",
+   "body": "Saffron ZX-20X | voltage: 12 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit1",
+   "title": "Pebble ZX-20",
+   "body": "Pebble ZX-20 | nhiệt độ: -3 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux1",
+   "title": "Pebble ZX-20",
+   "body": "Pebble ZX-20 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit2",
+   "title": "Banyan ZX-20",
+   "body": "Banyan ZX-20 | capacity: 124 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux2",
+   "title": "Banyan ZX-20",
+   "body": "Banyan ZX-20 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit3",
+   "title": "Willow ZX-20",
+   "body": "Willow ZX-20 | lớp phủ: mờ.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux3",
+   "title": "Willow ZX-20",
+   "body": "Willow ZX-20 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf3k0",
+   "title": "Willow ZX-20X",
+   "body": "Willow ZX-20X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf3k1",
+   "title": "Willow ZX-20X",
+   "body": "Willow ZX-20X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit4",
+   "title": "Indigo ZX-20",
+   "body": "Indigo ZX-20 | status: disabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux4",
+   "title": "Indigo ZX-20",
+   "body": "Indigo ZX-20 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit5",
+   "title": "Quartz ZX-20",
+   "body": "Quartz ZX-20 | điện áp: 17 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux5",
+   "title": "Quartz ZX-20",
+   "body": "Quartz ZX-20 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old5",
+   "title": "Quartz ZX-20",
+   "body": "Quartz ZX-20 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del5",
+   "title": "Quartz ZX-20X",
+   "body": "Quartz ZX-20X | voltage: 17 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit6",
+   "title": "Cobalt ZX-20",
+   "body": "Cobalt ZX-20 | temperature: 2 °C.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux6",
+   "title": "Cobalt ZX-20",
+   "body": "Cobalt ZX-20 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit7",
+   "title": "Ochre ZX-20",
+   "body": "The recorded capacity for Ochre ZX-20 is 134 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux7",
+   "title": "Ochre ZX-20",
+   "body": "Ochre ZX-20 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit8",
+   "title": "Linden ZX-20",
+   "body": "Linden ZX-20 | finish: matte.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux8",
+   "title": "Linden ZX-20",
+   "body": "Linden ZX-20 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf8k0",
+   "title": "Linden ZX-20X",
+   "body": "Linden ZX-20X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf8k1",
+   "title": "Linden ZX-20X",
+   "body": "Linden ZX-20X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit9",
+   "title": "Sandal ZX-20",
+   "body": "Sandal ZX-20 | trạng thái: tắt.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux9",
+   "title": "Sandal ZX-20",
+   "body": "Sandal ZX-20 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit10",
+   "title": "Saffron ZX-21",
+   "body": "Saffron ZX-21 | voltage: 22 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux10",
+   "title": "Saffron ZX-21",
+   "body": "Saffron ZX-21 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old10",
+   "title": "Saffron ZX-21",
+   "body": "Saffron ZX-21 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del10",
+   "title": "Saffron ZX-21X",
+   "body": "Saffron ZX-21X | voltage: 22 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit11",
+   "title": "Pebble ZX-21",
+   "body": "Pebble ZX-21 | nhiệt độ: 7 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux11",
+   "title": "Pebble ZX-21",
+   "body": "Pebble ZX-21 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit12",
+   "title": "Banyan ZX-21",
+   "body": "Banyan ZX-21 | capacity: 144 ml.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux12",
+   "title": "Banyan ZX-21",
+   "body": "Banyan ZX-21 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit13",
+   "title": "Willow ZX-21",
+   "body": "Willow ZX-21 | lớp phủ: mờ.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux13",
+   "title": "Willow ZX-21",
+   "body": "Willow ZX-21 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf13k0",
+   "title": "Willow ZX-21X",
+   "body": "Willow ZX-21X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf13k1",
+   "title": "Willow ZX-21X",
+   "body": "Willow ZX-21X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit14",
+   "title": "Indigo ZX-21",
+   "body": "Indigo ZX-21 is not enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux14",
+   "title": "Indigo ZX-21",
+   "body": "Indigo ZX-21 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit15",
+   "title": "Quartz ZX-21",
+   "body": "Quartz ZX-21 | điện áp: 27 V.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux15",
+   "title": "Quartz ZX-21",
+   "body": "Quartz ZX-21 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old15",
+   "title": "Quartz ZX-21",
+   "body": "Quartz ZX-21 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del15",
+   "title": "Quartz ZX-21X",
+   "body": "Quartz ZX-21X | voltage: 27 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit16",
+   "title": "Cobalt ZX-21",
+   "body": "Cobalt ZX-21 | temperature: 12 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux16",
+   "title": "Cobalt ZX-21",
+   "body": "Cobalt ZX-21 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit17",
+   "title": "Ochre ZX-21",
+   "body": "Ochre ZX-21 | dung tích: 154 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux17",
+   "title": "Ochre ZX-21",
+   "body": "Ochre ZX-21 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit18",
+   "title": "Linden ZX-21",
+   "body": "Linden ZX-21 | finish: matte.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux18",
+   "title": "Linden ZX-21",
+   "body": "Linden ZX-21 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf18k0",
+   "title": "Linden ZX-21X",
+   "body": "Linden ZX-21X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf18k1",
+   "title": "Linden ZX-21X",
+   "body": "Linden ZX-21X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit19",
+   "title": "Sandal ZX-21",
+   "body": "Sandal ZX-21 | trạng thái: tắt.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux19",
+   "title": "Sandal ZX-21",
+   "body": "Sandal ZX-21 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit20",
+   "title": "Saffron ZX-22",
+   "body": "Saffron ZX-22 | voltage: 32 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux20",
+   "title": "Saffron ZX-22",
+   "body": "Saffron ZX-22 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old20",
+   "title": "Saffron ZX-22",
+   "body": "Saffron ZX-22 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del20",
+   "title": "Saffron ZX-22X",
+   "body": "Saffron ZX-22X | voltage: 32 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit21",
+   "title": "Pebble ZX-22",
+   "body": "The recorded temperature for Pebble ZX-22 is 17 °C.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux21",
+   "title": "Pebble ZX-22",
+   "body": "Pebble ZX-22 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit22",
+   "title": "Banyan ZX-22",
+   "body": "Banyan ZX-22 | capacity: 164 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux22",
+   "title": "Banyan ZX-22",
+   "body": "Banyan ZX-22 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit23",
+   "title": "Willow ZX-22",
+   "body": "Willow ZX-22 | lớp phủ: mờ.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux23",
+   "title": "Willow ZX-22",
+   "body": "Willow ZX-22 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf23k0",
+   "title": "Willow ZX-22X",
+   "body": "Willow ZX-22X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf23k1",
+   "title": "Willow ZX-22X",
+   "body": "Willow ZX-22X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit24",
+   "title": "Indigo ZX-22",
+   "body": "Indigo ZX-22 | status: disabled.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux24",
+   "title": "Indigo ZX-22",
+   "body": "Indigo ZX-22 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit25",
+   "title": "Quartz ZX-22",
+   "body": "Quartz ZX-22 | điện áp: 37 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux25",
+   "title": "Quartz ZX-22",
+   "body": "Quartz ZX-22 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old25",
+   "title": "Quartz ZX-22",
+   "body": "Quartz ZX-22 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del25",
+   "title": "Quartz ZX-22X",
+   "body": "Quartz ZX-22X | voltage: 37 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit26",
+   "title": "Cobalt ZX-22",
+   "body": "Cobalt ZX-22 | temperature: 22 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux26",
+   "title": "Cobalt ZX-22",
+   "body": "Cobalt ZX-22 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit27",
+   "title": "Ochre ZX-22",
+   "body": "Ochre ZX-22 | dung tích: 174 ml.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux27",
+   "title": "Ochre ZX-22",
+   "body": "Ochre ZX-22 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit28",
+   "title": "Linden ZX-22",
+   "body": "The recorded finish for Linden ZX-22 is matte.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux28",
+   "title": "Linden ZX-22",
+   "body": "Linden ZX-22 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf28k0",
+   "title": "Linden ZX-22X",
+   "body": "Linden ZX-22X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf28k1",
+   "title": "Linden ZX-22X",
+   "body": "Linden ZX-22X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit29",
+   "title": "Sandal ZX-22",
+   "body": "Sandal ZX-22 | trạng thái: tắt.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux29",
+   "title": "Sandal ZX-22",
+   "body": "Sandal ZX-22 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit30",
+   "title": "Saffron ZX-23",
+   "body": "Saffron ZX-23 | voltage: 42 V.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux30",
+   "title": "Saffron ZX-23",
+   "body": "Saffron ZX-23 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old30",
+   "title": "Saffron ZX-23",
+   "body": "Saffron ZX-23 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del30",
+   "title": "Saffron ZX-23X",
+   "body": "Saffron ZX-23X | voltage: 42 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit31",
+   "title": "Pebble ZX-23",
+   "body": "Pebble ZX-23 | nhiệt độ: 27 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux31",
+   "title": "Pebble ZX-23",
+   "body": "Pebble ZX-23 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit32",
+   "title": "Banyan ZX-23",
+   "body": "Banyan ZX-23 | capacity: 184 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux32",
+   "title": "Banyan ZX-23",
+   "body": "Banyan ZX-23 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit33",
+   "title": "Willow ZX-23",
+   "body": "Willow ZX-23 | lớp phủ: mờ.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux33",
+   "title": "Willow ZX-23",
+   "body": "Willow ZX-23 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf33k0",
+   "title": "Willow ZX-23X",
+   "body": "Willow ZX-23X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf33k1",
+   "title": "Willow ZX-23X",
+   "body": "Willow ZX-23X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit34",
+   "title": "Indigo ZX-23",
+   "body": "Indigo ZX-23 | status: disabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux34",
+   "title": "Indigo ZX-23",
+   "body": "Indigo ZX-23 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit35",
+   "title": "Quartz ZX-23",
+   "body": "The recorded voltage for Quartz ZX-23 is 47 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux35",
+   "title": "Quartz ZX-23",
+   "body": "Quartz ZX-23 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old35",
+   "title": "Quartz ZX-23",
+   "body": "Quartz ZX-23 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del35",
+   "title": "Quartz ZX-23X",
+   "body": "Quartz ZX-23X | voltage: 47 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit36",
+   "title": "Cobalt ZX-23",
+   "body": "Cobalt ZX-23 | temperature: 32 °C.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux36",
+   "title": "Cobalt ZX-23",
+   "body": "Cobalt ZX-23 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit37",
+   "title": "Ochre ZX-23",
+   "body": "Ochre ZX-23 | dung tích: 194 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux37",
+   "title": "Ochre ZX-23",
+   "body": "Ochre ZX-23 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit38",
+   "title": "Linden ZX-23",
+   "body": "Linden ZX-23 | finish: matte.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux38",
+   "title": "Linden ZX-23",
+   "body": "Linden ZX-23 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf38k0",
+   "title": "Linden ZX-23X",
+   "body": "Linden ZX-23X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf38k1",
+   "title": "Linden ZX-23X",
+   "body": "Linden ZX-23X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit39",
+   "title": "Sandal ZX-23",
+   "body": "Sandal ZX-23 | trạng thái: tắt.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux39",
+   "title": "Sandal ZX-23",
+   "body": "Sandal ZX-23 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit40",
+   "title": "Saffron ZX-24",
+   "body": "Saffron ZX-24 | voltage: 52 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux40",
+   "title": "Saffron ZX-24",
+   "body": "Saffron ZX-24 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old40",
+   "title": "Saffron ZX-24",
+   "body": "Saffron ZX-24 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del40",
+   "title": "Saffron ZX-24X",
+   "body": "Saffron ZX-24X | voltage: 52 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit41",
+   "title": "Pebble ZX-24",
+   "body": "Pebble ZX-24 | nhiệt độ: 37 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux41",
+   "title": "Pebble ZX-24",
+   "body": "Pebble ZX-24 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit42",
+   "title": "Banyan ZX-24",
+   "body": "The recorded capacity for Banyan ZX-24 is 204 ml.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux42",
+   "title": "Banyan ZX-24",
+   "body": "Banyan ZX-24 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit43",
+   "title": "Willow ZX-24",
+   "body": "Willow ZX-24 | lớp phủ: mờ.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux43",
+   "title": "Willow ZX-24",
+   "body": "Willow ZX-24 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf43k0",
+   "title": "Willow ZX-24X",
+   "body": "Willow ZX-24X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf43k1",
+   "title": "Willow ZX-24X",
+   "body": "Willow ZX-24X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit44",
+   "title": "Indigo ZX-24",
+   "body": "Indigo ZX-24 | status: disabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux44",
+   "title": "Indigo ZX-24",
+   "body": "Indigo ZX-24 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit45",
+   "title": "Quartz ZX-24",
+   "body": "Quartz ZX-24 | điện áp: 57 V.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux45",
+   "title": "Quartz ZX-24",
+   "body": "Quartz ZX-24 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old45",
+   "title": "Quartz ZX-24",
+   "body": "Quartz ZX-24 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del45",
+   "title": "Quartz ZX-24X",
+   "body": "Quartz ZX-24X | voltage: 57 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit46",
+   "title": "Cobalt ZX-24",
+   "body": "Cobalt ZX-24 | temperature: 42 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux46",
+   "title": "Cobalt ZX-24",
+   "body": "Cobalt ZX-24 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit47",
+   "title": "Ochre ZX-24",
+   "body": "Ochre ZX-24 | dung tích: 214 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux47",
+   "title": "Ochre ZX-24",
+   "body": "Ochre ZX-24 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit48",
+   "title": "Linden ZX-24",
+   "body": "Linden ZX-24 | finish: matte.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux48",
+   "title": "Linden ZX-24",
+   "body": "Linden ZX-24 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf48k0",
+   "title": "Linden ZX-24X",
+   "body": "Linden ZX-24X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf48k1",
+   "title": "Linden ZX-24X",
+   "body": "Linden ZX-24X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit49",
+   "title": "Sandal ZX-24",
+   "body": "Sandal ZX-24 is not enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux49",
+   "title": "Sandal ZX-24",
+   "body": "Sandal ZX-24 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  }
+ ],
+ "queries": [
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-20?",
+   "relevant": [
+    "unit0"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Saffron ZX-20 có điện áp nào?",
+   "relevant": [
+    "unit0"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Saffron ZX-20?",
+   "relevant": [
+    "unit0"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-20",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "dien ap cua Saffron ZX-20 la gi?",
+   "relevant": [
+    "unit0"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Saffron ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-20",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which temperature is recorded for Pebble ZX-20?",
+   "relevant": [
+    "unit1"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Pebble ZX-20 có nhiệt độ nào?",
+   "relevant": [
+    "unit1"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Pebble ZX-20?",
+   "relevant": [
+    "unit1"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-20",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "nhiet do cua Pebble ZX-20 la gi?",
+   "relevant": [
+    "unit1"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Pebble ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-20",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Pebble ZX-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-20?",
+   "relevant": [
+    "unit2"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Banyan ZX-20 có dung tích nào?",
+   "relevant": [
+    "unit2"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Banyan ZX-20?",
+   "relevant": [
+    "unit2"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-20",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the capacity specified on the card for Banyan ZX-20?",
+   "relevant": [
+    "unit2"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Banyan ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-20",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-20 or Banyan ZX-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which finish is recorded for Willow ZX-20?",
+   "relevant": [
+    "unit3"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Willow ZX-20 có lớp phủ nào?",
+   "relevant": [
+    "unit3"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Willow ZX-20?",
+   "relevant": [
+    "unit3"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-20",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "lop phu cua Willow ZX-20 la gi?",
+   "relevant": [
+    "unit3"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-20",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-20?",
+   "relevant": [
+    "unit4"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Indigo ZX-20 có trạng thái nào?",
+   "relevant": [
+    "unit4"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Indigo ZX-20?",
+   "relevant": [
+    "unit4"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-20",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "trang thai cua Indigo ZX-20 la gi?",
+   "relevant": [
+    "unit4"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Indigo ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-20",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-20 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which voltage is recorded for Quartz ZX-20?",
+   "relevant": [
+    "unit5"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Quartz ZX-20 có điện áp nào?",
+   "relevant": [
+    "unit5"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Quartz ZX-20?",
+   "relevant": [
+    "unit5"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-20",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dien ap cua Quartz ZX-20 la gi?",
+   "relevant": [
+    "unit5"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Quartz ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-20",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Quartz ZX-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-20?",
+   "relevant": [
+    "unit6"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cobalt ZX-20 có nhiệt độ nào?",
+   "relevant": [
+    "unit6"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Cobalt ZX-20?",
+   "relevant": [
+    "unit6"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-20",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the temperature specified on the card for Cobalt ZX-20?",
+   "relevant": [
+    "unit6"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Cobalt ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-20",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which capacity is recorded for Ochre ZX-20?",
+   "relevant": [
+    "unit7"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Ochre ZX-20 có dung tích nào?",
+   "relevant": [
+    "unit7"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Ochre ZX-20?",
+   "relevant": [
+    "unit7"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-20",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dung tich cua Ochre ZX-20 la gi?",
+   "relevant": [
+    "unit7"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Ochre ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-20",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Ochre ZX-20 or Ochre ZX-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Linden ZX-20?",
+   "relevant": [
+    "unit8"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Linden ZX-20 có lớp phủ nào?",
+   "relevant": [
+    "unit8"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Linden ZX-20?",
+   "relevant": [
+    "unit8"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-20",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "lop phu cua Linden ZX-20 la gi?",
+   "relevant": [
+    "unit8"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-20",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-20",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which status is recorded for Sandal ZX-20?",
+   "relevant": [
+    "unit9"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-20",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Sandal ZX-20 có trạng thái nào?",
+   "relevant": [
+    "unit9"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-20",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Sandal ZX-20?",
+   "relevant": [
+    "unit9"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-20",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "trang thai cua Sandal ZX-20 la gi?",
+   "relevant": [
+    "unit9"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-20",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Sandal ZX-20?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-20",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Sandal ZX-20 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-21?",
+   "relevant": [
+    "unit10"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Saffron ZX-21 có điện áp nào?",
+   "relevant": [
+    "unit10"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Saffron ZX-21?",
+   "relevant": [
+    "unit10"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-21",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the voltage specified on the card for Saffron ZX-21?",
+   "relevant": [
+    "unit10"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Saffron ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-21",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which temperature is recorded for Pebble ZX-21?",
+   "relevant": [
+    "unit11"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Pebble ZX-21 có nhiệt độ nào?",
+   "relevant": [
+    "unit11"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Pebble ZX-21?",
+   "relevant": [
+    "unit11"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-21",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "nhiet do cua Pebble ZX-21 la gi?",
+   "relevant": [
+    "unit11"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Pebble ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-21",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Pebble ZX-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-21?",
+   "relevant": [
+    "unit12"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Banyan ZX-21 có dung tích nào?",
+   "relevant": [
+    "unit12"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Banyan ZX-21?",
+   "relevant": [
+    "unit12"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-21",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "dung tich cua Banyan ZX-21 la gi?",
+   "relevant": [
+    "unit12"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Banyan ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-21",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-21 or Banyan ZX-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which finish is recorded for Willow ZX-21?",
+   "relevant": [
+    "unit13"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Willow ZX-21 có lớp phủ nào?",
+   "relevant": [
+    "unit13"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Willow ZX-21?",
+   "relevant": [
+    "unit13"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-21",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "lop phu cua Willow ZX-21 la gi?",
+   "relevant": [
+    "unit13"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-21",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-21?",
+   "relevant": [
+    "unit14"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Indigo ZX-21 có trạng thái nào?",
+   "relevant": [
+    "unit14"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Indigo ZX-21?",
+   "relevant": [
+    "unit14"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-21",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the status specified on the card for Indigo ZX-21?",
+   "relevant": [
+    "unit14"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Indigo ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-21",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-21 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which voltage is recorded for Quartz ZX-21?",
+   "relevant": [
+    "unit15"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Quartz ZX-21 có điện áp nào?",
+   "relevant": [
+    "unit15"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Quartz ZX-21?",
+   "relevant": [
+    "unit15"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-21",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dien ap cua Quartz ZX-21 la gi?",
+   "relevant": [
+    "unit15"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Quartz ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-21",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Quartz ZX-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-21?",
+   "relevant": [
+    "unit16"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cobalt ZX-21 có nhiệt độ nào?",
+   "relevant": [
+    "unit16"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Cobalt ZX-21?",
+   "relevant": [
+    "unit16"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-21",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "nhiet do cua Cobalt ZX-21 la gi?",
+   "relevant": [
+    "unit16"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Cobalt ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-21",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which capacity is recorded for Ochre ZX-21?",
+   "relevant": [
+    "unit17"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Ochre ZX-21 có dung tích nào?",
+   "relevant": [
+    "unit17"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Ochre ZX-21?",
+   "relevant": [
+    "unit17"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-21",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dung tich cua Ochre ZX-21 la gi?",
+   "relevant": [
+    "unit17"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Ochre ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-21",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Ochre ZX-21 or Ochre ZX-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Linden ZX-21?",
+   "relevant": [
+    "unit18"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Linden ZX-21 có lớp phủ nào?",
+   "relevant": [
+    "unit18"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Linden ZX-21?",
+   "relevant": [
+    "unit18"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-21",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the finish specified on the card for Linden ZX-21?",
+   "relevant": [
+    "unit18"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-21",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-21",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which status is recorded for Sandal ZX-21?",
+   "relevant": [
+    "unit19"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-21",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Sandal ZX-21 có trạng thái nào?",
+   "relevant": [
+    "unit19"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-21",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Sandal ZX-21?",
+   "relevant": [
+    "unit19"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-21",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "trang thai cua Sandal ZX-21 la gi?",
+   "relevant": [
+    "unit19"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-21",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Sandal ZX-21?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-21",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Sandal ZX-21 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-22?",
+   "relevant": [
+    "unit20"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Saffron ZX-22 có điện áp nào?",
+   "relevant": [
+    "unit20"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Saffron ZX-22?",
+   "relevant": [
+    "unit20"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-22",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "dien ap cua Saffron ZX-22 la gi?",
+   "relevant": [
+    "unit20"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Saffron ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-22",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which temperature is recorded for Pebble ZX-22?",
+   "relevant": [
+    "unit21"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Pebble ZX-22 có nhiệt độ nào?",
+   "relevant": [
+    "unit21"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Pebble ZX-22?",
+   "relevant": [
+    "unit21"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-22",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "nhiet do cua Pebble ZX-22 la gi?",
+   "relevant": [
+    "unit21"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Pebble ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-22",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Pebble ZX-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-22?",
+   "relevant": [
+    "unit22"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Banyan ZX-22 có dung tích nào?",
+   "relevant": [
+    "unit22"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Banyan ZX-22?",
+   "relevant": [
+    "unit22"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-22",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the capacity specified on the card for Banyan ZX-22?",
+   "relevant": [
+    "unit22"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Banyan ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-22",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-22 or Banyan ZX-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which finish is recorded for Willow ZX-22?",
+   "relevant": [
+    "unit23"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Willow ZX-22 có lớp phủ nào?",
+   "relevant": [
+    "unit23"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Willow ZX-22?",
+   "relevant": [
+    "unit23"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-22",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "lop phu cua Willow ZX-22 la gi?",
+   "relevant": [
+    "unit23"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-22",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-22?",
+   "relevant": [
+    "unit24"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Indigo ZX-22 có trạng thái nào?",
+   "relevant": [
+    "unit24"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Indigo ZX-22?",
+   "relevant": [
+    "unit24"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-22",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "trang thai cua Indigo ZX-22 la gi?",
+   "relevant": [
+    "unit24"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Indigo ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-22",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-22 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which voltage is recorded for Quartz ZX-22?",
+   "relevant": [
+    "unit25"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Quartz ZX-22 có điện áp nào?",
+   "relevant": [
+    "unit25"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Quartz ZX-22?",
+   "relevant": [
+    "unit25"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-22",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dien ap cua Quartz ZX-22 la gi?",
+   "relevant": [
+    "unit25"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Quartz ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-22",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Quartz ZX-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-22?",
+   "relevant": [
+    "unit26"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cobalt ZX-22 có nhiệt độ nào?",
+   "relevant": [
+    "unit26"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Cobalt ZX-22?",
+   "relevant": [
+    "unit26"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-22",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the temperature specified on the card for Cobalt ZX-22?",
+   "relevant": [
+    "unit26"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Cobalt ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-22",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which capacity is recorded for Ochre ZX-22?",
+   "relevant": [
+    "unit27"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Ochre ZX-22 có dung tích nào?",
+   "relevant": [
+    "unit27"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Ochre ZX-22?",
+   "relevant": [
+    "unit27"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-22",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dung tich cua Ochre ZX-22 la gi?",
+   "relevant": [
+    "unit27"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Ochre ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-22",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Ochre ZX-22 or Ochre ZX-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Linden ZX-22?",
+   "relevant": [
+    "unit28"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Linden ZX-22 có lớp phủ nào?",
+   "relevant": [
+    "unit28"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Linden ZX-22?",
+   "relevant": [
+    "unit28"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-22",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "lop phu cua Linden ZX-22 la gi?",
+   "relevant": [
+    "unit28"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-22",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-22",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which status is recorded for Sandal ZX-22?",
+   "relevant": [
+    "unit29"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-22",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Sandal ZX-22 có trạng thái nào?",
+   "relevant": [
+    "unit29"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-22",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Sandal ZX-22?",
+   "relevant": [
+    "unit29"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-22",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "trang thai cua Sandal ZX-22 la gi?",
+   "relevant": [
+    "unit29"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-22",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Sandal ZX-22?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-22",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Sandal ZX-22 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-23?",
+   "relevant": [
+    "unit30"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Saffron ZX-23 có điện áp nào?",
+   "relevant": [
+    "unit30"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Saffron ZX-23?",
+   "relevant": [
+    "unit30"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-23",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the voltage specified on the card for Saffron ZX-23?",
+   "relevant": [
+    "unit30"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Saffron ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-23",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-23X?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which temperature is recorded for Pebble ZX-23?",
+   "relevant": [
+    "unit31"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Pebble ZX-23 có nhiệt độ nào?",
+   "relevant": [
+    "unit31"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Pebble ZX-23?",
+   "relevant": [
+    "unit31"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-23",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "nhiet do cua Pebble ZX-23 la gi?",
+   "relevant": [
+    "unit31"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Pebble ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-23",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Pebble ZX-23X?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-23?",
+   "relevant": [
+    "unit32"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Banyan ZX-23 có dung tích nào?",
+   "relevant": [
+    "unit32"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Banyan ZX-23?",
+   "relevant": [
+    "unit32"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-23",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "dung tich cua Banyan ZX-23 la gi?",
+   "relevant": [
+    "unit32"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Banyan ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-23",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-23 or Banyan ZX-23X?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which finish is recorded for Willow ZX-23?",
+   "relevant": [
+    "unit33"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Willow ZX-23 có lớp phủ nào?",
+   "relevant": [
+    "unit33"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Willow ZX-23?",
+   "relevant": [
+    "unit33"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-23",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "lop phu cua Willow ZX-23 la gi?",
+   "relevant": [
+    "unit33"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-23",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-23X?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-23?",
+   "relevant": [
+    "unit34"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Indigo ZX-23 có trạng thái nào?",
+   "relevant": [
+    "unit34"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Indigo ZX-23?",
+   "relevant": [
+    "unit34"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-23",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the status specified on the card for Indigo ZX-23?",
+   "relevant": [
+    "unit34"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Indigo ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-23",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-23 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which voltage is recorded for Quartz ZX-23?",
+   "relevant": [
+    "unit35"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Quartz ZX-23 có điện áp nào?",
+   "relevant": [
+    "unit35"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Quartz ZX-23?",
+   "relevant": [
+    "unit35"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-23",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dien ap cua Quartz ZX-23 la gi?",
+   "relevant": [
+    "unit35"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Quartz ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-23",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Quartz ZX-23X?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-23?",
+   "relevant": [
+    "unit36"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cobalt ZX-23 có nhiệt độ nào?",
+   "relevant": [
+    "unit36"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Cobalt ZX-23?",
+   "relevant": [
+    "unit36"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-23",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "nhiet do cua Cobalt ZX-23 la gi?",
+   "relevant": [
+    "unit36"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Cobalt ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-23",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-23X?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which capacity is recorded for Ochre ZX-23?",
+   "relevant": [
+    "unit37"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Ochre ZX-23 có dung tích nào?",
+   "relevant": [
+    "unit37"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Ochre ZX-23?",
+   "relevant": [
+    "unit37"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-23",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dung tich cua Ochre ZX-23 la gi?",
+   "relevant": [
+    "unit37"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Ochre ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-23",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Ochre ZX-23 or Ochre ZX-23X?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Linden ZX-23?",
+   "relevant": [
+    "unit38"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Linden ZX-23 có lớp phủ nào?",
+   "relevant": [
+    "unit38"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Linden ZX-23?",
+   "relevant": [
+    "unit38"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-23",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the finish specified on the card for Linden ZX-23?",
+   "relevant": [
+    "unit38"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-23",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-23X?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-23",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which status is recorded for Sandal ZX-23?",
+   "relevant": [
+    "unit39"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-23",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Sandal ZX-23 có trạng thái nào?",
+   "relevant": [
+    "unit39"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-23",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Sandal ZX-23?",
+   "relevant": [
+    "unit39"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-23",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "trang thai cua Sandal ZX-23 la gi?",
+   "relevant": [
+    "unit39"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-23",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Sandal ZX-23?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-23",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Sandal ZX-23 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-24?",
+   "relevant": [
+    "unit40"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Saffron ZX-24 có điện áp nào?",
+   "relevant": [
+    "unit40"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Saffron ZX-24?",
+   "relevant": [
+    "unit40"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-24",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "dien ap cua Saffron ZX-24 la gi?",
+   "relevant": [
+    "unit40"
+   ]
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Saffron ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Saffron",
+   "entity": "Saffron ZX-24",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Saffron ZX-24X?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which temperature is recorded for Pebble ZX-24?",
+   "relevant": [
+    "unit41"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Pebble ZX-24 có nhiệt độ nào?",
+   "relevant": [
+    "unit41"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Pebble ZX-24?",
+   "relevant": [
+    "unit41"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-24",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "nhiet do cua Pebble ZX-24 la gi?",
+   "relevant": [
+    "unit41"
+   ]
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Pebble ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Pebble",
+   "entity": "Pebble ZX-24",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Pebble ZX-24X?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-24?",
+   "relevant": [
+    "unit42"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Banyan ZX-24 có dung tích nào?",
+   "relevant": [
+    "unit42"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Banyan ZX-24?",
+   "relevant": [
+    "unit42"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-24",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the capacity specified on the card for Banyan ZX-24?",
+   "relevant": [
+    "unit42"
+   ]
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Banyan ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Banyan",
+   "entity": "Banyan ZX-24",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Banyan ZX-24 or Banyan ZX-24X?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which finish is recorded for Willow ZX-24?",
+   "relevant": [
+    "unit43"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Willow ZX-24 có lớp phủ nào?",
+   "relevant": [
+    "unit43"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Willow ZX-24?",
+   "relevant": [
+    "unit43"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-24",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "lop phu cua Willow ZX-24 la gi?",
+   "relevant": [
+    "unit43"
+   ]
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Willow",
+   "entity": "Willow ZX-24",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Willow ZX-24X?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-24?",
+   "relevant": [
+    "unit44"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Indigo ZX-24 có trạng thái nào?",
+   "relevant": [
+    "unit44"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Indigo ZX-24?",
+   "relevant": [
+    "unit44"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-24",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "trang thai cua Indigo ZX-24 la gi?",
+   "relevant": [
+    "unit44"
+   ]
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Indigo ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Indigo",
+   "entity": "Indigo ZX-24",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Indigo ZX-24 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which voltage is recorded for Quartz ZX-24?",
+   "relevant": [
+    "unit45"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Quartz ZX-24 có điện áp nào?",
+   "relevant": [
+    "unit45"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the điện áp of Quartz ZX-24?",
+   "relevant": [
+    "unit45"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-24",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dien ap cua Quartz ZX-24 la gi?",
+   "relevant": [
+    "unit45"
+   ]
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Quartz ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Quartz",
+   "entity": "Quartz ZX-24",
+   "paraphrase": "held-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Quartz ZX-24X?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-24?",
+   "relevant": [
+    "unit46"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cobalt ZX-24 có nhiệt độ nào?",
+   "relevant": [
+    "unit46"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the nhiệt độ of Cobalt ZX-24?",
+   "relevant": [
+    "unit46"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-24",
+   "paraphrase": "held-paraphrase",
+   "kind": "paraphrase",
+   "language": "en",
+   "cross": false,
+   "text": "How is the temperature specified on the card for Cobalt ZX-24?",
+   "relevant": [
+    "unit46"
+   ]
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Cobalt ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Cobalt",
+   "entity": "Cobalt ZX-24",
+   "paraphrase": "held-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Cobalt ZX-24X?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which capacity is recorded for Ochre ZX-24?",
+   "relevant": [
+    "unit47"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Ochre ZX-24 có dung tích nào?",
+   "relevant": [
+    "unit47"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the dung tích of Ochre ZX-24?",
+   "relevant": [
+    "unit47"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-24",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "dung tich cua Ochre ZX-24 la gi?",
+   "relevant": [
+    "unit47"
+   ]
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Ochre ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Ochre",
+   "entity": "Ochre ZX-24",
+   "paraphrase": "held-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "Which capacity is recorded for Ochre ZX-24 or Ochre ZX-24X?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "Which finish is recorded for Linden ZX-24?",
+   "relevant": [
+    "unit48"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Linden ZX-24 có lớp phủ nào?",
+   "relevant": [
+    "unit48"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the lớp phủ of Linden ZX-24?",
+   "relevant": [
+    "unit48"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-24",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "lop phu cua Linden ZX-24 la gi?",
+   "relevant": [
+    "unit48"
+   ]
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Linden",
+   "entity": "Linden ZX-24",
+   "paraphrase": "held-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "Which voltage is recorded for Linden ZX-24X?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-24",
+   "paraphrase": "held-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "Which status is recorded for Sandal ZX-24?",
+   "relevant": [
+    "unit49"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-24",
+   "paraphrase": "held-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Sandal ZX-24 có trạng thái nào?",
+   "relevant": [
+    "unit49"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-24",
+   "paraphrase": "held-mixed",
+   "kind": "mixed",
+   "language": "mixed",
+   "cross": true,
+   "text": "What is the trạng thái of Sandal ZX-24?",
+   "relevant": [
+    "unit49"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-24",
+   "paraphrase": "held-unaccented",
+   "kind": "unaccented",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "trang thai cua Sandal ZX-24 la gi?",
+   "relevant": [
+    "unit49"
+   ]
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-24",
+   "paraphrase": "held-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "Which temperature is recorded for Sandal ZX-24?",
+   "relevant": []
+  },
+  {
+   "family": "Sandal",
+   "entity": "Sandal ZX-24",
+   "paraphrase": "held-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "Which status is recorded for Sandal ZX-24 during a power outage?",
+   "relevant": []
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LU Cloud: uncensored models, limits and what a plan costs</title>
+  <meta name="description" content="LU Cloud hosts uncensored chat, images and video. What the No Filter mark means, what the daily Flash allowance covers, and what a plan or pack costs.">
+  <meta property="og:title" content="LU Cloud: uncensored models, limits and what a plan costs">
+  <meta property="og:description" content="LU Cloud hosts uncensored chat, images and video. What the No Filter mark means, what the daily Flash allowance covers, and what a plan or pack costs.">
+  <meta property="og:url" content="https://locallyuncensored.com/cloud/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Locally Uncensored">
+  <meta property="og:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LU Cloud: uncensored models, limits and what a plan costs">
+  <meta name="twitter:description" content="LU Cloud hosts uncensored chat, images and video. What the No Filter mark means, what the Flash allowance covers, and what a plan costs.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+  <link rel="canonical" href="https://locallyuncensored.com/cloud/">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/assets/lu.css">
+</head>
+<body>
+<main class="container lu-doc">
+  <nav aria-label="Breadcrumb"><a href="/">Locally Uncensored</a> / Cloud</nav>
+  <article>
+    <div class="post-meta"><span class="post-tag">Cloud</span><time datetime="2026-10-05">October 5, 2026</time></div>
+    <h1>Use hosted models without buying a GPU</h1>
+    <p>LU brings local and hosted models into the same desktop app. Use your own hardware for local work, or sign in to LU Cloud for the hosted catalog. Cloud is also available in the browser. Read the differences and limits below before choosing a credit pack or plan. <a href="/uncensored-ai/">What uncensored AI means</a> in each place is set out on its own page.</p>
+    <p><a class="cta-btn" href="/pricing/">See what it costs</a></p>
+
+    <h2>What cloud can do</h2>
+    <ul>
+      <li>Uncensored text. The catalogue holds <span data-catalog-count="40">40</span> chat models. <span data-unfiltered-count="13">13</span> of the <span data-measured-count="36">36</span> cloud chat models we measured answer in full without refusing, and only those carry the No Filter mark. Ten more chat models are listed as a group of their own, marked Uncensored. That group is in beta: the models are new, and how they hold up when many people use them at once is not measured yet. Their makers release them to answer without refusing, and LU Cloud serves them as published and never swaps one for another model. They were not part of the measurement behind the No Filter mark. We measured on 2026-09-10 and again, over three rounds, on 2026-10-05, so you do not have to guess. The model that joined after the run carries no mark until it is measured. We add no content filter of our own to text.</li>
+      <li>Uncensored image and video, once you turn your own filter off. Seventeen image-to-video endpoints and eight image models run without a built-in content restriction, six of each in the Create Studio. Every one of these video endpoints takes an image as its input: generate the still first, then hand it over with one click.</li>
+      <li>Chat and coding with the models in the hosted picker. For example, <span data-model-id="openai/gpt-oss-120b">gpt-oss 120B</span> is a Flash chat option, while <span data-model-id="Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo">Qwen3 Coder 480B</span> is a coding-focused option.</li>
+      <li>Image and video generation with the modes shown for each model. Editing and input support depend on the selected model, not on a blanket promise that every model supports every tool.</li>
+      <li>Model access through the app or an API key. API-key usage draws credits, including on Flash models.</li>
+    </ul>
+    <p>See the <a href="https://lu-labs.ai/pricing?src=luc">current model table and calculator</a> for provider-stated context, quantization where known, image input, tool transport and reasoning controls. A provider's context specification is not a guarantee that every request can use its full native context.</p>
+
+    <h2>What cloud does not promise</h2>
+    <ul>
+      <li><strong>Not local privacy.</strong> Hosted requests leave your machine and use external inference providers. Account or billing location does not establish the inference region.</li>
+      <li><strong>Not a free plan.</strong> The unmetered Flash path needs an active paid plan. Accounts without an active plan keep paying credits for Flash like for any other model.</li>
+      <li><strong>Not unfiltered by default.</strong> Media generation follows your account's content policy. The default setting refuses some prompts; you can turn the filter off yourself in the account settings. Text models are not filtered by us at all.</li>
+      <li><strong>Never, at any setting.</strong> Material involving minors is refused on every request, and you may not upload a photograph of a real, identifiable person without their consent. No setting moves either line.</li>
+      <li><strong>Not every local checkpoint.</strong> Cloud uses a curated catalog. A model installed on your computer does not automatically become available on our hosted infrastructure.</li>
+      <li><strong>Not guaranteed answers or throughput.</strong> Models can make mistakes or refuse requests. Request limits, available capacity and credit balances still apply.</li>
+    </ul>
+
+    <h2>Flash chat: a daily allowance, with visible limits</h2>
+    <p>Flash-badged models are unmetered on an active paid plan, inside the apps, up to a published daily ceiling of <span data-flash-limit="500000">500,000 combined input and output tokens per account per day</span>. Only one free request can run at a time. A second simultaneous free request gets a clear busy message, not a silent charge.</p>
+    <p>What the ceiling means in practice: 500,000 tokens is a long working day of chat, every day, and it resets at 00:00 UTC. It exists so the word unmetered stays true instead of becoming a fair-use paragraph nobody reads. The service reserves a request's token budget before it runs. If the budget cannot fit in the remaining allowance, or the daily allowance has been used, the request follows the normal credit path with a visible notice. Missing final usage can retain the reservation. This is not unlimited API access.</p>
+
+    <h2>Choose a pack or a plan after checking the calculator</h2>
+    <p>Credit packs start at <span data-pack-id="pack-15" data-eur-cents="1500" data-credits="450000">EUR 15 for 450,000 credits</span>, with no subscription. Pack credits do not expire. Subscription allowances follow the plan's billing rules. Input tokens, reasoning and media settings affect how much work a balance buys.</p>
+    <p><strong>On a plan, the same EUR 15 pack gives 710,000 credits or more, because every pack uses your plan's rate.</strong></p>
+    <p><a class="cta-btn" href="https://lu-labs.ai/pricing?tab=credits&amp;src=luc">Check packs and estimated usage</a></p>
+    <p>Prefer a plan? <a href="https://lu-labs.ai/checkout/start?plan=hosted&amp;src=luc">Review the Hosted checkout</a>. Review the current <a href="https://lu-labs.ai/terms">terms</a> and <a href="https://lu-labs.ai/privacy">privacy policy</a> before purchasing or submitting sensitive information.</p>
+
+    <h2>Prefer your own hardware?</h2>
+    <p>The desktop app supports local backends on Windows and Linux. Since version 3.0.6 there is also a build for Apple Silicon Macs. On an Intel Mac the hosted studio in the browser is the route. Hardware, model format and backend compatibility determine what runs. Local inference does not make optional cloud features or integrations offline.</p>
+    <p><a href="/guide/">Read the local setup guide</a> or <a href="https://github.com/PurpleDoubleD/locally-uncensored/releases">check the available desktop downloads</a>. <a href="/uncensored-ai/">What uncensored AI means, local and online</a> covers the word itself on both sides.</p>
+  </article>
+
+
+
+<!-- LU-CLOUD-FACTS:START -->
+<section><h2>Current Hosted offer</h2><p>Hosted includes 11 Flash models; Pro and Max include 12. In app sessions they cost no credits, up to a daily limit per account. GLM 5.3 Flash uses credits on Hosted and joins the daily allowance on Pro and Max. API keys always use credits.</p><p>EUR 19/month, 900,000 shared monthly credits: up to 900 Neta Lumina Uncensored images or 90 five-second LTX 2.3 Uncensored clips. Every output spends the same wallet.</p><p>Each maximum spends the entire shared monthly wallet on one model. These are alternatives, not separate allowances. Input-image generation, character training, LoRA routes and additional operations cost extra. Uncensored video uses an input image and five-second clips. Failed jobs and changing catalog prices can affect results.</p><p><a href="/uncensored-ai-image-generator-online/">Image models and exact quantities</a> · <a href="/uncensored-ai-video-generator-online/">Video models and exact quantities</a> · <a href="/vs/venice/">Venice comparison</a> · <a href="/cloud-facts.json">Current facts JSON</a></p></section>
+<!-- LU-CLOUD-FACTS:END -->
+</main>
+<footer><div class="footer-row footer-meta"><a href="/">Locally Uncensored</a><span>Local and cloud AI, with the limits stated.</span></div><div class="footer-row footer-links"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/impressum/">Impressum</a></div></footer>
+</body>
+</html>

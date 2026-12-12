@@ -1,0 +1,24 @@
+{
+  "productName": "LU Phase 8C Candidate",
+  "identifier": "dev.lu.phase8c.candidate",
+  "build": {
+    "beforeBuildCommand": "powershell -NoProfile -Command \"$env:LU_PRODUCT_PROFILE='MANUAL_FIRST_C'; npm run build\""
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "LU Phase 8C Candidate",
+        "width": 1280,
+        "height": 800,
+        "resizable": true,
+        "fullscreen": false,
+        "visible": false,
+        "decorations": false,
+        "transparent": true,
+        "dragDropEnabled": false,
+        "backgroundThrottling": "disabled"
+      }
+    ]
+  }
+}

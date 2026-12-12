@@ -1,0 +1,32 @@
+[package]
+name = "lu-memory-pilot"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[features]
+default = []
+encrypted-storage = []
+phase8c-synthetic-profile = []
+benchmark-fixture = []
+model-evaluation = []
+pilot-ipc = ["dep:tauri", "dep:socket2"]
+mock-ipc = ["pilot-ipc", "tauri/test"]
+desktop-pilot = ["pilot-ipc", "tauri/wry", "tauri/custom-protocol"]
+
+[[bin]]
+name = "lu-memory-desktop-pilot"
+path = "src/desktop.rs"
+required-features = ["desktop-pilot"]
+
+[dependencies]
+socket2 = {version="=0.6.3", optional=true}
+serde = {version="=1.0.228",features=["derive"]}
+serde_json="=1.0.149"
+sha2="=0.10.9"
+regex="=1.12.3"
+uuid={version="=1.23.0",features=["v4"]}
+tauri={version="=2.10.3", optional=true, default-features=false}
+
+[build-dependencies]
+tauri-build="=2.5.6"

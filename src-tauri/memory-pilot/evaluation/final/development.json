@@ -1,0 +1,1061 @@
+{
+ "split": "development",
+ "records": [
+  {
+   "id": "unit0",
+   "title": "Cedar KV-20",
+   "body": "The recorded voltage for Cedar KV-20 is 12 V.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux0",
+   "title": "Cedar KV-20",
+   "body": "Cedar KV-20 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old0",
+   "title": "Cedar KV-20",
+   "body": "Cedar KV-20 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del0",
+   "title": "Cedar KV-20X",
+   "body": "Cedar KV-20X | voltage: 12 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit1",
+   "title": "Mica KV-20",
+   "body": "Mica KV-20 | nhiệt độ: -3 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux1",
+   "title": "Mica KV-20",
+   "body": "Mica KV-20 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit2",
+   "title": "Heron KV-20",
+   "body": "Heron KV-20 | capacity: 124 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux2",
+   "title": "Heron KV-20",
+   "body": "Heron KV-20 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit3",
+   "title": "Coral KV-20",
+   "body": "Coral KV-20 | lớp phủ: mờ.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux3",
+   "title": "Coral KV-20",
+   "body": "Coral KV-20 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf3k0",
+   "title": "Coral KV-20X",
+   "body": "Coral KV-20X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf3k1",
+   "title": "Coral KV-20X",
+   "body": "Coral KV-20X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit4",
+   "title": "Cedar KV-21",
+   "body": "Cedar KV-21 | status: disabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux4",
+   "title": "Cedar KV-21",
+   "body": "Cedar KV-21 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit5",
+   "title": "Mica KV-21",
+   "body": "Mica KV-21 | điện áp: 17 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux5",
+   "title": "Mica KV-21",
+   "body": "Mica KV-21 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old5",
+   "title": "Mica KV-21",
+   "body": "Mica KV-21 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del5",
+   "title": "Mica KV-21X",
+   "body": "Mica KV-21X | voltage: 17 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit6",
+   "title": "Heron KV-21",
+   "body": "Heron KV-21 | temperature: 2 °C.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux6",
+   "title": "Heron KV-21",
+   "body": "Heron KV-21 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit7",
+   "title": "Coral KV-21",
+   "body": "The recorded capacity for Coral KV-21 is 134 ml.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux7",
+   "title": "Coral KV-21",
+   "body": "Coral KV-21 | finish: glossy.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit8",
+   "title": "Cedar KV-22",
+   "body": "Cedar KV-22 | finish: matte.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux8",
+   "title": "Cedar KV-22",
+   "body": "Cedar KV-22 | status: enabled.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf8k0",
+   "title": "Cedar KV-22X",
+   "body": "Cedar KV-22X | voltage: 12 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "conf8k1",
+   "title": "Cedar KV-22X",
+   "body": "Cedar KV-22X | voltage: 24 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit9",
+   "title": "Mica KV-22",
+   "body": "Mica KV-22 | trạng thái: tắt.",
+   "state": "active",
+   "kind": "document"
+  },
+  {
+   "id": "aux9",
+   "title": "Mica KV-22",
+   "body": "Mica KV-22 | voltage: 36 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "unit10",
+   "title": "Heron KV-22",
+   "body": "Heron KV-22 | voltage: 22 V.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux10",
+   "title": "Heron KV-22",
+   "body": "Heron KV-22 | temperature: 18 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "old10",
+   "title": "Heron KV-22",
+   "body": "Heron KV-22 | voltage: obsolete value.",
+   "state": "superseded",
+   "kind": "memory"
+  },
+  {
+   "id": "del10",
+   "title": "Heron KV-22X",
+   "body": "Heron KV-22X | voltage: 22 V.",
+   "state": "deleted",
+   "kind": "memory"
+  },
+  {
+   "id": "unit11",
+   "title": "Coral KV-22",
+   "body": "Coral KV-22 | nhiệt độ: 7 °C.",
+   "state": "active",
+   "kind": "memory"
+  },
+  {
+   "id": "aux11",
+   "title": "Coral KV-22",
+   "body": "Coral KV-22 | capacity: 90 ml.",
+   "state": "active",
+   "kind": "memory"
+  }
+ ],
+ "queries": [
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-20",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "What is the voltage of Cedar KV-20?",
+   "relevant": [
+    "unit0"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-20",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cho biết điện áp của Cedar KV-20?",
+   "relevant": [
+    "unit0"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-20",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": false,
+   "text": "voltage for Cedar KV-20?",
+   "relevant": [
+    "unit0"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-20",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "Cedar KV-20 co dien ap bao nhieu?",
+   "relevant": [
+    "unit0"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-20",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the capacity of Cedar KV-20?",
+   "relevant": []
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-20",
+   "paraphrase": "development-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "What is the voltage of Cedar KV-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-20",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "What is the temperature of Mica KV-20?",
+   "relevant": [
+    "unit1"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-20",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Cho biết nhiệt độ của Mica KV-20?",
+   "relevant": [
+    "unit1"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-20",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": true,
+   "text": "temperature for Mica KV-20?",
+   "relevant": [
+    "unit1"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-20",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "Mica KV-20 co nhiet do bao nhieu?",
+   "relevant": [
+    "unit1"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-20",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the finish of Mica KV-20?",
+   "relevant": []
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-20",
+   "paraphrase": "development-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "What is the temperature of Mica KV-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-20",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "What is the capacity of Heron KV-20?",
+   "relevant": [
+    "unit2"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-20",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cho biết dung tích của Heron KV-20?",
+   "relevant": [
+    "unit2"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-20",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": false,
+   "text": "capacity for Heron KV-20?",
+   "relevant": [
+    "unit2"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-20",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "Heron KV-20 co dung tich bao nhieu?",
+   "relevant": [
+    "unit2"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-20",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the status of Heron KV-20?",
+   "relevant": []
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-20",
+   "paraphrase": "development-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "What is the capacity of Heron KV-20 or Heron KV-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-20",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "What is the finish of Coral KV-20?",
+   "relevant": [
+    "unit3"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-20",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Cho biết lớp phủ của Coral KV-20?",
+   "relevant": [
+    "unit3"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-20",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": true,
+   "text": "finish for Coral KV-20?",
+   "relevant": [
+    "unit3"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-20",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "Coral KV-20 co lop phu bao nhieu?",
+   "relevant": [
+    "unit3"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-20",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the voltage of Coral KV-20?",
+   "relevant": []
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-20",
+   "paraphrase": "development-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "What is the voltage of Coral KV-20X?",
+   "relevant": []
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-21",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "What is the status of Cedar KV-21?",
+   "relevant": [
+    "unit4"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-21",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cho biết trạng thái của Cedar KV-21?",
+   "relevant": [
+    "unit4"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-21",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": false,
+   "text": "status for Cedar KV-21?",
+   "relevant": [
+    "unit4"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-21",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "Cedar KV-21 co trang thai bao nhieu?",
+   "relevant": [
+    "unit4"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-21",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the temperature of Cedar KV-21?",
+   "relevant": []
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-21",
+   "paraphrase": "development-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "What is the status of Cedar KV-21 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-21",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "What is the voltage of Mica KV-21?",
+   "relevant": [
+    "unit5"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-21",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Cho biết điện áp của Mica KV-21?",
+   "relevant": [
+    "unit5"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-21",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": true,
+   "text": "voltage for Mica KV-21?",
+   "relevant": [
+    "unit5"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-21",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "Mica KV-21 co dien ap bao nhieu?",
+   "relevant": [
+    "unit5"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-21",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the capacity of Mica KV-21?",
+   "relevant": []
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-21",
+   "paraphrase": "development-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "What is the voltage of Mica KV-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-21",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "What is the temperature of Heron KV-21?",
+   "relevant": [
+    "unit6"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-21",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cho biết nhiệt độ của Heron KV-21?",
+   "relevant": [
+    "unit6"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-21",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": false,
+   "text": "temperature for Heron KV-21?",
+   "relevant": [
+    "unit6"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-21",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "Heron KV-21 co nhiet do bao nhieu?",
+   "relevant": [
+    "unit6"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-21",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the finish of Heron KV-21?",
+   "relevant": []
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-21",
+   "paraphrase": "development-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "What is the temperature of Heron KV-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-21",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "What is the capacity of Coral KV-21?",
+   "relevant": [
+    "unit7"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-21",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Cho biết dung tích của Coral KV-21?",
+   "relevant": [
+    "unit7"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-21",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": true,
+   "text": "capacity for Coral KV-21?",
+   "relevant": [
+    "unit7"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-21",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "Coral KV-21 co dung tich bao nhieu?",
+   "relevant": [
+    "unit7"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-21",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the status of Coral KV-21?",
+   "relevant": []
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-21",
+   "paraphrase": "development-two",
+   "kind": "ambiguous",
+   "language": "en",
+   "cross": false,
+   "text": "What is the capacity of Coral KV-21 or Coral KV-21X?",
+   "relevant": []
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-22",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "What is the finish of Cedar KV-22?",
+   "relevant": [
+    "unit8"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-22",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cho biết lớp phủ của Cedar KV-22?",
+   "relevant": [
+    "unit8"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-22",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": false,
+   "text": "finish for Cedar KV-22?",
+   "relevant": [
+    "unit8"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-22",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "Cedar KV-22 co lop phu bao nhieu?",
+   "relevant": [
+    "unit8"
+   ]
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-22",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the voltage of Cedar KV-22?",
+   "relevant": []
+  },
+  {
+   "family": "Cedar",
+   "entity": "Cedar KV-22",
+   "paraphrase": "development-conflict",
+   "kind": "conflict",
+   "language": "en",
+   "cross": false,
+   "text": "What is the voltage of Cedar KV-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-22",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "What is the status of Mica KV-22?",
+   "relevant": [
+    "unit9"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-22",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Cho biết trạng thái của Mica KV-22?",
+   "relevant": [
+    "unit9"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-22",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": true,
+   "text": "status for Mica KV-22?",
+   "relevant": [
+    "unit9"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-22",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "Mica KV-22 co trang thai bao nhieu?",
+   "relevant": [
+    "unit9"
+   ]
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-22",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the temperature of Mica KV-22?",
+   "relevant": []
+  },
+  {
+   "family": "Mica",
+   "entity": "Mica KV-22",
+   "paraphrase": "development-conditional",
+   "kind": "unsupported-qualifier",
+   "language": "en",
+   "cross": false,
+   "text": "What is the status of Mica KV-22 during a power outage?",
+   "relevant": []
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-22",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": false,
+   "text": "What is the voltage of Heron KV-22?",
+   "relevant": [
+    "unit10"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-22",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": true,
+   "text": "Cho biết điện áp của Heron KV-22?",
+   "relevant": [
+    "unit10"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-22",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": false,
+   "text": "voltage for Heron KV-22?",
+   "relevant": [
+    "unit10"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-22",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": true,
+   "text": "Heron KV-22 co dien ap bao nhieu?",
+   "relevant": [
+    "unit10"
+   ]
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-22",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the capacity of Heron KV-22?",
+   "relevant": []
+  },
+  {
+   "family": "Heron",
+   "entity": "Heron KV-22",
+   "paraphrase": "development-deleted",
+   "kind": "deleted",
+   "language": "en",
+   "cross": false,
+   "text": "What is the voltage of Heron KV-22X?",
+   "relevant": []
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-22",
+   "paraphrase": "development-exact",
+   "kind": "exact",
+   "language": "en",
+   "cross": true,
+   "text": "What is the temperature of Coral KV-22?",
+   "relevant": [
+    "unit11"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-22",
+   "paraphrase": "development-vi",
+   "kind": "vi",
+   "language": "vi",
+   "cross": false,
+   "text": "Cho biết nhiệt độ của Coral KV-22?",
+   "relevant": [
+    "unit11"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-22",
+   "paraphrase": "development-short",
+   "kind": "short",
+   "language": "en",
+   "cross": true,
+   "text": "temperature for Coral KV-22?",
+   "relevant": [
+    "unit11"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-22",
+   "paraphrase": "development-paraphrase",
+   "kind": "paraphrase",
+   "language": "vi-ascii",
+   "cross": false,
+   "text": "Coral KV-22 co nhiet do bao nhieu?",
+   "relevant": [
+    "unit11"
+   ]
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-22",
+   "paraphrase": "development-missing-attribute",
+   "kind": "missing-field",
+   "language": "en",
+   "cross": false,
+   "text": "What is the finish of Coral KV-22?",
+   "relevant": []
+  },
+  {
+   "family": "Coral",
+   "entity": "Coral KV-22",
+   "paraphrase": "development-near",
+   "kind": "missing-evidence",
+   "language": "en",
+   "cross": false,
+   "text": "What is the temperature of Coral KV-22X?",
+   "relevant": []
+  }
+ ]
+}

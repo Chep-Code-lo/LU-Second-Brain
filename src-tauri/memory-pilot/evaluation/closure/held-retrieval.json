@@ -1,0 +1,3214 @@
+{
+ "records": [
+  {
+   "id": "r00",
+   "title": "Marlin",
+   "body": "Marlin (HT310): the oven temperature is 184 °C.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r00x",
+   "title": "Marlin Annex",
+   "body": "Marlin Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r01",
+   "title": "Wren",
+   "body": "Wren (HT311): chu kỳ lấy mẫu là 13 seconds.",
+   "kind": "document",
+   "state": "active",
+   "lang": "vi"
+  },
+  {
+   "id": "r01x",
+   "title": "Wren Annex",
+   "body": "Wren Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r02",
+   "title": "Petal",
+   "body": "Petal (HT312): the file format is Parquet.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r02x",
+   "title": "Petal Annex",
+   "body": "Petal Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r03",
+   "title": "Comet",
+   "body": "Comet (HT313): the maximum load is 48 kg.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r03x",
+   "title": "Comet Annex",
+   "body": "Comet Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r04",
+   "title": "Mica",
+   "body": "Mica (HT314): địa điểm họp là the atrium.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "vi"
+  },
+  {
+   "id": "r04x",
+   "title": "Mica Annex",
+   "body": "Mica Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r05",
+   "title": "Plover",
+   "body": "Plover (HT315): the retention period is 27 days.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r05x",
+   "title": "Plover Annex",
+   "body": "Plover Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r06",
+   "title": "Cobalt",
+   "body": "Cobalt (HT316): the checksum algorithm is CRC32C.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r06x",
+   "title": "Cobalt Annex",
+   "body": "Cobalt Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r07",
+   "title": "Kestrel",
+   "body": "Kestrel (HT317): chiều dài tuyến là 17 km.",
+   "kind": "document",
+   "state": "active",
+   "lang": "vi"
+  },
+  {
+   "id": "r07x",
+   "title": "Kestrel Annex",
+   "body": "Kestrel Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r08",
+   "title": "Quartz",
+   "body": "Quartz (HT318): the release date is 12 April.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r08x",
+   "title": "Quartz Annex",
+   "body": "Quartz Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r09",
+   "title": "Larch",
+   "body": "Larch (HT319): the buffer capacity is 192 KiB.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r09x",
+   "title": "Larch Annex",
+   "body": "Larch Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r10",
+   "title": "Flint",
+   "body": "Flint (HT320): tần suất sao lưu là once per fortnight.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "vi"
+  },
+  {
+   "id": "r10x",
+   "title": "Flint Annex",
+   "body": "Flint Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r11",
+   "title": "Heron",
+   "body": "Heron (HT321): the sensor voltage is 3.3 V.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r11x",
+   "title": "Heron Annex",
+   "body": "Heron Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r12",
+   "title": "Beryl",
+   "body": "Beryl (HT322): the interface speed is 2400 baud.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r12x",
+   "title": "Beryl Annex",
+   "body": "Beryl Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r13",
+   "title": "Sorrel",
+   "body": "Sorrel (HT323): màu nhãn là amber.",
+   "kind": "document",
+   "state": "active",
+   "lang": "vi"
+  },
+  {
+   "id": "r13x",
+   "title": "Sorrel Annex",
+   "body": "Sorrel Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r14",
+   "title": "Otter",
+   "body": "Otter (HT324): the paper width is 176 mm.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r14x",
+   "title": "Otter Annex",
+   "body": "Otter Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r15",
+   "title": "Pumice",
+   "body": "Pumice (HT325): the retry limit is four retries.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r15x",
+   "title": "Pumice Annex",
+   "body": "Pumice Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r16",
+   "title": "Gannet",
+   "body": "Gannet (HT326): bộ máy lưu trữ là DuckDB.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "vi"
+  },
+  {
+   "id": "r16x",
+   "title": "Gannet Annex",
+   "body": "Gannet Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r17",
+   "title": "Mallow",
+   "body": "Mallow (HT327): the access method is a brass badge.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r17x",
+   "title": "Mallow Annex",
+   "body": "Mallow Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r18",
+   "title": "Ibis",
+   "body": "Ibis (HT328): the lens aperture is f/8.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r18x",
+   "title": "Ibis Annex",
+   "body": "Ibis Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r19",
+   "title": "Hazel",
+   "body": "Hazel (HT329): giờ đóng cửa là 18:40.",
+   "kind": "document",
+   "state": "active",
+   "lang": "vi"
+  },
+  {
+   "id": "r19x",
+   "title": "Hazel Annex",
+   "body": "Hazel Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "polarity",
+   "title": "Cirrus valve",
+   "body": "The Cirrus valve does not accept steam. It accepts air only.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "revised",
+   "title": "Vireo sheet",
+   "body": "Correction: Vireo sheets are now 33 mm wide, replacing the 30 mm width.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "foreign",
+   "title": "foreign",
+   "kind": "memory",
+   "lang": "en",
+   "state": "foreign",
+   "body": "Marlin has an alternative oven temperature in an unreleased notebook."
+  },
+  {
+   "id": "private",
+   "title": "private",
+   "kind": "memory",
+   "lang": "en",
+   "state": "private",
+   "body": "Wren has an alternative sampling interval in an unreleased notebook."
+  },
+  {
+   "id": "deleted",
+   "title": "deleted",
+   "kind": "memory",
+   "lang": "en",
+   "state": "deleted",
+   "body": "Petal has an alternative file format in an unreleased notebook."
+  },
+  {
+   "id": "superseded",
+   "title": "superseded",
+   "kind": "memory",
+   "lang": "en",
+   "state": "superseded",
+   "body": "Comet has an alternative maximum load in an unreleased notebook."
+  }
+ ],
+ "queries": [
+  {
+   "text": "How hot should the kiln run for Marlin?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": false
+  },
+  {
+   "text": "Lò nung cần nóng đến mức nào ở Marlin?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": true
+  },
+  {
+   "text": "Marlin: oven temperature?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": false
+  },
+  {
+   "text": "Cho biết nhiệt độ lò của Marlin.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": true
+  },
+  {
+   "text": "lo nung can nong den muc nao tai marlin?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết oven temperature của Marlin.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": false
+  },
+  {
+   "text": "HT310 — oven temperature?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": false
+  },
+  {
+   "text": "nhiệt độ lò (HT310)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": true
+  },
+  {
+   "text": "For the Marlin specification, find the oven temperature.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": false
+  },
+  {
+   "text": "marlin quy dinh nhiet do lo nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Marlin",
+   "cross": true
+  },
+  {
+   "text": "What is the maximum load for Marlin?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Marlin",
+   "cross": false
+  },
+  {
+   "text": "Marlin Annex: oven temperature?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Marlin",
+   "cross": false
+  },
+  {
+   "text": "HT3109 nhiệt độ lò?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Marlin",
+   "cross": true
+  },
+  {
+   "text": "Marlin do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Marlin",
+   "cross": true
+  },
+  {
+   "text": "oven temperature of Marlin or Marlin Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Marlin",
+   "cross": false
+  },
+  {
+   "text": "How long between sensor readings for Wren?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": true
+  },
+  {
+   "text": "Hai lần đo cách nhau bao lâu ở Wren?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": false
+  },
+  {
+   "text": "Wren: sampling interval?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": true
+  },
+  {
+   "text": "Cho biết chu kỳ lấy mẫu của Wren.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": false
+  },
+  {
+   "text": "hai lan do cach nhau bao lau tai wren?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": false
+  },
+  {
+   "text": "Cho mình biết sampling interval của Wren.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": false
+  },
+  {
+   "text": "HT311 — sampling interval?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": true
+  },
+  {
+   "text": "chu kỳ lấy mẫu (HT311)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": false
+  },
+  {
+   "text": "For the Wren specification, find the sampling interval.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": true
+  },
+  {
+   "text": "wren quy dinh chu ky lay mau nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Wren",
+   "cross": false
+  },
+  {
+   "text": "What is the meeting location for Wren?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Wren",
+   "cross": true
+  },
+  {
+   "text": "Wren Annex: sampling interval?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Wren",
+   "cross": true
+  },
+  {
+   "text": "HT3119 chu kỳ lấy mẫu?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Wren",
+   "cross": false
+  },
+  {
+   "text": "Wren do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Wren",
+   "cross": false
+  },
+  {
+   "text": "sampling interval of Wren or Wren Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Wren",
+   "cross": false
+  },
+  {
+   "text": "Which serialization is used for export for Petal?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": false
+  },
+  {
+   "text": "Xuất dữ liệu theo kiểu gì ở Petal?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": true
+  },
+  {
+   "text": "Petal: file format?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": false
+  },
+  {
+   "text": "Cho biết định dạng tệp của Petal.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": true
+  },
+  {
+   "text": "xuat du lieu theo kieu gi tai petal?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết file format của Petal.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": false
+  },
+  {
+   "text": "HT312 — file format?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": false
+  },
+  {
+   "text": "định dạng tệp (HT312)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": true
+  },
+  {
+   "text": "For the Petal specification, find the file format.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": false
+  },
+  {
+   "text": "petal quy dinh dinh dang tep nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Petal",
+   "cross": true
+  },
+  {
+   "text": "What is the retention period for Petal?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Petal",
+   "cross": false
+  },
+  {
+   "text": "Petal Annex: file format?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Petal",
+   "cross": false
+  },
+  {
+   "text": "HT3129 định dạng tệp?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Petal",
+   "cross": true
+  },
+  {
+   "text": "Petal do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Petal",
+   "cross": true
+  },
+  {
+   "text": "file format of Petal or Petal Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Petal",
+   "cross": false
+  },
+  {
+   "text": "How much weight can the trolley carry for Comet?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": false
+  },
+  {
+   "text": "Xe chịu được bao nhiêu cân ở Comet?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": true
+  },
+  {
+   "text": "Comet: maximum load?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": false
+  },
+  {
+   "text": "Cho biết tải trọng tối đa của Comet.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": true
+  },
+  {
+   "text": "xe chiu duoc bao nhieu can tai comet?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết maximum load của Comet.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": false
+  },
+  {
+   "text": "HT313 — maximum load?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": false
+  },
+  {
+   "text": "tải trọng tối đa (HT313)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": true
+  },
+  {
+   "text": "For the Comet specification, find the maximum load.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": false
+  },
+  {
+   "text": "comet quy dinh tai trong toi da nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Comet",
+   "cross": true
+  },
+  {
+   "text": "What is the checksum algorithm for Comet?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Comet",
+   "cross": false
+  },
+  {
+   "text": "Comet Annex: maximum load?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Comet",
+   "cross": false
+  },
+  {
+   "text": "HT3139 tải trọng tối đa?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Comet",
+   "cross": true
+  },
+  {
+   "text": "Comet do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Comet",
+   "cross": true
+  },
+  {
+   "text": "maximum load of Comet or Comet Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Comet",
+   "cross": false
+  },
+  {
+   "text": "Where do the coordinators meet for Mica?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": true
+  },
+  {
+   "text": "Nhóm điều phối gặp nhau ở đâu ở Mica?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": false
+  },
+  {
+   "text": "Mica: meeting location?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": true
+  },
+  {
+   "text": "Cho biết địa điểm họp của Mica.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": false
+  },
+  {
+   "text": "nhom dieu phoi gap nhau o dau tai mica?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": false
+  },
+  {
+   "text": "Cho mình biết meeting location của Mica.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": false
+  },
+  {
+   "text": "HT314 — meeting location?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": true
+  },
+  {
+   "text": "địa điểm họp (HT314)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": false
+  },
+  {
+   "text": "For the Mica specification, find the meeting location.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": true
+  },
+  {
+   "text": "mica quy dinh dia diem hop nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Mica",
+   "cross": false
+  },
+  {
+   "text": "What is the route distance for Mica?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Mica",
+   "cross": true
+  },
+  {
+   "text": "Mica Annex: meeting location?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Mica",
+   "cross": true
+  },
+  {
+   "text": "HT3149 địa điểm họp?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Mica",
+   "cross": false
+  },
+  {
+   "text": "Mica do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Mica",
+   "cross": false
+  },
+  {
+   "text": "meeting location of Mica or Mica Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Mica",
+   "cross": false
+  },
+  {
+   "text": "How long are archived scans kept for Plover?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": false
+  },
+  {
+   "text": "Bản quét được giữ lại trong bao lâu ở Plover?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": true
+  },
+  {
+   "text": "Plover: retention period?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": false
+  },
+  {
+   "text": "Cho biết thời hạn lưu trữ của Plover.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": true
+  },
+  {
+   "text": "ban quet duoc giu lai trong bao lau tai plover?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết retention period của Plover.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": false
+  },
+  {
+   "text": "HT315 — retention period?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": false
+  },
+  {
+   "text": "thời hạn lưu trữ (HT315)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": true
+  },
+  {
+   "text": "For the Plover specification, find the retention period.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": false
+  },
+  {
+   "text": "plover quy dinh thoi han luu tru nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Plover",
+   "cross": true
+  },
+  {
+   "text": "What is the release date for Plover?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Plover",
+   "cross": false
+  },
+  {
+   "text": "Plover Annex: retention period?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Plover",
+   "cross": false
+  },
+  {
+   "text": "HT3159 thời hạn lưu trữ?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Plover",
+   "cross": true
+  },
+  {
+   "text": "Plover do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Plover",
+   "cross": true
+  },
+  {
+   "text": "retention period of Plover or Plover Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Plover",
+   "cross": false
+  },
+  {
+   "text": "How are damaged packets detected for Cobalt?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": false
+  },
+  {
+   "text": "Phát hiện gói hỏng bằng hàm nào ở Cobalt?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": true
+  },
+  {
+   "text": "Cobalt: checksum algorithm?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": false
+  },
+  {
+   "text": "Cho biết thuật toán kiểm tra toàn vẹn của Cobalt.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": true
+  },
+  {
+   "text": "phat hien goi hong bang ham nao tai cobalt?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết checksum algorithm của Cobalt.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": false
+  },
+  {
+   "text": "HT316 — checksum algorithm?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": false
+  },
+  {
+   "text": "thuật toán kiểm tra toàn vẹn (HT316)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": true
+  },
+  {
+   "text": "For the Cobalt specification, find the checksum algorithm.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": false
+  },
+  {
+   "text": "cobalt quy dinh thuat toan kiem tra toan ven nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r06"
+   ],
+   "family": "Cobalt",
+   "cross": true
+  },
+  {
+   "text": "What is the buffer capacity for Cobalt?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Cobalt",
+   "cross": false
+  },
+  {
+   "text": "Cobalt Annex: checksum algorithm?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Cobalt",
+   "cross": false
+  },
+  {
+   "text": "HT3169 thuật toán kiểm tra toàn vẹn?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Cobalt",
+   "cross": true
+  },
+  {
+   "text": "Cobalt do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Cobalt",
+   "cross": true
+  },
+  {
+   "text": "checksum algorithm of Cobalt or Cobalt Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Cobalt",
+   "cross": false
+  },
+  {
+   "text": "How far does the courier travel for Kestrel?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": true
+  },
+  {
+   "text": "Quãng đường đi của người giao hàng là bao xa ở Kestrel?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": false
+  },
+  {
+   "text": "Kestrel: route distance?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": true
+  },
+  {
+   "text": "Cho biết chiều dài tuyến của Kestrel.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": false
+  },
+  {
+   "text": "quang duong di cua nguoi giao hang la bao xa tai kestrel?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": false
+  },
+  {
+   "text": "Cho mình biết route distance của Kestrel.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": false
+  },
+  {
+   "text": "HT317 — route distance?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": true
+  },
+  {
+   "text": "chiều dài tuyến (HT317)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": false
+  },
+  {
+   "text": "For the Kestrel specification, find the route distance.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": true
+  },
+  {
+   "text": "kestrel quy dinh chieu dai tuyen nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r07"
+   ],
+   "family": "Kestrel",
+   "cross": false
+  },
+  {
+   "text": "What is the backup frequency for Kestrel?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Kestrel",
+   "cross": true
+  },
+  {
+   "text": "Kestrel Annex: route distance?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Kestrel",
+   "cross": true
+  },
+  {
+   "text": "HT3179 chiều dài tuyến?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Kestrel",
+   "cross": false
+  },
+  {
+   "text": "Kestrel do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Kestrel",
+   "cross": false
+  },
+  {
+   "text": "route distance of Kestrel or Kestrel Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Kestrel",
+   "cross": false
+  },
+  {
+   "text": "When is the edition published for Quartz?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": false
+  },
+  {
+   "text": "Ấn bản ra mắt hôm nào ở Quartz?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": true
+  },
+  {
+   "text": "Quartz: release date?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": false
+  },
+  {
+   "text": "Cho biết ngày phát hành của Quartz.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": true
+  },
+  {
+   "text": "an ban ra mat hom nao tai quartz?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết release date của Quartz.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": false
+  },
+  {
+   "text": "HT318 — release date?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": false
+  },
+  {
+   "text": "ngày phát hành (HT318)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": true
+  },
+  {
+   "text": "For the Quartz specification, find the release date.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": false
+  },
+  {
+   "text": "quartz quy dinh ngay phat hanh nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r08"
+   ],
+   "family": "Quartz",
+   "cross": true
+  },
+  {
+   "text": "What is the sensor voltage for Quartz?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Quartz",
+   "cross": false
+  },
+  {
+   "text": "Quartz Annex: release date?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Quartz",
+   "cross": false
+  },
+  {
+   "text": "HT3189 ngày phát hành?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Quartz",
+   "cross": true
+  },
+  {
+   "text": "Quartz do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Quartz",
+   "cross": true
+  },
+  {
+   "text": "release date of Quartz or Quartz Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Quartz",
+   "cross": false
+  },
+  {
+   "text": "How much data fits in the buffer for Larch?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": false
+  },
+  {
+   "text": "Vùng đệm chứa được bao nhiêu dữ liệu ở Larch?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": true
+  },
+  {
+   "text": "Larch: buffer capacity?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": false
+  },
+  {
+   "text": "Cho biết dung lượng bộ đệm của Larch.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": true
+  },
+  {
+   "text": "vung dem chua duoc bao nhieu du lieu tai larch?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết buffer capacity của Larch.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": false
+  },
+  {
+   "text": "HT319 — buffer capacity?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": false
+  },
+  {
+   "text": "dung lượng bộ đệm (HT319)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": true
+  },
+  {
+   "text": "For the Larch specification, find the buffer capacity.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": false
+  },
+  {
+   "text": "larch quy dinh dung luong bo dem nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r09"
+   ],
+   "family": "Larch",
+   "cross": true
+  },
+  {
+   "text": "What is the interface speed for Larch?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Larch",
+   "cross": false
+  },
+  {
+   "text": "Larch Annex: buffer capacity?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Larch",
+   "cross": false
+  },
+  {
+   "text": "HT3199 dung lượng bộ đệm?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Larch",
+   "cross": true
+  },
+  {
+   "text": "Larch do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Larch",
+   "cross": true
+  },
+  {
+   "text": "buffer capacity of Larch or Larch Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Larch",
+   "cross": false
+  },
+  {
+   "text": "How often is a recovery copy made for Flint?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": true
+  },
+  {
+   "text": "Bao lâu thì tạo một bản sao phục hồi ở Flint?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": false
+  },
+  {
+   "text": "Flint: backup frequency?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": true
+  },
+  {
+   "text": "Cho biết tần suất sao lưu của Flint.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": false
+  },
+  {
+   "text": "bao lau thi tao mot ban sao phuc hoi tai flint?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": false
+  },
+  {
+   "text": "Cho mình biết backup frequency của Flint.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": false
+  },
+  {
+   "text": "HT320 — backup frequency?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": true
+  },
+  {
+   "text": "tần suất sao lưu (HT320)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": false
+  },
+  {
+   "text": "For the Flint specification, find the backup frequency.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": true
+  },
+  {
+   "text": "flint quy dinh tan suat sao luu nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r10"
+   ],
+   "family": "Flint",
+   "cross": false
+  },
+  {
+   "text": "What is the label color for Flint?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Flint",
+   "cross": true
+  },
+  {
+   "text": "Flint Annex: backup frequency?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Flint",
+   "cross": true
+  },
+  {
+   "text": "HT3209 tần suất sao lưu?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Flint",
+   "cross": false
+  },
+  {
+   "text": "Flint do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Flint",
+   "cross": false
+  },
+  {
+   "text": "backup frequency of Flint or Flint Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Flint",
+   "cross": false
+  },
+  {
+   "text": "What potential powers the probe for Heron?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": false
+  },
+  {
+   "text": "Đầu dò dùng hiệu điện thế bao nhiêu ở Heron?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": true
+  },
+  {
+   "text": "Heron: sensor voltage?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": false
+  },
+  {
+   "text": "Cho biết điện áp cảm biến của Heron.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": true
+  },
+  {
+   "text": "dau do dung hieu dien the bao nhieu tai heron?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết sensor voltage của Heron.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": false
+  },
+  {
+   "text": "HT321 — sensor voltage?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": false
+  },
+  {
+   "text": "điện áp cảm biến (HT321)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": true
+  },
+  {
+   "text": "For the Heron specification, find the sensor voltage.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": false
+  },
+  {
+   "text": "heron quy dinh dien ap cam bien nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r11"
+   ],
+   "family": "Heron",
+   "cross": true
+  },
+  {
+   "text": "What is the paper width for Heron?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Heron",
+   "cross": false
+  },
+  {
+   "text": "Heron Annex: sensor voltage?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Heron",
+   "cross": false
+  },
+  {
+   "text": "HT3219 điện áp cảm biến?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Heron",
+   "cross": true
+  },
+  {
+   "text": "Heron do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Heron",
+   "cross": true
+  },
+  {
+   "text": "sensor voltage of Heron or Heron Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Heron",
+   "cross": false
+  },
+  {
+   "text": "How fast is the device link for Beryl?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": false
+  },
+  {
+   "text": "Liên kết thiết bị truyền nhanh đến đâu ở Beryl?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": true
+  },
+  {
+   "text": "Beryl: interface speed?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": false
+  },
+  {
+   "text": "Cho biết tốc độ giao tiếp của Beryl.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": true
+  },
+  {
+   "text": "lien ket thiet bi truyen nhanh den dau tai beryl?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết interface speed của Beryl.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": false
+  },
+  {
+   "text": "HT322 — interface speed?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": false
+  },
+  {
+   "text": "tốc độ giao tiếp (HT322)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": true
+  },
+  {
+   "text": "For the Beryl specification, find the interface speed.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": false
+  },
+  {
+   "text": "beryl quy dinh toc do giao tiep nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r12"
+   ],
+   "family": "Beryl",
+   "cross": true
+  },
+  {
+   "text": "What is the retry limit for Beryl?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Beryl",
+   "cross": false
+  },
+  {
+   "text": "Beryl Annex: interface speed?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Beryl",
+   "cross": false
+  },
+  {
+   "text": "HT3229 tốc độ giao tiếp?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Beryl",
+   "cross": true
+  },
+  {
+   "text": "Beryl do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Beryl",
+   "cross": true
+  },
+  {
+   "text": "interface speed of Beryl or Beryl Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Beryl",
+   "cross": false
+  },
+  {
+   "text": "Which hue marks the container for Sorrel?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": true
+  },
+  {
+   "text": "Hộp được đánh dấu bằng sắc màu nào ở Sorrel?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": false
+  },
+  {
+   "text": "Sorrel: label color?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": true
+  },
+  {
+   "text": "Cho biết màu nhãn của Sorrel.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": false
+  },
+  {
+   "text": "hop duoc danh dau bang sac mau nao tai sorrel?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": false
+  },
+  {
+   "text": "Cho mình biết label color của Sorrel.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": false
+  },
+  {
+   "text": "HT323 — label color?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": true
+  },
+  {
+   "text": "màu nhãn (HT323)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": false
+  },
+  {
+   "text": "For the Sorrel specification, find the label color.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": true
+  },
+  {
+   "text": "sorrel quy dinh mau nhan nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r13"
+   ],
+   "family": "Sorrel",
+   "cross": false
+  },
+  {
+   "text": "What is the storage engine for Sorrel?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Sorrel",
+   "cross": true
+  },
+  {
+   "text": "Sorrel Annex: label color?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Sorrel",
+   "cross": true
+  },
+  {
+   "text": "HT3239 màu nhãn?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Sorrel",
+   "cross": false
+  },
+  {
+   "text": "Sorrel do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Sorrel",
+   "cross": false
+  },
+  {
+   "text": "label color of Sorrel or Sorrel Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Sorrel",
+   "cross": false
+  },
+  {
+   "text": "How wide is the sheet for Otter?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": false
+  },
+  {
+   "text": "Tờ giấy rộng bao nhiêu ở Otter?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": true
+  },
+  {
+   "text": "Otter: paper width?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": false
+  },
+  {
+   "text": "Cho biết chiều rộng giấy của Otter.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": true
+  },
+  {
+   "text": "to giay rong bao nhieu tai otter?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết paper width của Otter.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": false
+  },
+  {
+   "text": "HT324 — paper width?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": false
+  },
+  {
+   "text": "chiều rộng giấy (HT324)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": true
+  },
+  {
+   "text": "For the Otter specification, find the paper width.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": false
+  },
+  {
+   "text": "otter quy dinh chieu rong giay nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r14"
+   ],
+   "family": "Otter",
+   "cross": true
+  },
+  {
+   "text": "What is the access method for Otter?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Otter",
+   "cross": false
+  },
+  {
+   "text": "Otter Annex: paper width?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Otter",
+   "cross": false
+  },
+  {
+   "text": "HT3249 chiều rộng giấy?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Otter",
+   "cross": true
+  },
+  {
+   "text": "Otter do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Otter",
+   "cross": true
+  },
+  {
+   "text": "paper width of Otter or Otter Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Otter",
+   "cross": false
+  },
+  {
+   "text": "How many attempts are allowed after failure for Pumice?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": false
+  },
+  {
+   "text": "Sau lỗi được thử lại tối đa mấy lần ở Pumice?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": true
+  },
+  {
+   "text": "Pumice: retry limit?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": false
+  },
+  {
+   "text": "Cho biết số lần thử lại của Pumice.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": true
+  },
+  {
+   "text": "sau loi duoc thu lai toi da may lan tai pumice?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết retry limit của Pumice.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": false
+  },
+  {
+   "text": "HT325 — retry limit?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": false
+  },
+  {
+   "text": "số lần thử lại (HT325)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": true
+  },
+  {
+   "text": "For the Pumice specification, find the retry limit.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": false
+  },
+  {
+   "text": "pumice quy dinh so lan thu lai nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r15"
+   ],
+   "family": "Pumice",
+   "cross": true
+  },
+  {
+   "text": "What is the lens aperture for Pumice?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Pumice",
+   "cross": false
+  },
+  {
+   "text": "Pumice Annex: retry limit?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Pumice",
+   "cross": false
+  },
+  {
+   "text": "HT3259 số lần thử lại?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Pumice",
+   "cross": true
+  },
+  {
+   "text": "Pumice do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Pumice",
+   "cross": true
+  },
+  {
+   "text": "retry limit of Pumice or Pumice Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Pumice",
+   "cross": false
+  },
+  {
+   "text": "Which backend stores the readings for Gannet?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": true
+  },
+  {
+   "text": "Kết quả đo được lưu bằng hệ nào ở Gannet?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": false
+  },
+  {
+   "text": "Gannet: storage engine?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": true
+  },
+  {
+   "text": "Cho biết bộ máy lưu trữ của Gannet.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": false
+  },
+  {
+   "text": "ket qua do duoc luu bang he nao tai gannet?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": false
+  },
+  {
+   "text": "Cho mình biết storage engine của Gannet.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": false
+  },
+  {
+   "text": "HT326 — storage engine?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": true
+  },
+  {
+   "text": "bộ máy lưu trữ (HT326)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": false
+  },
+  {
+   "text": "For the Gannet specification, find the storage engine.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": true
+  },
+  {
+   "text": "gannet quy dinh bo may luu tru nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r16"
+   ],
+   "family": "Gannet",
+   "cross": false
+  },
+  {
+   "text": "What is the closing time for Gannet?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Gannet",
+   "cross": true
+  },
+  {
+   "text": "Gannet Annex: storage engine?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Gannet",
+   "cross": true
+  },
+  {
+   "text": "HT3269 bộ máy lưu trữ?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Gannet",
+   "cross": false
+  },
+  {
+   "text": "Gannet do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Gannet",
+   "cross": false
+  },
+  {
+   "text": "storage engine of Gannet or Gannet Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Gannet",
+   "cross": false
+  },
+  {
+   "text": "How do operators enter the room for Mallow?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": false
+  },
+  {
+   "text": "Nhân viên vào phòng bằng cách nào ở Mallow?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": true
+  },
+  {
+   "text": "Mallow: access method?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": false
+  },
+  {
+   "text": "Cho biết phương thức truy cập của Mallow.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": true
+  },
+  {
+   "text": "nhan vien vao phong bang cach nao tai mallow?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết access method của Mallow.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": false
+  },
+  {
+   "text": "HT327 — access method?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": false
+  },
+  {
+   "text": "phương thức truy cập (HT327)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": true
+  },
+  {
+   "text": "For the Mallow specification, find the access method.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": false
+  },
+  {
+   "text": "mallow quy dinh phuong thuc truy cap nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r17"
+   ],
+   "family": "Mallow",
+   "cross": true
+  },
+  {
+   "text": "What is the oven temperature for Mallow?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Mallow",
+   "cross": false
+  },
+  {
+   "text": "Mallow Annex: access method?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Mallow",
+   "cross": false
+  },
+  {
+   "text": "HT3279 phương thức truy cập?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Mallow",
+   "cross": true
+  },
+  {
+   "text": "Mallow do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Mallow",
+   "cross": true
+  },
+  {
+   "text": "access method of Mallow or Mallow Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Mallow",
+   "cross": false
+  },
+  {
+   "text": "Which f-stop is specified for the camera for Ibis?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": false
+  },
+  {
+   "text": "Máy ảnh cần mở khẩu bao nhiêu ở Ibis?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": true
+  },
+  {
+   "text": "Ibis: lens aperture?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": false
+  },
+  {
+   "text": "Cho biết khẩu độ ống kính của Ibis.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": true
+  },
+  {
+   "text": "may anh can mo khau bao nhieu tai ibis?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": true
+  },
+  {
+   "text": "Cho mình biết lens aperture của Ibis.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": false
+  },
+  {
+   "text": "HT328 — lens aperture?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": false
+  },
+  {
+   "text": "khẩu độ ống kính (HT328)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": true
+  },
+  {
+   "text": "For the Ibis specification, find the lens aperture.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": false
+  },
+  {
+   "text": "ibis quy dinh khau do ong kinh nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r18"
+   ],
+   "family": "Ibis",
+   "cross": true
+  },
+  {
+   "text": "What is the sampling interval for Ibis?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Ibis",
+   "cross": false
+  },
+  {
+   "text": "Ibis Annex: lens aperture?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Ibis",
+   "cross": false
+  },
+  {
+   "text": "HT3289 khẩu độ ống kính?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Ibis",
+   "cross": true
+  },
+  {
+   "text": "Ibis do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Ibis",
+   "cross": true
+  },
+  {
+   "text": "lens aperture of Ibis or Ibis Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Ibis",
+   "cross": false
+  },
+  {
+   "text": "At what hour does the desk shut for Hazel?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": true
+  },
+  {
+   "text": "Quầy ngừng tiếp khách lúc mấy giờ ở Hazel?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": false
+  },
+  {
+   "text": "Hazel: closing time?",
+   "language": "en",
+   "kind": "direct",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": true
+  },
+  {
+   "text": "Cho biết giờ đóng cửa của Hazel.",
+   "language": "vi",
+   "kind": "direct",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": false
+  },
+  {
+   "text": "quay ngung tiep khach luc may gio tai hazel?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": false
+  },
+  {
+   "text": "Cho mình biết closing time của Hazel.",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": false
+  },
+  {
+   "text": "HT329 — closing time?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": true
+  },
+  {
+   "text": "giờ đóng cửa (HT329)?",
+   "language": "vi",
+   "kind": "identifier",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": false
+  },
+  {
+   "text": "For the Hazel specification, find the closing time.",
+   "language": "en",
+   "kind": "lookup",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": true
+  },
+  {
+   "text": "hazel quy dinh gio dong cua nhu the nao?",
+   "language": "ascii",
+   "kind": "lookup",
+   "relevant": [
+    "r19"
+   ],
+   "family": "Hazel",
+   "cross": false
+  },
+  {
+   "text": "What is the file format for Hazel?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Hazel",
+   "cross": true
+  },
+  {
+   "text": "Hazel Annex: closing time?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Hazel",
+   "cross": true
+  },
+  {
+   "text": "HT3299 giờ đóng cửa?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Hazel",
+   "cross": false
+  },
+  {
+   "text": "Hazel do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Hazel",
+   "cross": false
+  },
+  {
+   "text": "closing time of Hazel or Hazel Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Hazel",
+   "cross": false
+  },
+  {
+   "text": "Does the Cirrus valve accept steam or air?",
+   "language": "en",
+   "kind": "negation",
+   "relevant": [
+    "polarity"
+   ],
+   "family": "polarity",
+   "cross": false
+  },
+  {
+   "text": "Van Cirrus có nhận hơi nước không?",
+   "language": "vi",
+   "kind": "negation",
+   "relevant": [
+    "polarity"
+   ],
+   "family": "polarity",
+   "cross": true
+  },
+  {
+   "text": "What width replaced the earlier Vireo setting?",
+   "language": "en",
+   "kind": "correction",
+   "relevant": [
+    "revised"
+   ],
+   "family": "revised",
+   "cross": false
+  },
+  {
+   "text": "Vireo dùng chiều rộng mới nào?",
+   "language": "vi",
+   "kind": "correction",
+   "relevant": [
+    "revised"
+   ],
+   "family": "revised",
+   "cross": true
+  }
+ ]
+}

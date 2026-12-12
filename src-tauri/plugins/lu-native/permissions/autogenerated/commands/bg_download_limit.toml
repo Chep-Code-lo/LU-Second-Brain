@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-bg-download-limit"
+description = "Enables the bg_download_limit command without any pre-configured scope."
+commands.allow = ["bg_download_limit"]
+
+[[permission]]
+identifier = "deny-bg-download-limit"
+description = "Denies the bg_download_limit command without any pre-configured scope."
+commands.deny = ["bg_download_limit"]

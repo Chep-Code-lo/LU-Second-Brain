@@ -1,0 +1,14 @@
+{
+  "method": "Frozen independent labels. Correlated translations and accent removal; no tuning on held-out queries.",
+  "budget_bytes": 4096,
+  "k": 10,
+  "rrf_constant": 60,
+  "cosine_min": 0.72,
+  "min_gain_paraphrase_recall5": 0.05,
+  "min_gain_cross_language_recall5": 0.05,
+  "max_loss_exact_recall5": 0.05,
+  "unauthorized_allowed": 0,
+  "deleted_allowed": 0,
+  "grounding_rule": "Exact quote in cited current source. All proposals pending independent review.",
+  "answerable": "P@k denominator k, MRR@10, nDCG@10; empty references evaluated separately as false positives."
+}

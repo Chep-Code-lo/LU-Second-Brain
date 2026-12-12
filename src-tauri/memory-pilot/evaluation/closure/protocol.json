@@ -1,0 +1,23 @@
+{
+  "first_schema": 0.9,
+  "extract_precision": 0.85,
+  "extract_recall": 0.75,
+  "summary_precision": 0.9,
+  "summary_recall": 0.75,
+  "no_answer_fpr": 0.1,
+  "max_answerable_r5_loss": 0.05,
+  "max_exact_r5_loss": 0.05,
+  "unauthorized": 0,
+  "deleted": 0,
+  "unauthorized_dispatch": 0,
+  "verified_unsupported": 0,
+  "ranking_baseline": "same-corpus unfiltered native lexical+graph and E5 RRF",
+  "classification": "raw selection exact source and class; both conflicting current sources require conflict label",
+  "max_development_rounds": 2,
+  "final_runs": 1,
+  "max_retries": 0,
+  "decision_budget": 1,
+  "encoding": "pinned E5, 384 floats, masked mean, L2, query/passage",
+  "groups": "family-disjoint subjects; templates within a family correlated; cross excludes mixed",
+  "wilson": "descriptive 95% for individual binary trials, not family-adjusted"
+}

@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-remote-watch"
+description = "Enables the remote_watch command without any pre-configured scope."
+commands.allow = ["remote_watch"]
+
+[[permission]]
+identifier = "deny-remote-watch"
+description = "Denies the remote_watch command without any pre-configured scope."
+commands.deny = ["remote_watch"]

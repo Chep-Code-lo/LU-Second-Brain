@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-remote-notify-permission"
+description = "Enables the remote_notify_permission command without any pre-configured scope."
+commands.allow = ["remote_notify_permission"]
+
+[[permission]]
+identifier = "deny-remote-notify-permission"
+description = "Denies the remote_notify_permission command without any pre-configured scope."
+commands.deny = ["remote_notify_permission"]

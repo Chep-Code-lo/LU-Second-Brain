@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Memory Inspector</title><link rel="stylesheet" href="pilot.css"></head>
+<body><main><a href="dashboard.html">Second Brain</a> · <a href="index.html">Local memory pilot</a><h1>Memory Inspector</h1>
+<label>Approved synthetic conversation <select id="room">
+<option>alpha-a</option><option>alpha-b</option><option>beta</option><option>global-a</option><option>global-b</option><option>writer-a</option><option>writer-b</option><option>editor</option><option>personal-a</option><option>personal-b</option><option>other-owner</option><option>private</option></select></label>
+<label><input type="checkbox" id="index">Allow indexing in this conversation</label>
+<label><input type="checkbox" id="learnOpt">Allow explicit learning and review in this room</label>
+<label><input type="checkbox" id="dreamOpt">Allow local Dreaming on learning records in this room</label>
+<label><input type="checkbox" id="libOpt">Allow synthetic documents and graph review in this room</label>
+<button id="approve">Request native approval</button> <button id="lock">Lock</button>
+<fieldset id="controls" disabled><legend>Search and review</legend>
+<label>Query or synthetic message <textarea id="query" maxlength="1024"></textarea></label>
+<p>For a synthetic claim, enter a classification, topic and statement separated by |.</p>
+<label>Evidence budget <select id="budget"><option>512</option><option selected>1024</option><option>2048</option><option>4096</option></select></label>
+<label>Mock destination <select id="model"><option value="local-a">Local A</option><option value="local-b">Local B</option><option value="remote-mock">Remote · clean text only</option></select></label>
+<button id="search">Search</button> <button id="send">Preview turn</button> <button id="remember">Remember this statement</button>
+<button id="review">Review candidates</button> <button id="disable">Disable memory here</button> <button id="enable">Enable memory here</button>
+</fieldset><fieldset id="learning" hidden disabled><legend>Learning review · current room and scope</legend>
+<label>Learning mode <select id="learningMode"><option value="off">off</option><option value="manual">manual</option><option value="passive">passive</option><option value="review">review</option></select></label><button id="setLearningMode">Save mode</button>
+<label>Show <select id="eventFilter"><option value="all">all</option><option value="pending">pending</option><option value="confirmed">confirmed</option><option value="rejected">rejected</option><option value="conflict">conflict</option><option value="feedback">feedback</option><option value="experience">experience</option><option value="error">error</option><option value="solution">solution</option><option value="disabled">disabled</option><option value="edited">edited</option></select></label><button id="learningRefresh">Refresh</button>
+<label>Event <select id="eventKind"><option value="explicit">explicit</option><option value="preference">preference</option><option value="feedback">feedback</option><option value="correction">correction</option><option value="solution">solution</option><option value="error">error</option><option value="decision">decision</option><option value="progress">progress</option><option value="knowledge">knowledge</option><option value="imported">imported</option><option value="conflict">conflict</option><option value="hypothesis">hypothesis</option><option value="procedure">procedure</option><option value="experience">experience</option></select></label><label>Topic<input id="learnTopic" maxlength="96"></label>
+<label>Statement<textarea id="learnText" maxlength="1400"></textarea></label>
+<div id="observations"></div><div id="importFields"><label>Evidence reference<input id="evidenceRef"></label></div>
+<div id="feedbackFields"><label>Feedback <select id="reaction"><option value="positive">positive</option><option value="negative">negative</option><option value="partial">partial</option><option value="correction">correction</option><option value="helpful">helpful</option><option value="unhelpful">unhelpful</option><option value="wrong-retrieval">wrong retrieval</option><option value="outdated">outdated</option><option value="irrelevant">irrelevant</option><option value="useful-retrieval">useful retrieval</option></select></label><label>Retrieval query<input id="feedbackQuery"></label></div>
+<div id="targetFields"><label>Target memory ID<input id="targetId"></label><label>Target revision<input id="targetRev" type="number" min="1"></label></div>
+<button id="learnNew">New event</button> <button id="learnSubmit">Submit event</button></fieldset><fieldset id="dreaming" hidden disabled><legend>Dreaming</legend>
+<label>Mode <select id="dreamMode"><option>off</option><option>manual</option><option>idle</option><option>scheduled</option></select></label>
+<label>Task <select id="dreamTask"><option>summary</option><option>consolidation</option><option>conflict</option><option>obsolescence</option><option>relationship</option><option>index-maintenance</option><option>review-summary</option><option>knowledge-gap</option></select></label>
+<label>Interval (minutes) <input id="dreamMinutes" type="number" min="1" max="1440" value="15"></label>
+<button id="dreamSave">Save settings</button> <button id="dreamRun">Run now</button> <button id="dreamOff">Disable Dreaming</button> <button id="dreamRefresh">Refresh jobs</button>
+<p id="dreamNotice" role="status"></p><div id="dreamRecords"></div></fieldset><fieldset id="library" disabled hidden><legend>Knowledge library and graph · current room</legend>
+<label>Synthetic document <select id="libFile"></select></label><label>Expected revision (0 for new) <input id="libRevision" type="number" min="0" value="0"></label>
+<button id="libImport">Import or update</button> <button id="libList">List documents</button>
+<label>Search <input id="libQuery" maxlength="256"></label><button id="libDocuments">Search documents</button> <button id="libPreview">Preview cited local context</button>
+<label>Node type <select id="libKind"><option value="">All types</option><option>concept</option><option>topic</option><option>project</option><option>document</option><option>knowledge-fact</option><option>preference</option><option>technology</option><option>learning-goal</option><option>problem</option><option>solution</option><option>error</option><option>experience</option><option>procedure</option><option>hypothesis</option></select></label><label>Relationship <select id="libRelation"><option value="">All relationships</option><option>RELATED_TO</option><option>PART_OF</option><option>PREREQUISITE_OF</option><option>EXPLAINS</option><option>DEPENDS_ON</option><option>DERIVED_FROM</option><option>CORRECTS</option><option>SUPERSEDES</option><option>CONTRADICTS</option><option>SAME_TOPIC</option><option>SOLVES</option><option>OBSERVED_IN</option><option>DOCUMENTED_BY</option></select></label>
+<label>Depth <select id="libDepth"><option>1</option><option>2</option></select></label><button id="libGraph">Search graph</button>
+<p id="libraryNotice" role="status"></p><div id="libraryRecords"></div></fieldset><p id="notice" role="status"></p><div id="records"></div></main><script type="module" src="inspector-main.js"></script></body></html>

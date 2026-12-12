@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agent Mode in Locally Uncensored: Tools, Workspace, Approvals</title>
+<meta name="description" content="How agent mode works in Locally Uncensored: the tools, the workspace folder and the sandbox, permissions and approvals, Stop, background agents and loops.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="canonical" href="https://locallyuncensored.com/guide/agent/">
+<meta property="og:title" content="Agent Mode in Locally Uncensored: Tools, Workspace Folder, Approvals, Stop">
+<meta property="og:description" content="How agent mode works in Locally Uncensored: the tools, the workspace folder and the sandbox, permissions and approvals, Stop, background agents and loops.">
+<meta property="og:url" content="https://locallyuncensored.com/guide/agent/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://locallyuncensored.com/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TechArticle","headline":"Agent Mode in Locally Uncensored: Tools, Workspace Folder, Approvals, Stop","description":"How agent mode works in Locally Uncensored: the tools, the workspace folder and the sandbox, permissions and approvals, Stop, background agents and loops.","url":"https://locallyuncensored.com/guide/agent/","dateModified":"2026-10-31","inLanguage":"en","author":{"@type":"Person","name":"PurpleDoubleD","url":"https://github.com/PurpleDoubleD"},"publisher":{"@type":"Organization","name":"Locally Uncensored","url":"https://locallyuncensored.com/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://locallyuncensored.com/guide/agent/"},"isPartOf":{"@type":"WebPage","name":"Locally Uncensored Handbook: Install, Chat, Agent, Code, Create, Cloud","url":"https://locallyuncensored.com/guide/"},"about":{"@type":"SoftwareApplication","name":"Locally Uncensored","operatingSystem":"Windows, Linux, macOS","applicationCategory":"UtilitiesApplication"}}
+</script>
+<link rel="icon" href="/favicon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://locallyuncensored.com/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://locallyuncensored.com/guide/"},{"@type":"ListItem","position":3,"name":"Agent mode","item":"https://locallyuncensored.com/guide/agent/"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lu.css">
+<script defer src="/assets/lu.js"></script>
+  <script data-goatcounter="https://purple47.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<nav class="lu-nav">
+  <a class="lu-nav-brand" href="/" aria-label="Locally Uncensored">
+    <span class="lu-mono" data-mono="nav" data-size="40" aria-hidden="true"></span>
+    <span class="lu-nav-word">Locally <span class="accent">Uncensored</span></span>
+  </a>
+  <div class="lu-nav-links" id="lu-nav-links">
+    <a class="lu-nav-link" href="/">Home</a>
+    <a class="lu-nav-link" href="/pricing/">Pricing</a>
+    <a class="lu-nav-link" href="/blog/">Blog</a>
+    <a class="lu-nav-link" href="/guide/">Guide</a>
+    <a class="lu-nav-link" href="/remote-access/">Remote</a>
+  </div>
+  <div class="lu-nav-right">
+    <a class="lu-nav-icon" href="https://github.com/PurpleDoubleD/locally-uncensored" title="GitHub" aria-label="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.21.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5Z"/></svg><span class="lu-nav-badge">4200+&#8202;⭐</span></a>
+    <a class="lu-nav-icon discord" href="https://locallyuncensored.com/discord" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0c-.16-.38-.4-.87-.6-1.23a19.7 19.7 0 0 0-4.87 1.37C.55 8.9-.32 13.3.11 17.63a19.9 19.9 0 0 0 6 3.03c.48-.66.9-1.36 1.27-2.1-.7-.26-1.36-.58-1.99-.96.17-.12.33-.25.49-.38a14.2 14.2 0 0 0 12.24 0c.16.13.32.26.49.38-.63.38-1.3.7-2 .96.37.74.8 1.44 1.27 2.1a19.8 19.8 0 0 0 6-3.03c.5-5.03-.85-9.39-3.55-13.26ZM8.02 15c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.94 2.42-2.15 2.42Z"/></svg><span class="lu-nav-badge">1700+&#8202;<span style="font-size:0.715em">🟢</span></span></a>
+    <span class="lu-nav-sep"></span>
+    <div class="switch" id="theme-switch" role="button" aria-label="Toggle theme"></div>
+    <a class="he-cta" href="/pricing/" aria-label="LU Cloud plans and what they include"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>Cloud</a>
+    <a class="lu-nav-dl" href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download</a>
+    <button type="button" class="lu-nav-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<article class="lu-doc" data-handbook-chapter="agent">
+<div class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">Handbook</a> &rsaquo; Agent</div>
+<h1>Agent mode</h1>
+<p class="subtitle">The agent can search the web, read and write files in a folder you picked, run commands and start programs. This chapter covers its tools, the workspace folder, approvals, Stop, background agents and loops.</p>
+<nav class="toc">
+<div class="toc-title">In this chapter</div>
+<a href="#what">What the agent is</a>
+<a href="#start">Start an agent chat</a>
+<a href="#workspace">The workspace folder and the sandbox</a>
+<a href="#tools">The tools</a>
+<a href="#approvals">Permissions and approvals</a>
+<a href="#stop">Stop, background agents and loops</a>
+<a href="#mcp">MCP servers and workflows</a>
+<a href="#rea-ghidra">REA and Ghidra on a Mac</a>
+<a href="#wrong">When it goes wrong</a>
+</nav>
+
+<h2 id="what">What the agent is</h2>
+
+<p>In a plain chat the model can only write. In Agent mode it gets tools: it can search the web and fetch pages, read and write files in a folder you picked, run shell commands, take a screenshot, generate images and video through the Create lanes, run a saved workflow, and hand parts of a task to sub-agents. The model decides which tool to call; the app runs it, shows you what it did, and hands the result back to the model until the task is done.</p>
+
+<p>Not every model can do this. A model needs to have been trained for tool calling, and the picker's "Agent" button is disabled with the tooltip "This model is not agent-compatible" for one that was not. The Models tab marks tool capable models in its legend. In Cloud mode every hosted model can drive the agent.</p>
+
+<h2 id="start">Start an agent chat</h2>
+
+<div class="step">
+<span class="step-num">1</span>
+<span class="step-title">Switch on Agent before the first message</span>
+<div class="step-body">
+<p>In a new, empty chat, click the "Agent" toggle in the strip above the message box. If you click it in a chat that already has messages, a box titled "New Chat Required" appears: "Agent Mode needs to be active from the start of a conversation to work properly. Start a new chat with Agent Mode enabled." Its button "New Agent Chat" does that for you.</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-num">2</span>
+<span class="step-title">Tell it where to work</span>
+<div class="step-body">
+<p>Switching Agent on opens nothing. Send your first message: it stays in the chat, and below it the agent asks "Where should I work?" with two buttons. "Sandbox" is a separate folder for this chat under ~/agent-workspace/ and is the right choice for a first try. "Folder…" opens the folder picker so the agent edits a real project folder. After your choice the agent goes on with exactly that first message. The choice holds for this chat; a chat that already has a folder does not ask again.</p>
+<p>To add more folders or change the folder later, click the badge next to "Agent". There you can use "Add another repo" (the first folder is marked "Primary"), and the checkbox "Remember as default. Future chats open here without asking." saves the choice. Once saved, every new agent chat opens there without asking, and "Forget it" removes it again.</p>
+<p>Read this before your first real task: workspace protection is a folder path jail, not a container or virtual machine. Commands run on this computer. Review tool requests before allowing them.</p>
+</div>
+</div>
+
+<div class="step">
+<span class="step-num">3</span>
+<span class="step-title">Give it a task and watch</span>
+<div class="step-body">
+<p>Type the task as you would to a person, with the outcome you want. For anything that takes more than a few tool calls the agent keeps a to-do list, shown live in the chat, and works through it. Every tool call appears as a card in the chat with its input and its result. The strip above the message box shows a badge with the workspace folder; its x has the tooltip "Leave this workspace. The agent asks again before it works anywhere."</p>
+</div>
+</div>
+
+<h2 id="workspace">The workspace folder and the sandbox</h2>
+
+<p>The file tools can only see the workspace folder and what is under it. That is the path jail: a path that resolves outside the folder is refused, including through symbolic links. The shell tool runs commands on your computer as your user, in that folder, and there is no container, no virtual machine and no network filter around it. So the protection is against the agent wandering into your documents by accident, not against a command you approved.</p>
+
+<p>The sandbox is a folder under <code>~/agent-workspace</code>, one per chat. Nothing there is special except that it starts empty, so a mistake cannot cost you a file you cared about.</p>
+
+<p>Not every folder can be a workspace. The picker refuses a drive or filesystem root, your home folder and a mount container, and system or credential directories, with "That folder cannot be the workspace: (reason). The folder was not taken. Pick a project folder, not a drive root, a home directory or a system folder." A path that did not come through the app's own folder picker is refused as well: "Not an allowed workspace folder (only a folder you chose in LU's folder picker can be a workspace, pick it again to allow it): (path)". That last rule exists because a model can invent a path; only a folder you clicked on counts.</p>
+
+<h2 id="tools">The tools</h2>
+
+<p>The agent carries these built in tools. Their names are what you see on the cards in the chat.</p>
+
+<table>
+<tr><th>Tool</th><th>What it does</th></tr>
+<tr><td>todo_write</td><td>Keeps the agent's own to-do list for the task.</td></tr>
+<tr><td>web_search, web_fetch</td><td>Searches the web and fetches a page. The search provider is set under Settings, Agent, Search Provider: Auto (SearXNG, then DuckDuckGo), Brave Search or Tavily; the last two have a key field ("Brave Search API Key", "Tavily API Key") next to them.</td></tr>
+<tr><td>file_read, file_write, file_edit, file_list, file_search</td><td>Read, write, edit, list and search files inside the workspace.</td></tr>
+<tr><td>shell_execute</td><td>Runs a command in the workspace folder.</td></tr>
+<tr><td>screenshot</td><td>Captures the primary display and forwards the image to the model. A model that cannot read images gets only the size and file name.</td></tr>
+<tr><td>image_generate, video_generate</td><td>Renders through the Create lanes, locally or hosted, whichever the app is in.</td></tr>
+<tr><td>run_workflow</td><td>Runs a workflow saved under Settings, Agent, Agent Workflows.</td></tr>
+<tr><td>delegate_task, check_tasks, message_agent</td><td>Starts a sub-agent for a part of the task, checks on it, sends it a message.</td></tr>
+<tr><td>pr_resume</td><td>Given a GitHub pull request address, fetches its title, body, comments and diff through the gh command line tool, so the agent can continue a review.</td></tr>
+</table>
+
+<p>Sub-agents are bounded so a runaway task cannot spend the night: at most four run at once, they nest two levels deep, and each gets 10 tool calls and 5 steps unless you change "Sub-agent tool calls" and "Sub-agent steps" under Settings, Agent, Sub-agents ("0 = use the defaults").</p>
+
+<h2 id="approvals">Permissions and approvals</h2>
+
+<p>Every tool belongs to a category, and every category has a permission level under Settings, Agent, Agent Permissions: Blocked, Ask First or Auto. The defaults are Web Access and System Info on Auto, and Filesystem, Image Generation, Video Generation, Workflows, Terminal / Shell and Desktop Control on Ask First. "Reset to defaults" restores that table.</p>
+
+<p>With Ask First, a dialog appears before the tool runs, showing the tool and its input, with "Approve" (Enter) and "Reject" (Esc). Read the input, especially for shell_execute: the command runs on your computer. The "Tools" button above the message box opens a per chat override with a row for each category (Web, System, Files, Shell, Screenshot, Image, Video, Workflows), so you can put one chat on Auto without changing the defaults.</p>
+
+<p>A short tutorial appears the first time you use the agent; "Reset tutorial" under Agent Permissions brings it back.</p>
+
+<h2 id="stop">Stop, background agents and loops</h2>
+
+<p>"Stop generation" on the send button stops the current model turn and the tool it was waiting for. Sub-agents that were already started keep running by design, so they can finish a delegated part of the work; the panel headed "Agents · N" at the side of the chat lists them, and "Stop every running agent" or "Stop this agent" ends them. In Cloud mode a sub-agent that keeps running keeps spending credits, so check that panel after a Stop.</p>
+
+<p>A loop repeats the whole task until the agent declares it done or a cap is reached. The bar reads "loop", "pass N of cap" and "next in Ns" between passes; its "stop" ends the run and the pending pass. The cap is "Maximum /loop passes" under Settings, Agent, Coding Agent (0 = unlimited). A goal, shown in a bar labelled "goal", is the sentence the loop checks itself against.</p>
+
+<h2 id="mcp">MCP servers and workflows</h2>
+
+<p>MCP is a standard that lets you plug an outside tool server into the agent. Settings, Agent, MCP Servers adds one with a name and a command; the field is labelled "Command (only npx or uvx)", because the app starts servers only through those two launchers. The server's tools then appear next to the built in ones.</p>
+
+<p>A server started with uvx needs uv, Astral's Python tool runner. Install it from the official instructions at <a href="https://docs.astral.sh/uv/getting-started/installation/">docs.astral.sh/uv</a>; on Windows the quickest is <code>winget install --id=astral-sh.uv -e</code>, on a Mac <code>brew install uv</code>. uv puts <code>uvx</code> into <code>~/.local/bin</code> (Windows: <code>%USERPROFILE%\.local\bin\uvx.exe</code>). Quit and reopen LU afterwards so it sees the new PATH; on Windows LU also finds uvx in that folder without it. To try it, add a server with the command <code>uvx</code> and the argument <code>mcp-server-time==2026.8.18</code>: it answers with two tools, get_current_time and convert_time. If uv is missing, the server row says "`uvx` was not found" and links the installation page. The first Connect of a server can take a few minutes, because uvx or npx downloads it and its dependencies first; the row then says "Installing server dependencies", and LU keeps waiting as long as the download makes progress (up to ten minutes). Later starts come from the cache and are quick.</p>
+
+<p>Agent Workflows, under the same settings tab, are saved sequences the agent can run with run_workflow.</p>
+
+<h2 id="rea-ghidra">REA and Ghidra on a Mac</h2>
+
+<p>REA (Plugins, REA) takes apart apps and files for Agent and Code. For native programs it uses Ghidra, which you install yourself; LU installs none of it. REA 6.5.0 is made for Ghidra 12.1.4. Download it only from the official release on <a href="https://github.com/NationalSecurityAgency/ghidra/releases">github.com/NationalSecurityAgency/ghidra</a> and compare the SHA-256 the release lists. Ghidra needs a JDK 21 or newer.</p>
+
+<p>The official download has no decompiler for a Mac. Ghidra ships its native decompiler for Windows and Linux on x86-64 only, and asks everyone on macOS (Apple Silicon and Intel) and Linux ARM to build it once. Without it every decompile ends with "executable_missing" and a path ending in <code>os/mac_arm_64/decompile</code>. With REA switched on, the plugin row now says which Ghidra LU found and whether its decompiler is there. To build it, following Ghidra's own Getting Started:</p>
+
+<ol>
+<li>Install the Command Line Tools for Xcode: <code>xcode-select --install</code> (or Xcode from the App Store).</li>
+<li>Install Gradle 8.5 or newer, for example <code>brew install gradle</code>, and a JDK 21 or newer, for example <code>brew install openjdk@21</code>.</li>
+<li>In Terminal: <code>cd ~/ghidra_12.1.4_PUBLIC/support/gradle</code> (your Ghidra folder), then <code>gradle buildNatives</code>. It takes about a minute. The decompiler lands in <code>Ghidra/Features/Decompiler/build/os/mac_arm_64/</code>, which Ghidra prefers over the shipped folder.</li>
+<li>Switch REA off and on. The row should read "decompiler ready".</li>
+</ol>
+
+<p>LU finds Ghidra through <code>GHIDRA_INSTALL_DIR</code>, a <code>ghidraRun</code> on the PATH (Homebrew's cask puts one in <code>/opt/homebrew/bin</code>), or a folder named <code>ghidra…</code> in your home folder, <code>~/Applications</code> or <code>/Applications</code>. A Ghidra it finds in such a folder is handed to REA, so a Finder start works without a terminal. Desktop, Documents and Downloads are not searched, because macOS would ask for permission each time; move Ghidra out of there or set <code>GHIDRA_INSTALL_DIR</code>.</p>
+
+<h2 id="wrong">When it goes wrong</h2>
+
+<p><strong>The "Agent" button is greyed out.</strong> Tooltip "This model is not agent-compatible". Pick a model that the Models tab marks with the tools icon, or switch to Cloud.</p>
+
+<p><strong>"Cannot use "(path)" as the workspace: (reason). The folder was not taken. Choose one with "Pick a folder…" instead."</strong> The agent, a remembered default or a typed path pointed at a folder the rules refuse. Use the picker button and choose a project folder.</p>
+
+<p><strong>The agent calls a tool, the dialog appears, and nothing else happens.</strong> It is waiting for you. Press Enter to approve or Esc to reject. If you would rather not be asked in this chat, set the category to Auto under "Tools".</p>
+
+<p><strong>The agent loops on the same tool call.</strong> A small model, or a context window that is too small for the tool catalogue. The tool definitions alone take several thousand tokens of the context before the task begins, which is why Agent mode asks for up to 32,768 tokens; a model whose window is much smaller has little room left. Stop the run, pick a larger model or a larger context, and start a new agent chat.</p>
+
+<p><strong>Credits kept dropping after Stop (Cloud).</strong> Open the "Agents · N" panel and press "Stop every running agent". Background agents survive a Stop on purpose, see above.</p>
+
+<p><strong>A screenshot comes back as a size and a file name only.</strong> The model cannot see images. Use a vision model for tasks that need the screen.</p>
+
+<hr>
+<p class="small">Previous chapter: <a href="/guide/chat/">Chat</a>. Next chapter: <a href="/guide/code/">Code tab</a>. Back to the <a href="/guide/">handbook overview</a>.</p>
+</article>
+<footer>
+  <div class="footer-row footer-meta"><span>&copy; 2026 &middot; Locally Uncensored &middot; AGPL-3.0</span></div>
+  <div class="footer-row footer-links">
+    <a href="https://locallyuncensored.com/blog/">Blog</a>
+    <a href="https://locallyuncensored.com/guide/">Guide</a>
+    <a href="https://locallyuncensored.com/pricing/">Pricing</a>
+    <a href="https://locallyuncensored.com/cloud/">LU Cloud</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-chat-online/">Uncensored AI chat online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-image-generator-online/">Image generator online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-video-generator-online/">Video generator online</a>
+    <a href="https://locallyuncensored.com/unrestricted-ai/">Unrestricted AI</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-coding-agent/">AI coding agent</a>
+    <a href="https://locallyuncensored.com/alternatives/">Alternatives</a>
+    <a href="https://locallyuncensored.com/is-locally-uncensored-safe/">Is it safe?</a>
+    <a href="https://locallyuncensored.com/remote-access/">Remote access</a>
+    <a href="https://locallyuncensored.com/discord" target="_blank" rel="noopener">Discord</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored">GitHub</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/discussions">Discussions</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/issues">Issues</a>
+    <a href="https://reddit.com/user/GroundbreakingMall54">Reddit</a>
+    <a href="https://www.linkedin.com/in/david-drobnitza-locallyuncensored/" rel="me noopener" target="_blank">LinkedIn</a>
+    <a href="https://locallyuncensored.com/privacy/">Privacy</a>
+    <a href="https://locallyuncensored.com/terms/">Terms</a>
+    <a href="https://locallyuncensored.com/impressum/">Impressum</a>
+  </div>
+</footer>
+</body>
+</html>

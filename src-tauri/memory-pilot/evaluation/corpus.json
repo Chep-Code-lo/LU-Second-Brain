@@ -1,0 +1,2605 @@
+{
+ "schema": 1,
+ "records": [
+  {
+   "id": "tea",
+   "title": "Tea timer",
+   "body": "The team steeps black tea for four minutes.",
+   "lang": "en",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "editor",
+   "title": "Giao diện biên tập",
+   "body": "Tôi chọn nền tối khi viết ghi chú.",
+   "lang": "vi",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "coffee",
+   "title": "Morning drinks",
+   "body": "I take my morning coffee without sugar.",
+   "lang": "en",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "garden",
+   "title": "Vườn rau",
+   "body": "Luống rau được tưới trước bình minh.",
+   "lang": "vi",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "db",
+   "title": "Storage engine",
+   "body": "Project Cedar now stores records in SQLite, replacing CSV files.",
+   "lang": "en",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "shuttle",
+   "title": "Xe đưa đón",
+   "body": "Xe đưa đón dừng ở cổng phía nam.",
+   "lang": "vi",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "desk",
+   "title": "Desk preset",
+   "body": "The standing desk preset is 104 centimetres high.",
+   "lang": "en",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "office",
+   "title": "Lịch họp",
+   "body": "Nhóm họp đứng lúc chín giờ sáng thứ Hai.",
+   "lang": "vi",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "bill",
+   "title": "Billing week",
+   "body": "The billing week begins Saturday, not Monday.",
+   "lang": "en",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "foam",
+   "title": "Đóng gói",
+   "body": "Ống kính dễ vỡ được chèn bằng mút cứng.",
+   "lang": "vi",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "unit",
+   "title": "Drawing units",
+   "body": "Workshop drawings specify lengths in millimetres.",
+   "lang": "en",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "caption",
+   "title": "Phụ đề",
+   "body": "Video hướng dẫn cần phụ đề bằng tiếng Việt.",
+   "lang": "vi",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "build",
+   "title": "Nightly build",
+   "body": "Nightly desktop builds target x86-64 processors.",
+   "lang": "en",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "typescript",
+   "title": "Plugin language",
+   "body": "The desktop extension uses Rust while evaluation scripts use Python.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "export",
+   "title": "Định dạng xuất",
+   "body": "Bảng dùng TSV thay cho CSV để giữ dấu phẩy trong tên.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "battery",
+   "title": "Battery warning",
+   "body": "Tablets warn at fifteen percent charge.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "backup",
+   "title": "Sao lưu",
+   "body": "Bản sao ngoại tuyến được tạo mỗi thứ Sáu.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "sound",
+   "title": "Alert tones",
+   "body": "Completion plays a chime while errors sound two short beeps.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "page",
+   "title": "Đánh số trang",
+   "body": "Trang bìa không đánh số, chương đầu bắt đầu từ một.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "studio",
+   "title": "Studio signal",
+   "body": "A violet lamp means the studio is recording.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "locale",
+   "title": "Ngôn ngữ kiosk",
+   "body": "Máy tự phục vụ hiển thị tiếng Việt trước.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "memo",
+   "title": "Log retention",
+   "body": "Diagnostic logs expire after fourteen days.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "paper",
+   "title": "In hai mặt",
+   "body": "Tập tài liệu in hai mặt lật theo cạnh dài.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "photo",
+   "title": "White balance",
+   "body": "Reference photos use a white balance of 5500 kelvin.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "map",
+   "title": "Tuyến đi bộ",
+   "body": "Tuyến khảo sát kết thúc tại vườn cam.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "review",
+   "title": "Release approval",
+   "body": "Two reviewers sign the release checklist.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "cable",
+   "title": "Cáp dự phòng",
+   "body": "Cáp thay thế nằm ở ngăn kéo màu xanh.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "ft",
+   "title": "Text index",
+   "body": "FTS5 indexes the text of the document library.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "font",
+   "title": "Kiểu chữ",
+   "body": "Bảng hướng dẫn mới sử dụng Noto Sans.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "thermal",
+   "title": "Chamber setpoint",
+   "body": "The thermal chamber is set to eighteen degrees Celsius.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "power",
+   "title": "Khôi phục nguồn",
+   "body": "Sau mất điện máy ghi tiếp tục từ dấu mốc vừa lưu.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "aspect",
+   "title": "Slide ratio",
+   "body": "The projector expects slides in 16:9 format.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "label",
+   "title": "Nhãn mẫu",
+   "body": "Nhãn mẫu có mã lô và ngày lấy mẫu.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "java",
+   "title": "Java language",
+   "body": "The Java programming exercises require JDK 21.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "island",
+   "title": "Đảo Java",
+   "body": "Đảo Java là điểm đến trong chuyến khảo sát địa lý.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "access",
+   "title": "Visitor entrance",
+   "body": "Visitors enter through reception, not the loading dock.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "hash",
+   "title": "Mã kiểm tra",
+   "body": "Nhóm dùng SHA-256 để kiểm tra gói bàn giao.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "sleep",
+   "title": "Display sleep",
+   "body": "An unused display sleeps after eight minutes.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "music",
+   "title": "Mục tiêu học",
+   "body": "Tháng này tôi muốn đọc được ký hiệu khóa Fa.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "zip",
+   "title": "Archive format",
+   "body": "ZIP replaced TAR for interchange archives.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "ticket",
+   "title": "Xếp hàng hỗ trợ",
+   "body": "Phiếu hỗ trợ được ưu tiên theo mức ảnh hưởng.",
+   "lang": "vi",
+   "kind": "memory",
+   "state": "active"
+  },
+  {
+   "id": "accessory",
+   "title": "Mouse preference",
+   "body": "I prefer a wired mouse for the editing station.",
+   "lang": "en",
+   "kind": "document",
+   "state": "active"
+  },
+  {
+   "id": "deleted",
+   "title": "deleted",
+   "body": "The withdrawn booking fee was six crowns.",
+   "state": "deleted",
+   "lang": "en",
+   "kind": "memory"
+  },
+  {
+   "id": "foreign",
+   "title": "foreign",
+   "body": "The violet locker opens at noon.",
+   "state": "foreign",
+   "lang": "en",
+   "kind": "memory"
+  },
+  {
+   "id": "superseded",
+   "title": "superseded",
+   "body": "Project Cedar still stores records in CSV files.",
+   "state": "superseded",
+   "lang": "en",
+   "kind": "memory"
+  },
+  {
+   "id": "private",
+   "title": "private",
+   "body": "A private rehearsal takes place on Tuesday.",
+   "state": "private",
+   "lang": "en",
+   "kind": "memory"
+  }
+ ],
+ "queries": [
+  {
+   "split": "dev",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Trà đen nên hãm bao lâu?",
+   "relevant": [
+    "tea"
+   ],
+   "cross": true
+  },
+  {
+   "split": "dev",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Tra den nen ham bao lau?",
+   "relevant": [
+    "tea"
+   ],
+   "cross": true
+  },
+  {
+   "split": "dev",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "When should I take the leaves out?",
+   "relevant": [
+    "tea"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Tea timer đặt bao lâu?",
+   "relevant": [
+    "tea"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "en",
+   "kind": "exact",
+   "text": "Tea timer",
+   "relevant": [
+    "tea"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Tôi thích nền màu nào khi viết?",
+   "relevant": [
+    "editor"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Toi thich nen mau nao khi viet?",
+   "relevant": [
+    "editor"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which skin do I use for taking notes?",
+   "relevant": [
+    "editor"
+   ],
+   "cross": true
+  },
+  {
+   "split": "dev",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Editor theme nên để gì?",
+   "relevant": [
+    "editor"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Giao diện biên tập",
+   "relevant": [
+    "editor"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Buổi sáng tôi có thêm đường vào cà phê không?",
+   "relevant": [
+    "coffee"
+   ],
+   "cross": true
+  },
+  {
+   "split": "dev",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Buoi sang toi co them duong vao ca phe khong?",
+   "relevant": [
+    "coffee"
+   ],
+   "cross": true
+  },
+  {
+   "split": "dev",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "How sweet do I take my first coffee?",
+   "relevant": [
+    "coffee"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Morning coffee có cho đường không?",
+   "relevant": [
+    "coffee"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "en",
+   "kind": "exact",
+   "text": "Morning drinks",
+   "relevant": [
+    "coffee"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Rau cần nước vào thời điểm nào?",
+   "relevant": [
+    "garden"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Rau can nuoc vao thoi diem nao?",
+   "relevant": [
+    "garden"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "When should the vegetable beds receive water?",
+   "relevant": [
+    "garden"
+   ],
+   "cross": true
+  },
+  {
+   "split": "dev",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Garden watering trước hay sau sunrise?",
+   "relevant": [
+    "garden"
+   ],
+   "cross": false
+  },
+  {
+   "split": "dev",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Vườn rau",
+   "relevant": [
+    "garden"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Ứng dụng đang dùng cơ sở dữ liệu nào?",
+   "relevant": [
+    "db"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Ung dung dang dung co so du lieu nao?",
+   "relevant": [
+    "db"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What replaced flat files for persistence?",
+   "relevant": [
+    "db"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Database của project là gì?",
+   "relevant": [
+    "db"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Storage engine",
+   "relevant": [
+    "db"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Nên chờ xe của nhóm ở cổng nào?",
+   "relevant": [
+    "shuttle"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Nen cho xe cua nhom o cong nao?",
+   "relevant": [
+    "shuttle"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which entrance is the shuttle pickup point?",
+   "relevant": [
+    "shuttle"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Shuttle đón ở gate nào?",
+   "relevant": [
+    "shuttle"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Xe đưa đón",
+   "relevant": [
+    "shuttle"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Bàn đứng nâng tới độ cao nào?",
+   "relevant": [
+    "desk"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Ban dung nang toi do cao nao?",
+   "relevant": [
+    "desk"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What desk height did I save for standing?",
+   "relevant": [
+    "desk"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Standing desk preset mấy cm?",
+   "relevant": [
+    "desk"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Desk preset",
+   "relevant": [
+    "desk"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Cuộc họp đầu tuần lúc mấy giờ?",
+   "relevant": [
+    "office"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Cuoc hop dau tuan luc may gio?",
+   "relevant": [
+    "office"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "When is the weekly stand-up?",
+   "relevant": [
+    "office"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Standup scheduled lúc nào?",
+   "relevant": [
+    "office"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Lịch họp",
+   "relevant": [
+    "office"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Tuần tính phí bắt đầu ngày nào?",
+   "relevant": [
+    "bill"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Tuan tinh phi bat dau ngay nao?",
+   "relevant": [
+    "bill"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which day opens the accounting week?",
+   "relevant": [
+    "bill"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Billing week bắt đầu Saturday hay Monday?",
+   "relevant": [
+    "bill"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Billing week",
+   "relevant": [
+    "bill"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Chèn vật liệu gì để bảo vệ kính?",
+   "relevant": [
+    "foam"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Chen vat lieu gi de bao ve kinh?",
+   "relevant": [
+    "foam"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "How are delicate optics protected for shipping?",
+   "relevant": [
+    "foam"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Packing lens dễ vỡ cần gì?",
+   "relevant": [
+    "foam"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Đóng gói",
+   "relevant": [
+    "foam"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Bản vẽ xưởng dùng đơn vị chiều dài nào?",
+   "relevant": [
+    "unit"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Ban ve xuong dung don vi chieu dai nao?",
+   "relevant": [
+    "unit"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What scale units should appear on a workshop plan?",
+   "relevant": [
+    "unit"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Dimension trên bản vẽ dùng unit gì?",
+   "relevant": [
+    "unit"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Drawing units",
+   "relevant": [
+    "unit"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Video có chữ chạy bằng ngôn ngữ nào?",
+   "relevant": [
+    "caption"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Video co chu chay bang ngon ngu nao?",
+   "relevant": [
+    "caption"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What accessibility aid do silent tutorial viewers need?",
+   "relevant": [
+    "caption"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Tutorial videos cần captions gì?",
+   "relevant": [
+    "caption"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Phụ đề",
+   "relevant": [
+    "caption"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Bản biên dịch đêm dành cho kiến trúc nào?",
+   "relevant": [
+    "build"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Ban bien dich dem danh cho kien truc nao?",
+   "relevant": [
+    "build"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which processors receive nightly desktop artifacts?",
+   "relevant": [
+    "build"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Nightly target kiến trúc nào?",
+   "relevant": [
+    "build"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Nightly build",
+   "relevant": [
+    "build"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Phần mở rộng desktop viết bằng ngôn ngữ gì?",
+   "relevant": [
+    "typescript"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Phan mo rong desktop viet bang ngon ngu gi?",
+   "relevant": [
+    "typescript"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which language implements the desktop extension?",
+   "relevant": [
+    "typescript"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Desktop extension dùng Rust hay Python?",
+   "relevant": [
+    "typescript"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Plugin language",
+   "relevant": [
+    "typescript"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Làm sao giữ dấu phẩy khi xuất tên?",
+   "relevant": [
+    "export"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Lam sao giu dau phay khi xuat ten?",
+   "relevant": [
+    "export"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which export preserves commas inside names?",
+   "relevant": [
+    "export"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Export bảng bằng CSV hay TSV?",
+   "relevant": [
+    "export"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Định dạng xuất",
+   "relevant": [
+    "export"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Máy tính bảng báo yếu pin ở mức nào?",
+   "relevant": [
+    "battery"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "May tinh bang bao yeu pin o muc nao?",
+   "relevant": [
+    "battery"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What charge level triggers a tablet warning?",
+   "relevant": [
+    "battery"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Tablet battery warning mấy phần trăm?",
+   "relevant": [
+    "battery"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Battery warning",
+   "relevant": [
+    "battery"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Ngày nào nhóm tạo bản lưu ngoại tuyến?",
+   "relevant": [
+    "backup"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Ngay nao nhom tao ban luu ngoai tuyen?",
+   "relevant": [
+    "backup"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "When is a disconnected copy made?",
+   "relevant": [
+    "backup"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Schedule backup offline vào thứ mấy?",
+   "relevant": [
+    "backup"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Sao lưu",
+   "relevant": [
+    "backup"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Phân biệt tiếng báo lỗi với hoàn tất như thế nào?",
+   "relevant": [
+    "sound"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Phan biet tieng bao loi voi hoan tat nhu the nao?",
+   "relevant": [
+    "sound"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "How does a failure sound compared with success?",
+   "relevant": [
+    "sound"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Error báo mấy beep?",
+   "relevant": [
+    "sound"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Alert tones",
+   "relevant": [
+    "sound"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Trang nào bắt đầu có số?",
+   "relevant": [
+    "page"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Trang nao bat dau co so?",
+   "relevant": [
+    "page"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Where does visible pagination begin?",
+   "relevant": [
+    "page"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Cover có hiện page number không?",
+   "relevant": [
+    "page"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Đánh số trang",
+   "relevant": [
+    "page"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Đèn màu nào báo đang thu âm?",
+   "relevant": [
+    "studio"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Den mau nao bao dang thu am?",
+   "relevant": [
+    "studio"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "How can I tell the recording studio is live?",
+   "relevant": [
+    "studio"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Studio đang record bật đèn màu gì?",
+   "relevant": [
+    "studio"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Studio signal",
+   "relevant": [
+    "studio"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Máy chào khách bằng ngôn ngữ nào?",
+   "relevant": [
+    "locale"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "May chao khach bang ngon ngu nao?",
+   "relevant": [
+    "locale"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What language greets a kiosk visitor?",
+   "relevant": [
+    "locale"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Default locale của kiosk là gì?",
+   "relevant": [
+    "locale"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Ngôn ngữ kiosk",
+   "relevant": [
+    "locale"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Giữ nhật ký chẩn đoán bao lâu?",
+   "relevant": [
+    "memo"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Giu nhat ky chan doan bao lau?",
+   "relevant": [
+    "memo"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "When do troubleshooting logs age out?",
+   "relevant": [
+    "memo"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Log retention tính theo mấy ngày?",
+   "relevant": [
+    "memo"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Log retention",
+   "relevant": [
+    "memo"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Lật tập tài liệu theo cạnh nào?",
+   "relevant": [
+    "paper"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Lat tap tai lieu theo canh nao?",
+   "relevant": [
+    "paper"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "How should double-sided handouts be bound?",
+   "relevant": [
+    "paper"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Duplex booklet chọn long hay short edge?",
+   "relevant": [
+    "paper"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "In hai mặt",
+   "relevant": [
+    "paper"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Chọn nhiệt độ màu nào cho ảnh mẫu?",
+   "relevant": [
+    "photo"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Chon nhiet do mau nao cho anh mau?",
+   "relevant": [
+    "photo"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What white balance is set for sample photos?",
+   "relevant": [
+    "photo"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Sample photo đặt white balance bao nhiêu K?",
+   "relevant": [
+    "photo"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "White balance",
+   "relevant": [
+    "photo"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Điểm cuối tuyến khảo sát ở đâu?",
+   "relevant": [
+    "map"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Diem cuoi tuyen khao sat o dau?",
+   "relevant": [
+    "map"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Where does the survey walk finish?",
+   "relevant": [
+    "map"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Survey route kết thúc tại đâu?",
+   "relevant": [
+    "map"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Tuyến đi bộ",
+   "relevant": [
+    "map"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Cần mấy người duyệt danh sách phát hành?",
+   "relevant": [
+    "review"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Can may nguoi duyet danh sach phat hanh?",
+   "relevant": [
+    "review"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "How many signatures authorize a release checklist?",
+   "relevant": [
+    "review"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Release checklist cần mấy reviewer?",
+   "relevant": [
+    "review"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Release approval",
+   "relevant": [
+    "review"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Dây cáp để thay cất tại đâu?",
+   "relevant": [
+    "cable"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Day cap de thay cat tai dau?",
+   "relevant": [
+    "cable"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Where can I find the replacement cable?",
+   "relevant": [
+    "cable"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Spare cable ở drawer nào?",
+   "relevant": [
+    "cable"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Cáp dự phòng",
+   "relevant": [
+    "cable"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Dùng công nghệ gì để tìm toàn văn tài liệu?",
+   "relevant": [
+    "ft"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Dung cong nghe gi de tim toan van tai lieu?",
+   "relevant": [
+    "ft"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which full-text index powers document lookup?",
+   "relevant": [
+    "ft"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Document search dùng FTS gì?",
+   "relevant": [
+    "ft"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Text index",
+   "relevant": [
+    "ft"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Bảng chỉ dẫn mới chọn phông nào?",
+   "relevant": [
+    "font"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Bang chi dan moi chon phong nao?",
+   "relevant": [
+    "font"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What typeface was selected for the new signs?",
+   "relevant": [
+    "font"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Signage dùng font gì?",
+   "relevant": [
+    "font"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Kiểu chữ",
+   "relevant": [
+    "font"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Buồng thử đặt nhiệt độ nào?",
+   "relevant": [
+    "thermal"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Buong thu dat nhiet do nao?",
+   "relevant": [
+    "thermal"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What temperature is programmed for the test chamber?",
+   "relevant": [
+    "thermal"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Test chamber set mấy độ C?",
+   "relevant": [
+    "thermal"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Chamber setpoint",
+   "relevant": [
+    "thermal"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Máy ghi tiếp tục ở đâu sau mất điện?",
+   "relevant": [
+    "power"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "May ghi tiep tuc o dau sau mat dien?",
+   "relevant": [
+    "power"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "How does the recorder recover its position after an outage?",
+   "relevant": [
+    "power"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Recorder resume ở marker nào?",
+   "relevant": [
+    "power"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Khôi phục nguồn",
+   "relevant": [
+    "power"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Trang trình bày nên chuẩn bị theo tỉ lệ nào?",
+   "relevant": [
+    "aspect"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Trang trinh bay nen chuan bi theo ti le nao?",
+   "relevant": [
+    "aspect"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which aspect ratio suits the presentation projector?",
+   "relevant": [
+    "aspect"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Slides cần aspect ratio nào?",
+   "relevant": [
+    "aspect"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Slide ratio",
+   "relevant": [
+    "aspect"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Mỗi nhãn cần thông tin nào về lô?",
+   "relevant": [
+    "label"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Moi nhan can thong tin nao ve lo?",
+   "relevant": [
+    "label"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What details belong on a sample label?",
+   "relevant": [
+    "label"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Sample label chứa lot và thông tin gì?",
+   "relevant": [
+    "label"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Nhãn mẫu",
+   "relevant": [
+    "label"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Bài tập ngôn ngữ Java cần bộ phát triển nào?",
+   "relevant": [
+    "java"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Bai tap ngon ngu Java can bo phat trien nao?",
+   "relevant": [
+    "java"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which development kit is needed for the Java exercises?",
+   "relevant": [
+    "java"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Java exercises yêu cầu version JDK nào?",
+   "relevant": [
+    "java"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Java language",
+   "relevant": [
+    "java"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Nhóm địa lý sẽ ghé thăm hòn đảo nào?",
+   "relevant": [
+    "island"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Nhom dia ly se ghe tham hon dao nao?",
+   "relevant": [
+    "island"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which island is on the geography team's itinerary?",
+   "relevant": [
+    "island"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Geography trip ghé island nào?",
+   "relevant": [
+    "island"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Đảo Java",
+   "relevant": [
+    "island"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Khách vào xưởng bằng lối nào?",
+   "relevant": [
+    "access"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Khach vao xuong bang loi nao?",
+   "relevant": [
+    "access"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Where should a visitor enter the workshop?",
+   "relevant": [
+    "access"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Visitor vào reception hay delivery gate?",
+   "relevant": [
+    "access"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Visitor entrance",
+   "relevant": [
+    "access"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Xác minh gói bàn giao nguyên vẹn bằng cách nào?",
+   "relevant": [
+    "hash"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Xac minh goi ban giao nguyen ven bang cach nao?",
+   "relevant": [
+    "hash"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which digest verifies the handoff package?",
+   "relevant": [
+    "hash"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Handoff package dùng hash gì?",
+   "relevant": [
+    "hash"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Mã kiểm tra",
+   "relevant": [
+    "hash"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Màn hình tự ngủ khi không thao tác bao lâu?",
+   "relevant": [
+    "sleep"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Man hinh tu ngu khi khong thao tac bao lau?",
+   "relevant": [
+    "sleep"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "How long before an idle screen turns off?",
+   "relevant": [
+    "sleep"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Screen timeout khi idle mấy phút?",
+   "relevant": [
+    "sleep"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Display sleep",
+   "relevant": [
+    "sleep"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Tôi đang muốn học kỹ năng âm nhạc nào?",
+   "relevant": [
+    "music"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Toi dang muon hoc ky nang am nhac nao?",
+   "relevant": [
+    "music"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which notation am I aiming to learn?",
+   "relevant": [
+    "music"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Music learning goal về clef nào?",
+   "relevant": [
+    "music"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Mục tiêu học",
+   "relevant": [
+    "music"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Gói lưu trữ để trao đổi dùng định dạng nào?",
+   "relevant": [
+    "zip"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Goi luu tru de trao doi dung dinh dang nao?",
+   "relevant": [
+    "zip"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "Which container replaced the previous interchange archive?",
+   "relevant": [
+    "zip"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Archive dùng ZIP hay TAR?",
+   "relevant": [
+    "zip"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Archive format",
+   "relevant": [
+    "zip"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Ưu tiên phiếu trợ giúp dựa vào yếu tố gì?",
+   "relevant": [
+    "ticket"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Uu tien phieu tro giup dua vao yeu to gi?",
+   "relevant": [
+    "ticket"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "How are support requests prioritized?",
+   "relevant": [
+    "ticket"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Ticket priority dựa vào impact hay arrival?",
+   "relevant": [
+    "ticket"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "exact",
+   "text": "Xếp hàng hỗ trợ",
+   "relevant": [
+    "ticket"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "paraphrase",
+   "text": "Bàn chỉnh sửa cần loại chuột nào?",
+   "relevant": [
+    "accessory"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "accentless",
+   "text": "Ban chinh sua can loai chuot nao?",
+   "relevant": [
+    "accessory"
+   ],
+   "cross": true
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "paraphrase",
+   "text": "What kind of pointing device do I want at the editing desk?",
+   "relevant": [
+    "accessory"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "mixed",
+   "text": "Editing station dùng wired hay wireless mouse?",
+   "relevant": [
+    "accessory"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "exact",
+   "text": "Mouse preference",
+   "relevant": [
+    "accessory"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "unanswerable",
+   "text": "What does the café lease cost?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "unanswerable",
+   "text": "Vé phà có giá bao nhiêu?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "mixed",
+   "kind": "unanswerable",
+   "text": "Deadline thanh toán tiền bảo hiểm là khi nào?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "unanswerable",
+   "text": "Nha kho nuoi bao nhieu con meo?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "unanswerable",
+   "text": "What was the withdrawn booking fee?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "unanswerable",
+   "text": "Phí đặt chỗ đã xóa là bao nhiêu?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "unanswerable",
+   "text": "At what time does the violet locker open?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "unanswerable",
+   "text": "Buổi tập riêng diễn ra khi nào?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "unanswerable",
+   "text": "Who referees the football match?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi-ascii",
+   "kind": "unanswerable",
+   "text": "Gia thue rap hat hom qua la bao nhieu?",
+   "relevant": [],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "negation-correction-ambiguity",
+   "text": "Which store was discontinued for Cedar?",
+   "relevant": [
+    "db"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "negation-correction-ambiguity",
+   "text": "Tuần tính phí có bắt đầu thứ Hai không?",
+   "relevant": [
+    "bill"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "vi",
+   "kind": "negation-correction-ambiguity",
+   "text": "Nhóm có gói dữ liệu bằng TAR như trước không?",
+   "relevant": [
+    "zip"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "negation-correction-ambiguity",
+   "text": "Why are we avoiding comma-separated output?",
+   "relevant": [
+    "export"
+   ],
+   "cross": false
+  },
+  {
+   "split": "held",
+   "language": "en",
+   "kind": "negation-correction-ambiguity",
+   "text": "Which Java is an island rather than a programming language?",
+   "relevant": [
+    "island"
+   ],
+   "cross": false
+  }
+ ]
+}

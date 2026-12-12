@@ -1,0 +1,8 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "second-brain-workspace",
+  "description": "Dedicated local protected window: native invalidation listening only. Repository commands require separate live native admission and purpose grants.",
+  "platforms": ["windows"],
+  "windows": ["second-brain-workspace"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}

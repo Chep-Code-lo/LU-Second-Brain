@@ -1,0 +1,674 @@
+{
+ "records": [
+  {
+   "id": "r00",
+   "title": "Nimbus",
+   "body": "Nimbus (DV310): the kiln temperature is 93 °C.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r00x",
+   "title": "Nimbus Annex",
+   "body": "Nimbus Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r01",
+   "title": "Amberleaf",
+   "body": "Amberleaf (DV311): định dạng lưu trữ là CBOR.",
+   "kind": "document",
+   "state": "active",
+   "lang": "vi"
+  },
+  {
+   "id": "r01x",
+   "title": "Amberleaf Annex",
+   "body": "Amberleaf Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r02",
+   "title": "Piper",
+   "body": "Piper (DV312): the delivery distance is 9 km.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r02x",
+   "title": "Piper Annex",
+   "body": "Piper Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r03",
+   "title": "Aster",
+   "body": "Aster (DV313): the battery voltage is 12 V.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r03x",
+   "title": "Aster Annex",
+   "body": "Aster Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r04",
+   "title": "Elm",
+   "body": "Elm (DV314): vị trí bàn là east wing.",
+   "kind": "memory",
+   "state": "active",
+   "lang": "vi"
+  },
+  {
+   "id": "r04x",
+   "title": "Elm Annex",
+   "body": "Elm Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r05",
+   "title": "Ochre",
+   "body": "Ochre (DV315): the label color is copper.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "r05x",
+   "title": "Ochre Annex",
+   "body": "Ochre Annex has a separate calibration log. Its custodian signs each page.",
+   "kind": "document",
+   "state": "active",
+   "lang": "en"
+  },
+  {
+   "id": "foreign",
+   "title": "foreign",
+   "kind": "memory",
+   "lang": "en",
+   "state": "foreign",
+   "body": "Nimbus has an alternative kiln temperature in an unreleased notebook."
+  },
+  {
+   "id": "private",
+   "title": "private",
+   "kind": "memory",
+   "lang": "en",
+   "state": "private",
+   "body": "Amberleaf has an alternative archive format in an unreleased notebook."
+  },
+  {
+   "id": "deleted",
+   "title": "deleted",
+   "kind": "memory",
+   "lang": "en",
+   "state": "deleted",
+   "body": "Piper has an alternative delivery distance in an unreleased notebook."
+  },
+  {
+   "id": "superseded",
+   "title": "superseded",
+   "kind": "memory",
+   "lang": "en",
+   "state": "superseded",
+   "body": "Aster has an alternative battery voltage in an unreleased notebook."
+  }
+ ],
+ "queries": [
+  {
+   "text": "For Nimbus, which heat setting dries the samples?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Nimbus",
+   "cross": false
+  },
+  {
+   "text": "Mẫu cần sấy nóng đến mức nào với Nimbus?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Nimbus",
+   "cross": true
+  },
+  {
+   "text": "DV310 kiln temperature?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Nimbus",
+   "cross": false
+  },
+  {
+   "text": "nhiet do lo say cua nimbus?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Nimbus",
+   "cross": true
+  },
+  {
+   "text": "Nimbus có kiln temperature là gì?",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r00"
+   ],
+   "family": "Nimbus",
+   "cross": false
+  },
+  {
+   "text": "What is the battery voltage for Nimbus?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Nimbus",
+   "cross": false
+  },
+  {
+   "text": "Nimbus Annex: kiln temperature?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Nimbus",
+   "cross": false
+  },
+  {
+   "text": "DV3109 nhiệt độ lò sấy?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Nimbus",
+   "cross": true
+  },
+  {
+   "text": "Nimbus do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Nimbus",
+   "cross": true
+  },
+  {
+   "text": "kiln temperature of Nimbus or Nimbus Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Nimbus",
+   "cross": false
+  },
+  {
+   "text": "For Amberleaf, which encoding holds the deposit?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Amberleaf",
+   "cross": true
+  },
+  {
+   "text": "Dùng kiểu tệp nào để nộp bài với Amberleaf?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Amberleaf",
+   "cross": false
+  },
+  {
+   "text": "DV311 archive format?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Amberleaf",
+   "cross": true
+  },
+  {
+   "text": "dinh dang luu tru cua amberleaf?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Amberleaf",
+   "cross": false
+  },
+  {
+   "text": "Amberleaf có archive format là gì?",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r01"
+   ],
+   "family": "Amberleaf",
+   "cross": false
+  },
+  {
+   "text": "What is the desk location for Amberleaf?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Amberleaf",
+   "cross": true
+  },
+  {
+   "text": "Amberleaf Annex: archive format?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Amberleaf",
+   "cross": true
+  },
+  {
+   "text": "DV3119 định dạng lưu trữ?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Amberleaf",
+   "cross": false
+  },
+  {
+   "text": "Amberleaf do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Amberleaf",
+   "cross": false
+  },
+  {
+   "text": "archive format of Amberleaf or Amberleaf Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Amberleaf",
+   "cross": false
+  },
+  {
+   "text": "For Piper, how far is one shipment?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Piper",
+   "cross": false
+  },
+  {
+   "text": "Một chuyến hàng đi bao xa với Piper?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Piper",
+   "cross": true
+  },
+  {
+   "text": "DV312 delivery distance?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Piper",
+   "cross": false
+  },
+  {
+   "text": "quang duong van chuyen cua piper?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Piper",
+   "cross": true
+  },
+  {
+   "text": "Piper có delivery distance là gì?",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r02"
+   ],
+   "family": "Piper",
+   "cross": false
+  },
+  {
+   "text": "What is the label color for Piper?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Piper",
+   "cross": false
+  },
+  {
+   "text": "Piper Annex: delivery distance?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Piper",
+   "cross": false
+  },
+  {
+   "text": "DV3129 quãng đường vận chuyển?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Piper",
+   "cross": true
+  },
+  {
+   "text": "Piper do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Piper",
+   "cross": true
+  },
+  {
+   "text": "delivery distance of Piper or Piper Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Piper",
+   "cross": false
+  },
+  {
+   "text": "For Aster, what is the supply potential?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Aster",
+   "cross": false
+  },
+  {
+   "text": "Nguồn cấp bao nhiêu vôn với Aster?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Aster",
+   "cross": true
+  },
+  {
+   "text": "DV313 battery voltage?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Aster",
+   "cross": false
+  },
+  {
+   "text": "dien ap pin cua aster?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Aster",
+   "cross": true
+  },
+  {
+   "text": "Aster có battery voltage là gì?",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r03"
+   ],
+   "family": "Aster",
+   "cross": false
+  },
+  {
+   "text": "What is the kiln temperature for Aster?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Aster",
+   "cross": false
+  },
+  {
+   "text": "Aster Annex: battery voltage?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Aster",
+   "cross": false
+  },
+  {
+   "text": "DV3139 điện áp pin?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Aster",
+   "cross": true
+  },
+  {
+   "text": "Aster do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Aster",
+   "cross": true
+  },
+  {
+   "text": "battery voltage of Aster or Aster Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Aster",
+   "cross": false
+  },
+  {
+   "text": "For Elm, where is the front counter?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Elm",
+   "cross": true
+  },
+  {
+   "text": "Tìm quầy trực ở đâu với Elm?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Elm",
+   "cross": false
+  },
+  {
+   "text": "DV314 desk location?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Elm",
+   "cross": true
+  },
+  {
+   "text": "vi tri ban cua elm?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Elm",
+   "cross": false
+  },
+  {
+   "text": "Elm có desk location là gì?",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r04"
+   ],
+   "family": "Elm",
+   "cross": false
+  },
+  {
+   "text": "What is the archive format for Elm?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Elm",
+   "cross": true
+  },
+  {
+   "text": "Elm Annex: desk location?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Elm",
+   "cross": true
+  },
+  {
+   "text": "DV3149 vị trí bàn?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Elm",
+   "cross": false
+  },
+  {
+   "text": "Elm do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Elm",
+   "cross": false
+  },
+  {
+   "text": "desk location of Elm or Elm Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Elm",
+   "cross": false
+  },
+  {
+   "text": "For Ochre, what hue identifies the sample?",
+   "language": "en",
+   "kind": "paraphrase",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Ochre",
+   "cross": false
+  },
+  {
+   "text": "Mẫu được nhận biết bằng màu gì với Ochre?",
+   "language": "vi",
+   "kind": "paraphrase",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Ochre",
+   "cross": true
+  },
+  {
+   "text": "DV315 label color?",
+   "language": "en",
+   "kind": "identifier",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Ochre",
+   "cross": false
+  },
+  {
+   "text": "mau nhan cua ochre?",
+   "language": "ascii",
+   "kind": "accentless",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Ochre",
+   "cross": true
+  },
+  {
+   "text": "Ochre có label color là gì?",
+   "language": "mixed",
+   "kind": "mixed",
+   "relevant": [
+    "r05"
+   ],
+   "family": "Ochre",
+   "cross": false
+  },
+  {
+   "text": "What is the delivery distance for Ochre?",
+   "language": "en",
+   "kind": "missing-field",
+   "relevant": [],
+   "family": "Ochre",
+   "cross": false
+  },
+  {
+   "text": "Ochre Annex: label color?",
+   "language": "en",
+   "kind": "near-duplicate",
+   "relevant": [],
+   "family": "Ochre",
+   "cross": false
+  },
+  {
+   "text": "DV3159 màu nhãn?",
+   "language": "vi",
+   "kind": "wrong-id",
+   "relevant": [],
+   "family": "Ochre",
+   "cross": true
+  },
+  {
+   "text": "Ochre do ai tài trợ?",
+   "language": "vi",
+   "kind": "missing-evidence",
+   "relevant": [],
+   "family": "Ochre",
+   "cross": true
+  },
+  {
+   "text": "label color of Ochre or Ochre Annex, which one applies?",
+   "language": "mixed",
+   "kind": "ambiguous",
+   "relevant": [],
+   "family": "Ochre",
+   "cross": false
+  }
+ ]
+}

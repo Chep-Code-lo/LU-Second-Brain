@@ -1,0 +1,368 @@
+{
+  "updated": "2026-09-22",
+  "monthly_eur": 19,
+  "monthly_credits": 900000,
+  "plans": {
+    "hosted": {
+      "monthly_eur": 19,
+      "annual_eur": 190,
+      "monthly_credits": 900000
+    },
+    "hosted-pro": {
+      "monthly_eur": 49,
+      "annual_eur": 490,
+      "monthly_credits": 2350000
+    },
+    "hosted-max": {
+      "monthly_eur": 99,
+      "annual_eur": 990,
+      "monthly_credits": 5000000
+    }
+  },
+  "flash_daily_tokens": 500000,
+  "flash_models_by_tier": {
+    "hosted": 11,
+    "hosted-pro": 12,
+    "hosted-max": 12
+  },
+  "included_flash_models": {
+    "hosted": [
+      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "inclusionAI/Ling-3.0-flash",
+      "google/gemma-4-26B-A4B-it",
+      "openai/gpt-oss-120b",
+      "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "Qwen/Qwen3-32B",
+      "Qwen/Qwen3.5-9B",
+      "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "google/gemma-4-31B-it-turbo",
+      "openai/gpt-oss-20b",
+      "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+    ],
+    "hosted-pro": [
+      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "inclusionAI/Ling-3.0-flash",
+      "google/gemma-4-26B-A4B-it",
+      "zai-org/GLM-5.3-Flash",
+      "openai/gpt-oss-120b",
+      "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "Qwen/Qwen3-32B",
+      "Qwen/Qwen3.5-9B",
+      "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "google/gemma-4-31B-it-turbo",
+      "openai/gpt-oss-20b",
+      "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+    ],
+    "hosted-max": [
+      "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "inclusionAI/Ling-3.0-flash",
+      "google/gemma-4-26B-A4B-it",
+      "zai-org/GLM-5.3-Flash",
+      "openai/gpt-oss-120b",
+      "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "Qwen/Qwen3-32B",
+      "Qwen/Qwen3.5-9B",
+      "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "google/gemma-4-31B-it-turbo",
+      "openai/gpt-oss-20b",
+      "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+    ]
+  },
+  "api_keys_always_metered": true,
+  "models": [
+    {
+      "id": "chroma",
+      "name": "Chroma Uncensored",
+      "kind": "image",
+      "credits_per_run": 1500,
+      "full_wallet_runs": 600,
+      "runs_by_plan": {
+        "hosted": 600,
+        "hosted-pro": 1566,
+        "hosted-max": 3333
+      },
+      "seconds": null,
+      "specialized": false
+    },
+    {
+      "id": "prefect-pony",
+      "name": "Prefect Pony XL Uncensored",
+      "kind": "image",
+      "credits_per_run": 1500,
+      "full_wallet_runs": 600,
+      "runs_by_plan": {
+        "hosted": 600,
+        "hosted-pro": 1566,
+        "hosted-max": 3333
+      },
+      "seconds": null,
+      "specialized": false
+    },
+    {
+      "id": "neta-lumina",
+      "name": "Neta Lumina (anime) Uncensored",
+      "kind": "image",
+      "credits_per_run": 1000,
+      "full_wallet_runs": 900,
+      "runs_by_plan": {
+        "hosted": 900,
+        "hosted-pro": 2350,
+        "hosted-max": 5000
+      },
+      "seconds": null,
+      "specialized": false
+    },
+    {
+      "id": "z-image",
+      "name": "Z-Image Base",
+      "kind": "image",
+      "credits_per_run": 1000,
+      "full_wallet_runs": 900,
+      "runs_by_plan": {
+        "hosted": 900,
+        "hosted-pro": 2350,
+        "hosted-max": 5000
+      },
+      "seconds": null,
+      "specialized": false
+    },
+    {
+      "id": "jib-mix-qwen",
+      "name": "JibMix Qwen",
+      "kind": "image",
+      "credits_per_run": 2000,
+      "full_wallet_runs": 450,
+      "runs_by_plan": {
+        "hosted": 450,
+        "hosted-pro": 1175,
+        "hosted-max": 2500
+      },
+      "seconds": null,
+      "specialized": false
+    },
+    {
+      "id": "wan-2.2-realism",
+      "name": "Wan 2.2 Realism",
+      "kind": "image",
+      "credits_per_run": 2500,
+      "full_wallet_runs": 360,
+      "runs_by_plan": {
+        "hosted": 360,
+        "hosted-pro": 940,
+        "hosted-max": 2000
+      },
+      "seconds": null,
+      "specialized": false
+    },
+    {
+      "id": "wan-2.2-spicy",
+      "name": "Wan 2.2 Uncensored",
+      "kind": "video",
+      "credits_per_run": 15000,
+      "full_wallet_runs": 60,
+      "runs_by_plan": {
+        "hosted": 60,
+        "hosted-pro": 156,
+        "hosted-max": 333
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "ltx-2.3-spicy",
+      "name": "LTX 2.3 Uncensored",
+      "kind": "video",
+      "credits_per_run": 10000,
+      "full_wallet_runs": 90,
+      "runs_by_plan": {
+        "hosted": 90,
+        "hosted-pro": 235,
+        "hosted-max": 500
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "wan-2.6-spicy",
+      "name": "Wan 2.6 Uncensored",
+      "kind": "video",
+      "credits_per_run": 50000,
+      "full_wallet_runs": 18,
+      "runs_by_plan": {
+        "hosted": 18,
+        "hosted-pro": 47,
+        "hosted-max": 100
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "wan-2.7-spicy",
+      "name": "Wan 2.7 Uncensored",
+      "kind": "video",
+      "credits_per_run": 50000,
+      "full_wallet_runs": 18,
+      "runs_by_plan": {
+        "hosted": 18,
+        "hosted-pro": 47,
+        "hosted-max": 100
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "minimax-h3-spicy",
+      "name": "MiniMax H3 Uncensored",
+      "kind": "video",
+      "credits_per_run": 20000,
+      "full_wallet_runs": 45,
+      "runs_by_plan": {
+        "hosted": 45,
+        "hosted-pro": 117,
+        "hosted-max": 250
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "seedance-1.5-pro-spicy",
+      "name": "Seedance 1.5 Pro Uncensored",
+      "kind": "video",
+      "credits_per_run": 26000,
+      "full_wallet_runs": 34,
+      "runs_by_plan": {
+        "hosted": 34,
+        "hosted-pro": 90,
+        "hosted-max": 192
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "seedance-2.5-spicy",
+      "name": "Seedance 2.5 Uncensored",
+      "kind": "video",
+      "credits_per_run": 90000,
+      "full_wallet_runs": 10,
+      "runs_by_plan": {
+        "hosted": 10,
+        "hosted-pro": 26,
+        "hosted-max": 55
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "seedance-2.0-spicy",
+      "name": "Seedance 2.0 Uncensored",
+      "kind": "video",
+      "credits_per_run": 60000,
+      "full_wallet_runs": 15,
+      "runs_by_plan": {
+        "hosted": 15,
+        "hosted-pro": 39,
+        "hosted-max": 83
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "seedance-2.0-fast-spicy",
+      "name": "Seedance 2.0 Fast Uncensored",
+      "kind": "video",
+      "credits_per_run": 50000,
+      "full_wallet_runs": 18,
+      "runs_by_plan": {
+        "hosted": 18,
+        "hosted-pro": 47,
+        "hosted-max": 100
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "vidu-q3-spicy",
+      "name": "Vidu Q3 Uncensored",
+      "kind": "video",
+      "credits_per_run": 35000,
+      "full_wallet_runs": 25,
+      "runs_by_plan": {
+        "hosted": 25,
+        "hosted-pro": 67,
+        "hosted-max": 142
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "open-video",
+      "name": "OpenVideo",
+      "kind": "video",
+      "credits_per_run": 10000,
+      "full_wallet_runs": 90,
+      "runs_by_plan": {
+        "hosted": 90,
+        "hosted-pro": 235,
+        "hosted-max": 500
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "open-video-lora",
+      "name": "OpenVideo + Style LoRA",
+      "kind": "video",
+      "credits_per_run": 15000,
+      "full_wallet_runs": 60,
+      "runs_by_plan": {
+        "hosted": 60,
+        "hosted-pro": 156,
+        "hosted-max": 333
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "wan-3.0-spicy",
+      "name": "Wan 3.0 Uncensored",
+      "kind": "video",
+      "credits_per_run": 25000,
+      "full_wallet_runs": 36,
+      "runs_by_plan": {
+        "hosted": 36,
+        "hosted-pro": 94,
+        "hosted-max": 200
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "wan-3.0-prime-spicy",
+      "name": "Wan 3.0 Prime Uncensored",
+      "kind": "video",
+      "credits_per_run": 37500,
+      "full_wallet_runs": 24,
+      "runs_by_plan": {
+        "hosted": 24,
+        "hosted-pro": 62,
+        "hosted-max": 133
+      },
+      "seconds": 5,
+      "specialized": false
+    },
+    {
+      "id": "wan-2.2-spicy-extend",
+      "name": "Wan 2.2 Uncensored Extend",
+      "kind": "video",
+      "credits_per_run": 15000,
+      "full_wallet_runs": 60,
+      "runs_by_plan": {
+        "hosted": 60,
+        "hosted-pro": 156,
+        "hosted-max": 333
+      },
+      "seconds": 5,
+      "specialized": true
+    }
+  ]
+}

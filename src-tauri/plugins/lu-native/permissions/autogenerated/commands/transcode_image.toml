@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-transcode-image"
+description = "Enables the transcode_image command without any pre-configured scope."
+commands.allow = ["transcode_image"]
+
+[[permission]]
+identifier = "deny-transcode-image"
+description = "Denies the transcode_image command without any pre-configured scope."
+commands.deny = ["transcode_image"]

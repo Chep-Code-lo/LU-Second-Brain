@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qwen 3.8 Max Explained: Alibaba's 2.4T Flagship Goes Open Weight</title>
+<meta name="description" content="Qwen 3.8 Max is Alibaba's 2.4 trillion parameter MoE with 1M context and image plus video input. Specs, benchmarks, API pricing, and the open weights promise.">
+<meta name="keywords" content="qwen 3.8 max, qwen 3.8, qwen 3.8 release, qwen 3.8 specs, qwen 3.8 api, qwen 3.8 open weights, qwen 3.8 benchmarks, alibaba qwen 3.8, qwen 3.8 max review">
+<meta property="og:title" content="Qwen 3.8 Max Explained: Alibaba's 2.4T Flagship Goes Open Weight">
+<meta property="og:description" content="Everything known about Qwen 3.8 Max: 2.4T MoE architecture, 1M context, benchmarks, API pricing, and the promised open weights for the Max and the 27B.">
+<meta property="og:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+<meta property="og:url" content="https://locallyuncensored.com/blog/qwen-3-8-max-explained.html">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-08-03">
+<meta property="article:author" content="PurpleDoubleD">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="Qwen 3.8">
+<meta property="article:tag" content="Open Weights">
+<meta property="article:tag" content="Local AI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Qwen 3.8 Max Explained: Alibaba's 2.4T Flagship Goes Open Weight">
+<meta name="twitter:description" content="Specs, benchmarks, API pricing, and the open weights promise for Alibaba's biggest model yet.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+<link rel="canonical" href="https://locallyuncensored.com/blog/qwen-3-8-max-explained.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="../favicon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Qwen 3.8 Max Explained: Alibaba's 2.4T Flagship Goes Open Weight","description":"Everything known about Qwen 3.8 Max as of August 2026: the 2.4 trillion parameter MoE architecture, 1 million token context window, image and video input, benchmark scores, API pricing, and the promised open weights release for both the Max and the 27B.","image":"https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png","datePublished":"2026-08-03","dateModified":"2026-08-14","author":{"@type":"Person","name":"PurpleDoubleD","url":"https://github.com/PurpleDoubleD"},"publisher":{"@type":"Organization","name":"Locally Uncensored","url":"https://locallyuncensored.com/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://locallyuncensored.com/blog/qwen-3-8-max-explained.html"},"keywords":"qwen 3.8 max, qwen 3.8 release, qwen 3.8 specs, qwen 3.8 api, qwen 3.8 open weights, alibaba qwen 3.8"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Qwen 3.8 Max?","acceptedAnswer":{"@type":"Answer","text":"Qwen 3.8 Max is Alibaba's flagship model, generally available since August 3, 2026 after a preview at the World AI Conference on July 19. It is a Mixture of Experts model with roughly 2.4 trillion total parameters, a 1 million token context window, and it accepts text, image, and video input. It is the largest and most capable model in the Qwen family to date."}},{"@type":"Question","name":"Is Qwen 3.8 open source?","acceptedAnswer":{"@type":"Answer","text":"Partly. Both checkpoints are public, on different terms. Qwen 3.8 27B, published August 13 2026, is Apache 2.0. The 2.4T Max checkpoint, published August 12 2026 as Qwen/Qwen3.8-2.4T-A95B, carries Alibaba own qwen3.8-max licence rather than Apache, so it is open weight rather than open source."}},{"@type":"Question","name":"How much does the Qwen 3.8 Max API cost?","acceptedAnswer":{"@type":"Answer","text":"Official pricing is 2 dollars per million input tokens and 6 dollars per million output tokens, with cache reads from 0.17 dollars per million. The API is served through OpenAI compatible and DashScope endpoints."}},{"@type":"Question","name":"Is Qwen 3.8 Max better than Claude or GPT?","acceptedAnswer":{"@type":"Answer","text":"On the Arena.AI leaderboard it immediately became the highest ranking Chinese model for text, while still trailing Anthropic's Claude Fable 5. Alibaba's own claim is second only to Fable 5. Launch scores include 92.6 on GPQA Diamond and 86.6 on Terminal-Bench 2.1, but independent verification is thin this early."}},{"@type":"Question","name":"Can I run Qwen 3.8 on my own computer?","acceptedAnswer":{"@type":"Answer","text":"Not the Max: at 2.4 trillion parameters, even a 4 bit quantization is around 1.2 terabytes of weights, which is datacenter territory. The Qwen 3.8 27B released alongside it is the local story: measured, Q4_K_M is 17.1 GB, so a 24 GB card is the comfortable home and a 16 GB card wants IQ4_XS at 15.7 GB."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://locallyuncensored.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://locallyuncensored.com/blog/"},{"@type":"ListItem","position":3,"name":"Qwen 3.8 Max Explained: Alibaba's 2.4T Flagship Goes Open Weight","item":"https://locallyuncensored.com/blog/qwen-3-8-max-explained.html"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lu.css">
+<script defer src="/assets/lu.js"></script>
+  <script data-goatcounter="https://purple47.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<nav class="lu-nav">
+  <a class="lu-nav-brand" href="/" aria-label="Locally Uncensored">
+    <span class="lu-mono" data-mono="nav" data-size="40" aria-hidden="true"></span>
+    <span class="lu-nav-word">Locally <span class="accent">Uncensored</span></span>
+  </a>
+  <div class="lu-nav-links" id="lu-nav-links">
+    <a class="lu-nav-link" href="/">Home</a>
+    <a class="lu-nav-link" href="/pricing/">Pricing</a>
+    <a class="lu-nav-link" href="/blog/">Blog</a>
+    <a class="lu-nav-link" href="/guide/">Guide</a>
+    <a class="lu-nav-link" href="/remote-access/">Remote</a>
+  </div>
+  <div class="lu-nav-right">
+    <a class="lu-nav-icon" href="https://github.com/PurpleDoubleD/locally-uncensored" title="GitHub" aria-label="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.21.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5Z"/></svg><span class="lu-nav-badge">4200+&#8202;⭐</span></a>
+    <a class="lu-nav-icon discord" href="https://locallyuncensored.com/discord" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0c-.16-.38-.4-.87-.6-1.23a19.7 19.7 0 0 0-4.87 1.37C.55 8.9-.32 13.3.11 17.63a19.9 19.9 0 0 0 6 3.03c.48-.66.9-1.36 1.27-2.1-.7-.26-1.36-.58-1.99-.96.17-.12.33-.25.49-.38a14.2 14.2 0 0 0 12.24 0c.16.13.32.26.49.38-.63.38-1.3.7-2 .96.37.74.8 1.44 1.27 2.1a19.8 19.8 0 0 0 6-3.03c.5-5.03-.85-9.39-3.55-13.26ZM8.02 15c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.94 2.42-2.15 2.42Z"/></svg><span class="lu-nav-badge">1700+&#8202;<span style="font-size:0.715em">🟢</span></span></a>
+    <span class="lu-nav-sep"></span>
+    <div class="switch" id="theme-switch" role="button" aria-label="Toggle theme"></div>
+    <a class="he-cta" href="/pricing/" aria-label="LU Cloud plans and what they include"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>Cloud</a>
+    <a class="lu-nav-dl" href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download</a>
+    <button type="button" class="lu-nav-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<div class="container lu-doc">
+  <div class="breadcrumb"><a href="../">Locally Uncensored</a> / <a href="./">Blog</a> / This Post</div>
+
+  <div class="post-meta">
+    <span class="post-tag">News</span>
+    <span>Updated August 14, 2026</span>
+    <span>·</span>
+    <span>8 min read</span>
+  </div>
+
+  <article>
+    <h1>Qwen 3.8 Max Explained: Alibaba's 2.4T Flagship Goes Open Weight</h1>
+
+    <p><strong>Update, August 14, 2026:</strong> the weights are out, and the licence is not what the precedent suggested. The Max checkpoint went up on Hugging Face on <strong>August 12</strong> as <code>Qwen/Qwen3.8-2.4T-A95B</code> under Alibaba's own <strong>qwen3.8-max</strong> terms, which is <em>not</em> Apache 2.0, so read them before you build on it. The consumer sized <strong>Qwen 3.8 27B</strong> followed on August 13 and <em>is</em> Apache 2.0. If you came here to find out what you can actually run, that is the one: see <a href="how-to-run-qwen-3-8-27b-locally.html">How to Run Qwen 3.8 27B Locally</a> for measured file sizes and the setup traps.</p>
+
+    <p>On August 3, 2026, Alibaba made <strong>Qwen 3.8 Max</strong> generally available, two weeks after teasing it at the World AI Conference in Shanghai. It is the largest model the Qwen team has ever shipped: roughly 2.4 trillion parameters, a 1 million token context window, image and video input, and launch benchmarks that put it at the top of the open ecosystem. The kicker for people like us: Alibaba says an open weight checkpoint follows within the week, and a much smaller <strong>Qwen 3.8 27B</strong> goes open weight at the same time.</p>
+
+    <p>Here is everything actually known so far, what is claim versus fact, and why the 27B sibling might matter more to you than the headline model.</p>
+
+    <h2>What Qwen 3.8 Max Is</h2>
+
+    <p>Qwen 3.8 Max is a sparse Mixture of Experts (MoE) model. The 2.4 trillion number is the <em>total</em> parameter count; launch coverage puts the active set around 95 billion per token, which is what keeps inference costs sane. It takes text, images, and video as input and answers in text, and it is positioned squarely at coding and agent workloads: function calling, structured outputs, and a set of built in tools (code interpreter, web search, web extractor, and image search) ship with the API.</p>
+
+    <p>The rollout started as a preview on July 19 at WAIC, ran through Alibaba's subscription platforms at a discount, and reached general availability today through OpenAI compatible and DashScope endpoints. The API also speaks the Anthropic request format, a first for the Qwen line.</p>
+
+    <h2>The Spec Sheet</h2>
+
+    <table>
+      <thead><tr><th>Spec</th><th>Qwen 3.8 Max</th></tr></thead>
+      <tbody>
+        <tr><td>Total parameters</td><td>~2.4 trillion (MoE)</td></tr>
+        <tr><td>Active parameters</td><td>~95 billion per token (launch coverage; not confirmed in a model card)</td></tr>
+        <tr><td>Context window</td><td>1,000,000 tokens (max input 991K, output up to 131K)</td></tr>
+        <tr><td>Reasoning</td><td>Yes, with a thinking budget up to 262K tokens</td></tr>
+        <tr><td>Modalities</td><td>Text, image, and video input; text output</td></tr>
+        <tr><td>API price</td><td>$2 / M input, $6 / M output, cache reads from $0.17</td></tr>
+        <tr><td>Open weights</td><td>Live since August 12, 2026 as <code>Qwen/Qwen3.8-2.4T-A95B</code>; the 27B followed August 13</td></tr>
+        <tr><td>License</td><td>qwen3.8-max, Alibaba's own terms, not Apache 2.0 (the 27B is Apache 2.0)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>The Benchmark Claims (Read the Fine Print)</h2>
+
+    <p>The launch numbers are strong: <strong>92.6 on GPQA Diamond</strong>, <strong>86.6 on Terminal-Bench 2.1</strong>, <strong>86.1 on OSWorld-Verified</strong>, and huge generational jumps on the agentic coding suites (FrontierSWE 73.5, up from 40.7 for its predecessor; DeepSWE 1.1 at 56.6, up from 21.6). On the crowdsourced Arena.AI leaderboard it immediately became the highest ranking Chinese model for text.</p>
+
+    <p>Two honest caveats. First, these are launch day, vendor picked numbers, and launch week scores have a history of shrinking in the wash. Second, even Alibaba's own framing is "second only to Claude Fable 5", so this is a claim about leading the open pack, not the frontier. That claim, at least, the Arena.AI ranking already supports.</p>
+
+    <p>The direction matters more than the decimals. The gap between open ecosystem models and the closed frontier keeps narrowing, and it is the Chinese labs (Qwen, Moonshot, DeepSeek, Zhipu) doing most of the narrowing. Qwen 3.8 Max is the strongest entry in that series yet.</p>
+
+    <h2>Pricing: Aggressive for a Flagship</h2>
+
+    <p>The API costs $2 per million input tokens and $6 per million output, with cache reads from $0.17. That significantly undercuts Western flagships and even beats Kimi K3's $3/$15. Rate limits at launch are generous too: 2 million tokens per minute and 15,000 requests per minute. Fine tuning, batch jobs, and prefix completion are supported from day one.</p>
+
+    <p>For working code and every access route that exists today, see the companion piece: <a href="how-to-run-qwen-3-8.html">How to Run Qwen 3.8 Max</a>.</p>
+
+    <h2>The Open Weights Were the Real Event</h2>
+
+    <p>Both checkpoints are public now, and the two halves came on different terms. The Max weights landed August 12 as <code>Qwen/Qwen3.8-2.4T-A95B</code> under a custom qwen3.8-max licence, so the Apache assumption in the original version of this post was wrong. The <strong>Qwen 3.8 27B</strong> landed August 13 under plain Apache 2.0, which does permit commercial hosting and fine tuning.</p>
+
+    <p>Why this matters more than launch day:</p>
+
+    <ul>
+      <li><strong>Independent hosting.</strong> Once the Max weights are out, neutral inference providers can serve it, prices fall further, and your prompts no longer have to route through Alibaba's cloud.</li>
+      <li><strong>Real benchmarks.</strong> The community can verify the launch claims instead of taking screenshots on faith.</li>
+      <li><strong>The 27B is the local story.</strong> A current generation Qwen at 27B should run on a 16 GB GPU at 4 bit, exactly like today's Qwen 3.6 27B does. And weights mean derivatives: quantizations, distills, and eventually the abliterated and heretic builds that the <a href="abliterated-models-guide.html">uncensored ecosystem</a> is built on. No weights, no freedom.</li>
+    </ul>
+
+    <p>Until the drop, treat Qwen 3.8 Max as a very impressive hosted product with an open promise attached.</p>
+
+    <h2>Can You Run It Locally?</h2>
+
+    <p>The Max: no, and it is worth being straight about that. A 2.4T parameter model at 4 bit quantization is around 1.2 terabytes of weights before you allocate a single byte of KV cache for that 1M context. That is multi node datacenter hardware, not a gaming PC.</p>
+
+    <p>We did the full math, including what the 27B changes and what belongs on your GPU today, in a companion piece: <a href="can-you-run-qwen-3-8-locally.html">Can You Run Qwen 3.8 Locally?</a> The one sentence preview: the Max stays in the datacenter, the 27B lands on your desk, and until it does, <a href="how-to-run-qwen-3-6-locally.html">Qwen 3.6</a> remains the best Qwen you can actually run.</p>
+
+    <p>LU Labs published the measured version of that math, so if you want the file size of every quant and the context cost per token, read how to <a href="https://lu-labs.ai/blog/how-to-run-qwen-3-8-27b-locally?src=luc-b-qwen-3-8-max-explained" target="_blank" rel="noopener">run Qwen 3.8 27B locally: VRAM table and setup</a>.</p>
+
+    <p>Wondering whether to wait for 3.8 or run 3.6 now? We lined them up: <a href="qwen-3-8-vs-qwen-3-6.html">Qwen 3.8 vs Qwen 3.6</a>.</p>
+
+    <h2>What This Means for Local AI</h2>
+
+    <p>Qwen is the family that open model people actually run. Its 3.6 generation powers some of the best <a href="best-uncensored-ai-models-2026.html">uncensored local models</a> of 2026, and its abliterated builds dominate the download charts. A new generation going open weight, with a consumer sized 27B in the same drop, is the best possible version of this news: frontier adjacent quality trickling straight down to hardware you own.</p>
+
+    <p>If you are new to local models, our <a href="how-to-run-ai-locally.html">beginner guide to running AI locally</a> and the <a href="run-uncensored-ai-locally.html">uncensored setup guide</a> get you from zero to a working chat in minutes with <a href="https://locallyuncensored.com/">Locally Uncensored</a>.</p>
+
+    <h2>FAQ</h2>
+
+    <h3>What is Qwen 3.8 Max?</h3>
+    <p>Alibaba's flagship model, generally available since August 3, 2026: a Mixture of Experts model with roughly 2.4 trillion total parameters, a 1 million token context window, and text, image, and video input. It is the most capable model in the Qwen family to date.</p>
+
+    <h3>Is Qwen 3.8 open source?</h3>
+    <p>Partly. The weights are public, but only one of the two is under an open licence. Qwen 3.8 27B is Apache 2.0. The 2.4T Max checkpoint, published as Qwen/Qwen3.8-2.4T-A95B, carries Alibaba's own qwen3.8-max terms, so treat it as open weight rather than open source.</p>
+
+    <h3>How much does the Qwen 3.8 Max API cost?</h3>
+    <p>$2 per million input tokens and $6 per million output tokens, with cache reads from $0.17. Served through OpenAI compatible and DashScope endpoints.</p>
+
+    <h3>Is Qwen 3.8 Max better than Claude or GPT?</h3>
+    <p>It is the top ranked Chinese model on Arena.AI and trails Claude Fable 5. Alibaba's own claim is "second only to Fable 5". Independent verification of the launch scores is still thin.</p>
+
+    <h3>Can I run Qwen 3.8 on my own computer?</h3>
+    <p>Not the Max (~1.2 TB at 4 bit). The Qwen 3.8 27B going open weight alongside it is the one for your GPU. See our <a href="can-you-run-qwen-3-8-locally.html">full hardware breakdown</a>.</p>
+
+    <h2>Getting Started with Local AI Today</h2>
+
+    <p>Max sized models need a datacenter, but everything up to about 70B runs beautifully at home, uncensored, private, and free:</p>
+
+    <pre><code>git clone https://github.com/PurpleDoubleD/locally-uncensored.git
+cd locally-uncensored
+# Windows: setup.bat | Linux: ./setup.sh</code></pre>
+
+    <p>Or grab the installer from the <a href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest">releases page</a>, open the Model Manager, and one click a model. When the 3.8 weights drop, we will cover the derivatives worth caring about.</p>
+
+    <hr>
+
+    <p><em>Locally Uncensored is AGPL-3.0 licensed and free to use. Built by <a href="https://github.com/PurpleDoubleD">PurpleDoubleD</a>.</em></p>
+    <h2>In the handbook</h2>
+
+    <ul>
+      <li><a href="/qwen/">All Qwen guides</a>, every generation on one page</li>
+      <li><a href="/guide/install/">Install and update</a>, the SmartScreen warning and how updates arrive</li>
+      <li><a href="/guide/chat/">Chat</a>, the model picker, the context window and thinking mode</li>
+      <li><a href="/guide/faq-and-glossary/">FAQ and glossary</a>, answers to the questions people really ask</li>
+    </ul>
+
+  </article>
+
+  <div class="post-footer">
+    <p>Want frontier adjacent AI on hardware you own?</p>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored" class="cta-btn" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+      Get Started on GitHub
+    </a>
+    <p style="margin-top:14px;margin-bottom:0">No GPU? LU Cloud runs in a browser, paid from credit packs that start at 15 EUR and need no subscription. <a href="/pricing/">See what it costs</a>.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-row footer-meta"><span>&copy; 2026 &middot; Locally Uncensored &middot; AGPL-3.0</span></div>
+  <div class="footer-row footer-links">
+    <a href="https://locallyuncensored.com/blog/">Blog</a>
+    <a href="https://locallyuncensored.com/guide/">Guide</a>
+    <a href="https://locallyuncensored.com/pricing/">Pricing</a>
+    <a href="https://locallyuncensored.com/cloud/">LU Cloud</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-chat-online/">Uncensored AI chat online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-image-generator-online/">Image generator online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-video-generator-online/">Video generator online</a>
+    <a href="https://locallyuncensored.com/unrestricted-ai/">Unrestricted AI</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-coding-agent/">AI coding agent</a>
+    <a href="https://locallyuncensored.com/alternatives/">Alternatives</a>
+    <a href="https://locallyuncensored.com/is-locally-uncensored-safe/">Is it safe?</a>
+    <a href="https://locallyuncensored.com/remote-access/">Remote access</a>
+    <a href="https://locallyuncensored.com/discord" target="_blank" rel="noopener">Discord</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored">GitHub</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/discussions">Discussions</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/issues">Issues</a>
+    <a href="https://reddit.com/user/GroundbreakingMall54">Reddit</a>
+    <a href="https://www.linkedin.com/in/david-drobnitza-locallyuncensored/" rel="me noopener" target="_blank">LinkedIn</a>
+    <a href="https://locallyuncensored.com/privacy/">Privacy</a>
+    <a href="https://locallyuncensored.com/terms/">Terms</a>
+    <a href="https://locallyuncensored.com/impressum/">Impressum</a>
+  </div>
+</footer>
+</body>
+</html>

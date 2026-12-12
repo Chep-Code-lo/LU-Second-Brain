@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-remote-client-cancel"
+description = "Enables the remote_client_cancel command without any pre-configured scope."
+commands.allow = ["remote_client_cancel"]
+
+[[permission]]
+identifier = "deny-remote-client-cancel"
+description = "Denies the remote_client_cancel command without any pre-configured scope."
+commands.deny = ["remote_client_cancel"]

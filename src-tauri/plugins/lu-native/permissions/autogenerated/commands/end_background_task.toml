@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-end-background-task"
+description = "Enables the end_background_task command without any pre-configured scope."
+commands.allow = ["end_background_task"]
+
+[[permission]]
+identifier = "deny-end-background-task"
+description = "Denies the end_background_task command without any pre-configured scope."
+commands.deny = ["end_background_task"]

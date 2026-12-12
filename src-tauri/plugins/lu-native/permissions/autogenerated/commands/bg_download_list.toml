@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-bg-download-list"
+description = "Enables the bg_download_list command without any pre-configured scope."
+commands.allow = ["bg_download_list"]
+
+[[permission]]
+identifier = "deny-bg-download-list"
+description = "Denies the bg_download_list command without any pre-configured scope."
+commands.deny = ["bg_download_list"]

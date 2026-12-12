@@ -1,0 +1,918 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PermissionFile",
+  "description": "Permission file that can define a default permission, a set of permissions or a list of inlined permissions.",
+  "type": "object",
+  "properties": {
+    "default": {
+      "description": "The default permission set for the plugin",
+      "anyOf": [
+        {
+          "$ref": "#/definitions/DefaultPermission"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "set": {
+      "description": "A list of permissions sets defined",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/PermissionSet"
+      }
+    },
+    "permission": {
+      "description": "A list of inlined permissions",
+      "default": [],
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/Permission"
+      }
+    }
+  },
+  "definitions": {
+    "DefaultPermission": {
+      "description": "The default permission set of the plugin.\n\nWorks similarly to a permission with the \"default\" identifier.",
+      "type": "object",
+      "required": [
+        "permissions"
+      ],
+      "properties": {
+        "version": {
+          "description": "The version of the permission.",
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint64",
+          "minimum": 1.0
+        },
+        "description": {
+          "description": "Human-readable description of what the permission does. Tauri convention is to use `<h4>` headings in markdown content for Tauri documentation generation purposes.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "permissions": {
+          "description": "All permissions this set contains.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "PermissionSet": {
+      "description": "A set of direct permissions grouped together under a new name.",
+      "type": "object",
+      "required": [
+        "description",
+        "identifier",
+        "permissions"
+      ],
+      "properties": {
+        "identifier": {
+          "description": "A unique identifier for the permission.",
+          "type": "string"
+        },
+        "description": {
+          "description": "Human-readable description of what the permission does.",
+          "type": "string"
+        },
+        "permissions": {
+          "description": "All permissions this set contains.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/PermissionKind"
+          }
+        }
+      }
+    },
+    "Permission": {
+      "description": "Descriptions of explicit privileges of commands.\n\nIt can enable commands to be accessible in the frontend of the application.\n\nIf the scope is defined it can be used to fine grain control the access of individual or multiple commands.",
+      "type": "object",
+      "required": [
+        "identifier"
+      ],
+      "properties": {
+        "version": {
+          "description": "The version of the permission.",
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint64",
+          "minimum": 1.0
+        },
+        "identifier": {
+          "description": "A unique identifier for the permission.",
+          "type": "string"
+        },
+        "description": {
+          "description": "Human-readable description of what the permission does. Tauri internal convention is to use `<h4>` headings in markdown content for Tauri documentation generation purposes.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "commands": {
+          "description": "Allowed or denied commands when using this permission.",
+          "default": {
+            "allow": [],
+            "deny": []
+          },
+          "allOf": [
+            {
+              "$ref": "#/definitions/Commands"
+            }
+          ]
+        },
+        "scope": {
+          "description": "Allowed or denied scoped when using this permission.",
+          "allOf": [
+            {
+              "$ref": "#/definitions/Scopes"
+            }
+          ]
+        },
+        "platforms": {
+          "description": "Target platforms this permission applies. By default all platforms are affected by this permission.",
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/Target"
+          }
+        }
+      }
+    },
+    "Commands": {
+      "description": "Allowed and denied commands inside a permission.\n\nIf two commands clash inside of `allow` and `deny`, it should be denied by default.",
+      "type": "object",
+      "properties": {
+        "allow": {
+          "description": "Allowed command.",
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "deny": {
+          "description": "Denied command, which takes priority.",
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "Scopes": {
+      "description": "An argument for fine grained behavior control of Tauri commands.\n\nIt can be of any serde serializable type and is used to allow or prevent certain actions inside a Tauri command. The configured scope is passed to the command and will be enforced by the command implementation.\n\n## Example\n\n```json { \"allow\": [{ \"path\": \"$HOME/**\" }], \"deny\": [{ \"path\": \"$HOME/secret.txt\" }] } ```",
+      "type": "object",
+      "properties": {
+        "allow": {
+          "description": "Data that defines what is allowed by the scope.",
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/Value"
+          }
+        },
+        "deny": {
+          "description": "Data that defines what is denied by the scope. This should be prioritized by validation logic.",
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/definitions/Value"
+          }
+        }
+      }
+    },
+    "Value": {
+      "description": "All supported ACL values.",
+      "anyOf": [
+        {
+          "description": "Represents a null JSON value.",
+          "type": "null"
+        },
+        {
+          "description": "Represents a [`bool`].",
+          "type": "boolean"
+        },
+        {
+          "description": "Represents a valid ACL [`Number`].",
+          "allOf": [
+            {
+              "$ref": "#/definitions/Number"
+            }
+          ]
+        },
+        {
+          "description": "Represents a [`String`].",
+          "type": "string"
+        },
+        {
+          "description": "Represents a list of other [`Value`]s.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Value"
+          }
+        },
+        {
+          "description": "Represents a map of [`String`] keys to [`Value`]s.",
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/definitions/Value"
+          }
+        }
+      ]
+    },
+    "Number": {
+      "description": "A valid ACL number.",
+      "anyOf": [
+        {
+          "description": "Represents an [`i64`].",
+          "type": "integer",
+          "format": "int64"
+        },
+        {
+          "description": "Represents a [`f64`].",
+          "type": "number",
+          "format": "double"
+        }
+      ]
+    },
+    "Target": {
+      "description": "Platform target.",
+      "oneOf": [
+        {
+          "description": "MacOS.",
+          "type": "string",
+          "enum": [
+            "macOS"
+          ]
+        },
+        {
+          "description": "Windows.",
+          "type": "string",
+          "enum": [
+            "windows"
+          ]
+        },
+        {
+          "description": "Linux.",
+          "type": "string",
+          "enum": [
+            "linux"
+          ]
+        },
+        {
+          "description": "Android.",
+          "type": "string",
+          "enum": [
+            "android"
+          ]
+        },
+        {
+          "description": "iOS.",
+          "type": "string",
+          "enum": [
+            "iOS"
+          ]
+        }
+      ]
+    },
+    "PermissionKind": {
+      "type": "string",
+      "oneOf": [
+        {
+          "description": "Enables the apple_sign_in command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-apple-sign-in",
+          "markdownDescription": "Enables the apple_sign_in command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the apple_sign_in command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-apple-sign-in",
+          "markdownDescription": "Denies the apple_sign_in command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the back_ack command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-back-ack",
+          "markdownDescription": "Enables the back_ack command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the back_ack command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-back-ack",
+          "markdownDescription": "Denies the back_ack command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the back_arm command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-back-arm",
+          "markdownDescription": "Enables the back_arm command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the back_arm command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-back-arm",
+          "markdownDescription": "Denies the back_arm command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the back_exit command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-back-exit",
+          "markdownDescription": "Enables the back_exit command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the back_exit command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-back-exit",
+          "markdownDescription": "Denies the back_exit command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the begin_background_task command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-begin-background-task",
+          "markdownDescription": "Enables the begin_background_task command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the begin_background_task command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-begin-background-task",
+          "markdownDescription": "Denies the begin_background_task command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the bg_download_allow_metered command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-bg-download-allow-metered",
+          "markdownDescription": "Enables the bg_download_allow_metered command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the bg_download_allow_metered command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-bg-download-allow-metered",
+          "markdownDescription": "Denies the bg_download_allow_metered command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the bg_download_cancel command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-bg-download-cancel",
+          "markdownDescription": "Enables the bg_download_cancel command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the bg_download_cancel command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-bg-download-cancel",
+          "markdownDescription": "Denies the bg_download_cancel command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the bg_download_forget command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-bg-download-forget",
+          "markdownDescription": "Enables the bg_download_forget command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the bg_download_forget command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-bg-download-forget",
+          "markdownDescription": "Denies the bg_download_forget command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the bg_download_limit command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-bg-download-limit",
+          "markdownDescription": "Enables the bg_download_limit command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the bg_download_limit command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-bg-download-limit",
+          "markdownDescription": "Denies the bg_download_limit command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the bg_download_list command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-bg-download-list",
+          "markdownDescription": "Enables the bg_download_list command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the bg_download_list command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-bg-download-list",
+          "markdownDescription": "Denies the bg_download_list command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the bg_download_network_rule command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-bg-download-network-rule",
+          "markdownDescription": "Enables the bg_download_network_rule command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the bg_download_network_rule command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-bg-download-network-rule",
+          "markdownDescription": "Denies the bg_download_network_rule command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the bg_download_pause command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-bg-download-pause",
+          "markdownDescription": "Enables the bg_download_pause command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the bg_download_pause command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-bg-download-pause",
+          "markdownDescription": "Denies the bg_download_pause command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the bg_download_resume command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-bg-download-resume",
+          "markdownDescription": "Enables the bg_download_resume command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the bg_download_resume command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-bg-download-resume",
+          "markdownDescription": "Denies the bg_download_resume command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the bg_download_start command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-bg-download-start",
+          "markdownDescription": "Enables the bg_download_start command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the bg_download_start command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-bg-download-start",
+          "markdownDescription": "Denies the bg_download_start command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the clipboard_read_text command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-clipboard-read-text",
+          "markdownDescription": "Enables the clipboard_read_text command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the clipboard_read_text command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-clipboard-read-text",
+          "markdownDescription": "Denies the clipboard_read_text command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the clipboard_write_text command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-clipboard-write-text",
+          "markdownDescription": "Enables the clipboard_write_text command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the clipboard_write_text command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-clipboard-write-text",
+          "markdownDescription": "Denies the clipboard_write_text command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the connection_info command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-connection-info",
+          "markdownDescription": "Enables the connection_info command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the connection_info command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-connection-info",
+          "markdownDescription": "Denies the connection_info command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the delete_temp_file command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-delete-temp-file",
+          "markdownDescription": "Enables the delete_temp_file command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the delete_temp_file command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-delete-temp-file",
+          "markdownDescription": "Denies the delete_temp_file command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the device_info command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-device-info",
+          "markdownDescription": "Enables the device_info command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the device_info command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-device-info",
+          "markdownDescription": "Denies the device_info command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the download_to_temp command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-download-to-temp",
+          "markdownDescription": "Enables the download_to_temp command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the download_to_temp command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-download-to-temp",
+          "markdownDescription": "Denies the download_to_temp command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the end_background_task command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-end-background-task",
+          "markdownDescription": "Enables the end_background_task command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the end_background_task command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-end-background-task",
+          "markdownDescription": "Denies the end_background_task command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the haptic command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-haptic",
+          "markdownDescription": "Enables the haptic command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the haptic command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-haptic",
+          "markdownDescription": "Denies the haptic command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the iap_finish command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-iap-finish",
+          "markdownDescription": "Enables the iap_finish command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the iap_finish command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-iap-finish",
+          "markdownDescription": "Denies the iap_finish command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the iap_products command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-iap-products",
+          "markdownDescription": "Enables the iap_products command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the iap_products command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-iap-products",
+          "markdownDescription": "Denies the iap_products command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the iap_purchase command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-iap-purchase",
+          "markdownDescription": "Enables the iap_purchase command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the iap_purchase command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-iap-purchase",
+          "markdownDescription": "Denies the iap_purchase command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the iap_unfinished command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-iap-unfinished",
+          "markdownDescription": "Enables the iap_unfinished command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the iap_unfinished command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-iap-unfinished",
+          "markdownDescription": "Denies the iap_unfinished command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the import_model_cancel command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-import-model-cancel",
+          "markdownDescription": "Enables the import_model_cancel command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the import_model_cancel command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-import-model-cancel",
+          "markdownDescription": "Denies the import_model_cancel command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the import_model_document command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-import-model-document",
+          "markdownDescription": "Enables the import_model_document command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the import_model_document command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-import-model-document",
+          "markdownDescription": "Denies the import_model_document command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the local_notify command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-local-notify",
+          "markdownDescription": "Enables the local_notify command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the local_notify command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-local-notify",
+          "markdownDescription": "Denies the local_notify command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the open_external command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-open-external",
+          "markdownDescription": "Enables the open_external command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the open_external command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-open-external",
+          "markdownDescription": "Denies the open_external command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the open_system_settings command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-open-system-settings",
+          "markdownDescription": "Enables the open_system_settings command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the open_system_settings command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-open-system-settings",
+          "markdownDescription": "Denies the open_system_settings command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the pending_deep_link command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-pending-deep-link",
+          "markdownDescription": "Enables the pending_deep_link command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the pending_deep_link command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-pending-deep-link",
+          "markdownDescription": "Denies the pending_deep_link command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the pick_documents command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-pick-documents",
+          "markdownDescription": "Enables the pick_documents command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the pick_documents command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-pick-documents",
+          "markdownDescription": "Denies the pick_documents command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the read_temp_file command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-read-temp-file",
+          "markdownDescription": "Enables the read_temp_file command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the read_temp_file command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-read-temp-file",
+          "markdownDescription": "Denies the read_temp_file command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the remote_client_cancel command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-remote-client-cancel",
+          "markdownDescription": "Enables the remote_client_cancel command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the remote_client_cancel command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-remote-client-cancel",
+          "markdownDescription": "Denies the remote_client_cancel command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the remote_client_request command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-remote-client-request",
+          "markdownDescription": "Enables the remote_client_request command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the remote_client_request command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-remote-client-request",
+          "markdownDescription": "Denies the remote_client_request command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the remote_notify_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-remote-notify-permission",
+          "markdownDescription": "Enables the remote_notify_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the remote_notify_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-remote-notify-permission",
+          "markdownDescription": "Denies the remote_notify_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the remote_watch command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-remote-watch",
+          "markdownDescription": "Enables the remote_watch command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the remote_watch command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-remote-watch",
+          "markdownDescription": "Denies the remote_watch command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the request_notification_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-request-notification-permission",
+          "markdownDescription": "Enables the request_notification_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the request_notification_permission command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-request-notification-permission",
+          "markdownDescription": "Denies the request_notification_permission command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the save_to_files command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-save-to-files",
+          "markdownDescription": "Enables the save_to_files command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the save_to_files command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-save-to-files",
+          "markdownDescription": "Denies the save_to_files command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the save_to_photos command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-save-to-photos",
+          "markdownDescription": "Enables the save_to_photos command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the save_to_photos command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-save-to-photos",
+          "markdownDescription": "Denies the save_to_photos command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the scan_qr command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-scan-qr",
+          "markdownDescription": "Enables the scan_qr command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the scan_qr command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-scan-qr",
+          "markdownDescription": "Denies the scan_qr command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the set_system_bars command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-set-system-bars",
+          "markdownDescription": "Enables the set_system_bars command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the set_system_bars command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-set-system-bars",
+          "markdownDescription": "Denies the set_system_bars command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the share_file command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-share-file",
+          "markdownDescription": "Enables the share_file command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the share_file command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-share-file",
+          "markdownDescription": "Denies the share_file command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the simulate_memory_warning command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-simulate-memory-warning",
+          "markdownDescription": "Enables the simulate_memory_warning command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the simulate_memory_warning command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-simulate-memory-warning",
+          "markdownDescription": "Denies the simulate_memory_warning command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the transcode_image command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-transcode-image",
+          "markdownDescription": "Enables the transcode_image command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the transcode_image command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-transcode-image",
+          "markdownDescription": "Denies the transcode_image command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the tts_speak command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-tts-speak",
+          "markdownDescription": "Enables the tts_speak command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the tts_speak command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-tts-speak",
+          "markdownDescription": "Denies the tts_speak command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the tts_stop command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-tts-stop",
+          "markdownDescription": "Enables the tts_stop command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the tts_stop command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-tts-stop",
+          "markdownDescription": "Denies the tts_stop command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the tts_voices command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-tts-voices",
+          "markdownDescription": "Enables the tts_voices command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the tts_voices command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-tts-voices",
+          "markdownDescription": "Denies the tts_voices command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the web_auth command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-web-auth",
+          "markdownDescription": "Enables the web_auth command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the web_auth command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-web-auth",
+          "markdownDescription": "Denies the web_auth command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the write_temp_file command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-write-temp-file",
+          "markdownDescription": "Enables the write_temp_file command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the write_temp_file command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-write-temp-file",
+          "markdownDescription": "Denies the write_temp_file command without any pre-configured scope."
+        },
+        {
+          "description": "Everything the phone shell needs from the native layer. `simulate-memory-warning` is listed although the command only acts in a build with the cargo feature `abnahme`; without the feature it answers with an error.\n#### This default permission set includes:\n\n- `allow-share-file`\n- `allow-save-to-photos`\n- `allow-save-to-files`\n- `allow-write-temp-file`\n- `allow-download-to-temp`\n- `allow-delete-temp-file`\n- `allow-device-info`\n- `allow-simulate-memory-warning`\n- `allow-begin-background-task`\n- `allow-end-background-task`\n- `allow-back-arm`\n- `allow-back-ack`\n- `allow-back-exit`\n- `allow-pending-deep-link`\n- `allow-haptic`\n- `allow-open-external`\n- `allow-scan-qr`\n- `allow-open-system-settings`\n- `allow-set-system-bars`\n- `allow-remote-client-request`\n- `allow-remote-client-cancel`\n- `allow-bg-download-start`\n- `allow-bg-download-pause`\n- `allow-bg-download-resume`\n- `allow-bg-download-cancel`\n- `allow-bg-download-forget`\n- `allow-bg-download-list`\n- `allow-bg-download-network-rule`\n- `allow-bg-download-allow-metered`\n- `allow-connection-info`\n- `allow-request-notification-permission`\n- `allow-tts-voices`\n- `allow-tts-speak`\n- `allow-tts-stop`\n- `allow-import-model-document`\n- `allow-import-model-cancel`\n- `allow-bg-download-limit`\n- `allow-transcode-image`\n- `allow-clipboard-read-text`\n- `allow-clipboard-write-text`\n- `allow-local-notify`\n- `allow-remote-watch`\n- `allow-remote-notify-permission`\n- `allow-apple-sign-in`\n- `allow-web-auth`\n- `allow-pick-documents`\n- `allow-read-temp-file`\n- `allow-iap-products`\n- `allow-iap-purchase`\n- `allow-iap-finish`\n- `allow-iap-unfinished`",
+          "type": "string",
+          "const": "default",
+          "markdownDescription": "Everything the phone shell needs from the native layer. `simulate-memory-warning` is listed although the command only acts in a build with the cargo feature `abnahme`; without the feature it answers with an error.\n#### This default permission set includes:\n\n- `allow-share-file`\n- `allow-save-to-photos`\n- `allow-save-to-files`\n- `allow-write-temp-file`\n- `allow-download-to-temp`\n- `allow-delete-temp-file`\n- `allow-device-info`\n- `allow-simulate-memory-warning`\n- `allow-begin-background-task`\n- `allow-end-background-task`\n- `allow-back-arm`\n- `allow-back-ack`\n- `allow-back-exit`\n- `allow-pending-deep-link`\n- `allow-haptic`\n- `allow-open-external`\n- `allow-scan-qr`\n- `allow-open-system-settings`\n- `allow-set-system-bars`\n- `allow-remote-client-request`\n- `allow-remote-client-cancel`\n- `allow-bg-download-start`\n- `allow-bg-download-pause`\n- `allow-bg-download-resume`\n- `allow-bg-download-cancel`\n- `allow-bg-download-forget`\n- `allow-bg-download-list`\n- `allow-bg-download-network-rule`\n- `allow-bg-download-allow-metered`\n- `allow-connection-info`\n- `allow-request-notification-permission`\n- `allow-tts-voices`\n- `allow-tts-speak`\n- `allow-tts-stop`\n- `allow-import-model-document`\n- `allow-import-model-cancel`\n- `allow-bg-download-limit`\n- `allow-transcode-image`\n- `allow-clipboard-read-text`\n- `allow-clipboard-write-text`\n- `allow-local-notify`\n- `allow-remote-watch`\n- `allow-remote-notify-permission`\n- `allow-apple-sign-in`\n- `allow-web-auth`\n- `allow-pick-documents`\n- `allow-read-temp-file`\n- `allow-iap-products`\n- `allow-iap-purchase`\n- `allow-iap-finish`\n- `allow-iap-unfinished`"
+        }
+      ]
+    }
+  }
+}

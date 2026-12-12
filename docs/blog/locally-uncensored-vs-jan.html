@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Locally Uncensored vs Jan.ai: Which Local AI App Is Better?</title>
+<meta name="description" content="Locally Uncensored vs Jan.ai. Jan is a chat app for local and cloud models. Locally Uncensored generates text, images and video. All local, all uncensored. Full 2026 comparison.">
+<meta name="keywords" content="locally uncensored vs jan, jan.ai alternative, local ai app, ollama desktop app, jan ai alternative, best local ai chat, jan ai comparison">
+<meta property="og:title" content="Locally Uncensored vs Jan.ai: Which Local AI App Is Better?">
+<meta property="og:description" content="Jan is a chat app for local and cloud models. Locally Uncensored generates text, images and video. All local, all uncensored. Full 2026 comparison.">
+<meta property="og:url" content="https://locallyuncensored.com/blog/locally-uncensored-vs-jan.html">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://locallyuncensored.com/blog/locally-uncensored-vs-jan.html">
+<meta name="robots" content="index, follow">
+<!-- Privacy: No external fonts loaded. Using system fonts. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Locally Uncensored vs Jan.ai: Which Local AI App Is Better?","author":{"@type":"Person","name":"PurpleDoubleD"},"datePublished":"2026-03-30","dateModified":"2026-10-19","publisher":{"@type":"Organization","name":"Locally Uncensored"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Locally Uncensored better than Jan.ai?","acceptedAnswer":{"@type":"Answer","text":"It depends on your priorities. Locally Uncensored is better if you want text chat, image generation, video generation, a coding agent, and agent tools with MCP in one app under an open AGPL-3.0 license. It works with local engines and cloud providers such as OpenAI and Anthropic. Jan.ai is better if you prefer a polished ChatGPT-like interface focused on chat."}},{"@type":"Question","name":"Does Jan.ai support image generation?","acceptedAnswer":{"@type":"Answer","text":"Jan's feature list includes no image or video generation; it covers LLM chat with local and cloud models, assistants and MCP tools. For local image and video generation, you need a tool like Locally Uncensored, which runs ComfyUI with models such as FLUX and Wan on Windows and Linux and generates on the Mac itself on Apple Silicon."}},{"@type":"Question","name":"Is Jan.ai open source?","acceptedAnswer":{"@type":"Answer","text":"Yes. Jan is released under the Apache 2.0 license, a permissive one. Locally Uncensored is open source under the AGPL-3.0 license, which keeps changes open. Both are fully auditable and you can modify either one."}},{"@type":"Question","name":"Do Jan and Locally Uncensored use the same app framework?","acceptedAnswer":{"@type":"Answer","text":"Both are Tauri apps: a Rust core with the system webview, not a bundled Chromium. Inference memory depends on the model size and context, not on the app around it."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://locallyuncensored.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://locallyuncensored.com/blog/"},{"@type":"ListItem","position":3,"name":"Locally Uncensored vs Jan.ai","item":"https://locallyuncensored.com/blog/locally-uncensored-vs-jan.html"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lu.css">
+<script defer src="/assets/lu.js"></script>
+  <script data-goatcounter="https://purple47.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<nav class="lu-nav">
+  <a class="lu-nav-brand" href="/" aria-label="Locally Uncensored">
+    <span class="lu-mono" data-mono="nav" data-size="40" aria-hidden="true"></span>
+    <span class="lu-nav-word">Locally <span class="accent">Uncensored</span></span>
+  </a>
+  <div class="lu-nav-links" id="lu-nav-links">
+    <a class="lu-nav-link" href="/">Home</a>
+    <a class="lu-nav-link" href="/pricing/">Pricing</a>
+    <a class="lu-nav-link" href="/blog/">Blog</a>
+    <a class="lu-nav-link" href="/guide/">Guide</a>
+    <a class="lu-nav-link" href="/remote-access/">Remote</a>
+  </div>
+  <div class="lu-nav-right">
+    <a class="lu-nav-icon" href="https://github.com/PurpleDoubleD/locally-uncensored" title="GitHub" aria-label="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.21.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5Z"/></svg><span class="lu-nav-badge">4200+&#8202;⭐</span></a>
+    <a class="lu-nav-icon discord" href="https://locallyuncensored.com/discord" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0c-.16-.38-.4-.87-.6-1.23a19.7 19.7 0 0 0-4.87 1.37C.55 8.9-.32 13.3.11 17.63a19.9 19.9 0 0 0 6 3.03c.48-.66.9-1.36 1.27-2.1-.7-.26-1.36-.58-1.99-.96.17-.12.33-.25.49-.38a14.2 14.2 0 0 0 12.24 0c.16.13.32.26.49.38-.63.38-1.3.7-2 .96.37.74.8 1.44 1.27 2.1a19.8 19.8 0 0 0 6-3.03c.5-5.03-.85-9.39-3.55-13.26ZM8.02 15c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.94 2.42-2.15 2.42Z"/></svg><span class="lu-nav-badge">1700+&#8202;<span style="font-size:0.715em">🟢</span></span></a>
+    <span class="lu-nav-sep"></span>
+    <div class="switch" id="theme-switch" role="button" aria-label="Toggle theme"></div>
+    <a class="he-cta" href="/pricing/" aria-label="LU Cloud plans and what they include"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>Cloud</a>
+    <a class="lu-nav-dl" href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download</a>
+    <button type="button" class="lu-nav-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<article class="lu-doc">
+<h1>Locally Uncensored vs Jan.ai</h1>
+<div class="meta">Published March 30, 2026 &middot; Updated October 19, 2026 &middot; 6 min read</div>
+
+<p>Jan.ai has earned a reputation as one of the most polished, ChatGPT-like interfaces among local AI apps. Built on Tauri with a clean design, it supports both local models and cloud APIs from providers like OpenAI, Anthropic, Mistral and Groq. For users who want a single chat interface that bridges local and cloud AI, Jan is an appealing option.</p>
+
+<p><a href="https://locallyuncensored.com/">Locally Uncensored</a> takes a different approach. Rather than trying to be a universal chat client, it aims to be a complete local AI studio. It combines LLM chat with image and video generation, which Jan's feature list does not include, and adds a coding agent and an agent with tools. If you are exploring the <a href="best-local-ai-apps-2026.html">best local AI apps in 2026</a>, these two represent very different philosophies about what a local AI app should be.</p>
+
+<p>Both apps can run on an engine you pick yourself, and if that choice is still open, LU Labs has an <a href="https://lu-labs.ai/blog/ollama-vs-lm-studio-vs-lu-labs?src=luc-b-locally-uncensored-vs-j" target="_blank" rel="noopener">Ollama vs LM Studio comparison</a>.</p>
+
+<p>Jan runs on Windows, macOS, and Linux. Locally Uncensored runs on Windows and Linux, and since version 3.0.6 on Macs with Apple Silicon and macOS 14 or newer, as a beta. Both let you chat with local models on your own hardware. This comparison breaks down where each app does better and where it falls short.</p>
+
+<h2>Feature Comparison</h2>
+<table>
+<thead><tr><th>Feature</th><th class="hl">Locally Uncensored</th><th>Jan.ai</th></tr></thead>
+<tbody>
+<tr><td>LLM Chat</td><td><span class="check">Yes (bundled LU Engine, or Ollama, LM Studio, Jan and other engines)</span></td><td><span class="check">Yes (bundled llama.cpp, MLX on a Mac)</span></td></tr>
+<tr><td>Image Generation</td><td><span class="check hl">Yes (ComfyUI; on a Mac without ComfyUI)</span></td><td><span class="cross">Not listed</span></td></tr>
+<tr><td>Video Generation</td><td><span class="check hl">Yes (ComfyUI; on a Mac without ComfyUI)</span></td><td><span class="cross">Not listed</span></td></tr>
+<tr><td>Cloud API Support</td><td><span class="check hl">Yes (OpenAI, Anthropic, OpenRouter, Groq, Together, DeepSeek, Mistral, any OpenAI compatible address)</span></td><td><span class="check">Yes (OpenAI, Anthropic, Mistral, Groq, MiniMax and others)</span></td></tr>
+<tr><td>Custom Personas</td><td><span class="check hl">25 built-in</span></td><td><span class="check">Custom assistants you create</span></td></tr>
+<tr><td>Answers directly, abliterated models available</td><td><span class="check hl">Yes</span></td><td>Depends on the model you load</td></tr>
+<tr><td>License</td><td><span class="check">AGPL-3.0</span></td><td>Apache 2.0</td></tr>
+<tr><td>UI Framework</td><td>Tauri (Rust)</td><td>Tauri (Rust)</td></tr>
+<tr><td>HuggingFace Browser</td><td><span class="check">GGUF search in the model manager</span></td><td><span class="check">Yes (Hub tab, models from Hugging Face)</span></td></tr>
+<tr><td>Model Management</td><td><span class="check">Built-in, marks what fits your hardware</span></td><td><span class="check">Built-in + HF</span></td></tr>
+<tr><td>Docker Required</td><td><span class="check">No</span></td><td><span class="check">No</span></td></tr>
+<tr><td>Coding Agent</td><td><span class="check hl">Yes</span></td><td>Jan Agent, a separate terminal agent (preview)</td></tr>
+<tr><td>MCP Tools</td><td><span class="check hl">Built-in agent tools plus your own MCP servers</span></td><td><span class="check">Yes (MCP servers)</span></td></tr>
+<tr><td>File Upload + Vision</td><td><span class="check hl">Yes</span></td><td><span class="check">Yes (documents, audio and images for models that support them)</span></td></tr>
+<tr><td>Thinking Mode</td><td><span class="check hl">Yes, with an effort control where the model has one, for local models too since 3.0.7</span></td><td><span class="check">Yes (Auto, On or Off, with local llama.cpp models)</span></td></tr>
+<tr><td>Granular Permissions</td><td><span class="check hl">A permission gate on every tool call</span></td><td><span class="check">Approve each MCP tool call, or allow all</span></td></tr>
+<tr><td>Model Load/Unload</td><td><span class="check hl">Yes (VRAM mgmt)</span></td><td><span class="check">Yes (loads and unloads on demand)</span></td></tr>
+<tr><td>Platforms</td><td>Windows, Linux, macOS 14+ on Apple Silicon (Beta)</td><td>Windows, macOS, Linux</td></tr>
+</tbody>
+</table>
+
+<h2>Where Locally Uncensored Wins</h2>
+<ul>
+<li><strong>Image and video generation</strong>: the biggest difference. On Windows and Linux, Locally Uncensored installs and runs ComfyUI for you and offers image models such as FLUX, Juggernaut XL and Qwen-Image 2.1 and video models such as Wan, HunyuanVideo and LTX. On a Mac, Create runs on the Mac itself. Jan's feature list includes no image or video generation.</li>
+<li><strong>AGPL-3.0 license</strong>: Locally Uncensored is open source under AGPL-3.0, which keeps changes to the code open. Jan is open source too, under the permissive Apache 2.0 license.</li>
+<li><strong>Custom personas</strong>: 25 built-in AI personas let you switch between different personalities instantly without writing system prompts. In Jan you build custom assistants yourself.</li>
+<li><strong>Answers directly, abliterated models available</strong>: pick a model with the refusal behaviour removed from the weights, or a mainstream one, in the same picker. Nothing sits between you and the model on your own machine.</li>
+<li><strong>Coding agent</strong>: it builds a map of the repo, edits only the lines you asked for, shows the diff before it applies anything, and runs your tests. Jan's coding agent, Jan Agent, is a separate terminal app in preview.</li>
+<li><strong>Agent tools and MCP</strong>: web search and fetch, file operations, a shell, code execution, screenshots and image and video generation are built in, and your own MCP servers add more. Long jobs can run as background agents.</li>
+<li><strong>Multi-provider support</strong>: local engines and cloud providers with your own keys in one picker, which closes most of the gap to Jan's cloud API support.</li>
+</ul>
+<p>Version 3.0.6 also brings document chat with a local index, phone access over your LAN or a tunnel, side by side model compare and a local benchmark, and two beta features: Voice, a spoken conversation run on your own machine, and computer control, which is off until you switch it on.</p>
+
+<h2>What Locally Uncensored 3.0.7 adds</h2>
+<p>Version 3.0.7 adds these points that matter next to Jan:</p>
+<ul>
+<li><strong>Duplicate and branch</strong>: Duplicate chat copies a conversation with its persona and settings, Branch from here starts a new chat from any message, and Regenerate keeps the earlier answer as a version you can switch back to. These have run in automated tests only.</li>
+<li><strong>Several local servers at once</strong>: KoboldCpp, LM Studio, a llama.cpp server or any other OpenAI compatible backend each get their own row in Settings, AI Backends, and their models sit in the picker under that name. Adding one no longer pushes another out, and a group chat can mix models from several of them. The context window comes from each server itself. So far this has run in automated tests only, not yet in the app with two real servers.</li>
+<li><strong>Reasoning effort for local models</strong>: the Low, Medium, High and Max button next to Think now works on the LU Engine, on LM Studio 0.4.8 and later, on KoboldCpp (Low to High) and on a llama.cpp server whose chat template reads it. It is one setting for all models, and it has run in automated tests only, not against a real LM Studio, KoboldCpp or llama.cpp server. A separate think budget in tokens works with the LU Engine and with Anthropic.</li>
+<li><strong>Any GGUF file on your drive</strong>: the Model Manager links a GGUF file from anywhere on the same drive into the LU Engine as a chat model, without copying it.</li>
+<li><strong>ChatGPT export as real chats</strong>: the .zip of a ChatGPT data export turns into separate chats with their titles and dates, and a second import adds nothing twice. Tried in the app with an export built in ChatGPT's format; a real export from ChatGPT has not been tried yet.</li>
+<li><strong>Character cards</strong>: a card as PNG or JSON (versions 1, 2 and 3) becomes a persona with the card picture. A new chat opens with the card's greeting, alternate greetings switch with arrows, and a card persona exports back as a version 2 JSON file. Checked in the app with Holo and Qwen models, not with Gemma.</li>
+<li><strong>More of Create on a Mac</strong>: Talking Character, Motion Control, Music, Enhance Image, Remove Background, masks in Edit and character training now run on the Mac itself. They ran with the real engine on one Mac with 48 GB; Macs with less memory have not been tried, and the Mac parts have not been clicked through in a built app yet.</li>
+</ul>
+<p>The Settings, Local API page still reaches only the LU Engine, Ollama and LM Studio. Our check of 3.0.7 in the real app ran on one Windows machine.</p>
+
+<h2>Where Jan.ai Wins</h2>
+<ul>
+<li><strong>Cloud API support</strong>: Jan connects to OpenAI, Anthropic, Mistral, Groq, MiniMax and other cloud providers alongside local models. Locally Uncensored now takes OpenAI, Anthropic, OpenRouter, Groq, Together, DeepSeek, Mistral and any OpenAI compatible address, so this gap is much smaller than it was.</li>
+<li><strong>Polished chat interface</strong>: Jan has one of the cleanest, most intuitive chat UIs among local AI apps. It genuinely feels like a local version of ChatGPT. The conversation management, threading, and overall design are excellent.</li>
+<li><strong>MCP with inline approval</strong>: Jan connects MCP servers and shows each tool call with its arguments in the chat before you accept or deny it.</li>
+<li><strong>HuggingFace integration</strong>: download models from Hugging Face in Jan's Hub, or import GGUF files you already have. Locally Uncensored has a GGUF search on Hugging Face in its model manager next to its own curated catalog.</li>
+<li><strong>Longer track record on the Mac</strong>: Jan has run on macOS for a long time. Locally Uncensored has had a Mac build only since 3.0.6, for Apple Silicon and as a beta.</li>
+</ul>
+
+<h2>Architecture Differences</h2>
+<p>The two apps are closer in architecture than their feature lists suggest. Jan is built with Tauri and ships llama.cpp inside the app, updated together with it, plus MLX on a Mac. Since version 0.8.0 one router process loads and unloads models on demand.</p>
+<p>Locally Uncensored uses Tauri (Rust backend with native system webview). For text it ships its own LU Engine and also works with an engine you already run: it detects twelve of them, including Ollama, LM Studio, Jan and llama.cpp. Images and video run through ComfyUI on Windows and Linux. A first-run wizard finds what is already installed and installs what is missing with one click, ComfyUI included.</p>
+<p>For users who already have Ollama or LM Studio, Locally Uncensored adds no second inference engine and can link the models those tools already store. For users who start from nothing, both apps now come with an engine of their own.</p>
+
+<div class="verdict">
+<h3>The Verdict</h3>
+<p><strong>Choose Jan.ai</strong> if you want a polished ChatGPT-like interface that supports both local models and cloud APIs like OpenAI and Anthropic. Jan is the right choice if text chat is all you need and you value a clean UI with HuggingFace model browsing.</p>
+<p><strong>Choose Locally Uncensored</strong> if you want text, image, and video generation in one app. It also has a coding agent, agent tools with MCP, vision, document chat, local engines next to cloud providers, thinking with an effort control, and VRAM management. The AGPL-3.0 license and uncensored defaults make it the better choice for users who want a complete creative AI suite.</p>
+</div>
+<p style="font-size:0.85em;color:#888">What this page says about Jan comes from its official website, documentation, changelog and GitHub repository, as of October 2026.</p>
+
+<div class="faq">
+<h2>Frequently Asked Questions</h2>
+
+<h3>Is Locally Uncensored better than Jan.ai?</h3>
+<p>It depends on your priorities. Locally Uncensored is better if you want text chat, image generation, video generation, a coding agent, and agent tools with MCP in one app under an open AGPL-3.0 license. It works with local engines and cloud providers such as OpenAI and Anthropic. Jan.ai is better if you prefer a polished ChatGPT-like interface focused on chat.</p>
+
+<h3>Does Jan.ai support image generation?</h3>
+<p>Jan's feature list includes no image or video generation; it covers LLM chat with local and cloud models, assistants and MCP tools. For local image and video generation, you need a tool like Locally Uncensored, which runs ComfyUI with models such as FLUX and Wan on Windows and Linux and generates on the Mac itself on Apple Silicon.</p>
+
+<h3>Is Jan.ai open source?</h3>
+<p>Yes. Jan is released under the Apache 2.0 license, a permissive one. Locally Uncensored is open source under the AGPL-3.0 license, which keeps changes open. Both are fully auditable and you can modify either one.</p>
+
+<h3>Do Jan and Locally Uncensored use the same app framework?</h3>
+<p>Both are Tauri apps: a Rust core with the system webview, not a bundled Chromium. Inference memory depends on the model size and context, not on the app around it.</p>
+</div>
+
+<div class="related">
+<h3>Related Comparisons</h3>
+<a href="locally-uncensored-vs-open-webui.html">Locally Uncensored vs Open WebUI</a>
+<a href="locally-uncensored-vs-lm-studio.html">Locally Uncensored vs LM Studio</a>
+<a href="locally-uncensored-vs-gpt4all.html">Locally Uncensored vs GPT4All</a>
+<a href="locally-uncensored-vs-koboldcpp.html">Locally Uncensored vs Kobold.cpp</a>
+<a href="locally-uncensored-vs-sillytavern.html">Locally Uncensored vs SillyTavern</a>
+<a href="locally-uncensored-vs-msty.html">Locally Uncensored vs Msty</a>
+<a href="best-local-ai-apps-2026.html">Best Local AI Apps in 2026</a>
+<a href="run-uncensored-ai-locally.html">How to Run Uncensored AI Locally</a>
+</div>
+
+<div class="cta">
+<h2>Try Locally Uncensored</h2>
+<p>Free, open source, AGPL-3.0 licensed. One installer to get started.</p>
+<a href="https://github.com/PurpleDoubleD/locally-uncensored" class="btn">View on GitHub</a>
+<p style="margin-top:18px;margin-bottom:0;color:#888">No GPU? LU Cloud runs in a browser, paid from credit packs that start at 15 EUR and need no subscription. <a href="/pricing/">See what it costs</a>.</p>
+</div>
+    <h2>More comparisons</h2>
+
+    <ul>
+      <li><a href="/alternatives/">Alternatives and comparisons</a>, every head to head on one page</li>
+      <li><a href="/vs/jan/">Locally Uncensored vs Jan</a>, the short version</li>
+      <li><a href="/guide/what-it-is/">What Locally Uncensored is</a>, what runs on your own machine and what runs on LU Cloud</li>
+    </ul>
+
+</article>
+<footer>
+  <div class="footer-row footer-meta"><span>&copy; 2026 &middot; Locally Uncensored &middot; AGPL-3.0</span></div>
+  <div class="footer-row footer-links">
+    <a href="https://locallyuncensored.com/blog/">Blog</a>
+    <a href="https://locallyuncensored.com/guide/">Guide</a>
+    <a href="https://locallyuncensored.com/pricing/">Pricing</a>
+    <a href="https://locallyuncensored.com/cloud/">LU Cloud</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-chat-online/">Uncensored AI chat online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-image-generator-online/">Image generator online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-video-generator-online/">Video generator online</a>
+    <a href="https://locallyuncensored.com/unrestricted-ai/">Unrestricted AI</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-coding-agent/">AI coding agent</a>
+    <a href="https://locallyuncensored.com/alternatives/">Alternatives</a>
+    <a href="https://locallyuncensored.com/is-locally-uncensored-safe/">Is it safe?</a>
+    <a href="https://locallyuncensored.com/remote-access/">Remote access</a>
+    <a href="https://locallyuncensored.com/discord" target="_blank" rel="noopener">Discord</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored">GitHub</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/discussions">Discussions</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/issues">Issues</a>
+    <a href="https://reddit.com/user/GroundbreakingMall54">Reddit</a>
+    <a href="https://www.linkedin.com/in/david-drobnitza-locallyuncensored/" rel="me noopener" target="_blank">LinkedIn</a>
+    <a href="https://locallyuncensored.com/privacy/">Privacy</a>
+    <a href="https://locallyuncensored.com/terms/">Terms</a>
+    <a href="https://locallyuncensored.com/impressum/">Impressum</a>
+  </div>
+</footer>
+</body>
+</html>

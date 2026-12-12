@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Run an LLM and Stable Diffusion Together on One GPU (2026)</title>
+<meta name="description" content="One GPU is enough: a 7B LLM (4–5 GB) plus SDXL runs on an 8–12 GB card if you load them sequentially. The VRAM math, three setups, and honest pairings.">
+<meta name="keywords" content="run llm and stable diffusion together, llm and stable diffusion on one gpu, ollama and comfyui same gpu, how much vram for llm and stable diffusion, local ai chat and image generation, run chat and image ai on one pc">
+<meta property="og:title" content="Run an LLM and Stable Diffusion Together on One GPU (2026)">
+<meta property="og:description" content="Chat LLM plus image generation on a single GPU: the VRAM math, three ways to set it up, and which model pairs work on 8, 12, 16 and 24 GB cards.">
+<meta property="og:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+<meta property="og:url" content="https://locallyuncensored.com/blog/run-llm-and-stable-diffusion-together.html">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-07-28">
+<meta property="article:author" content="PurpleDoubleD">
+<meta property="article:tag" content="VRAM">
+<meta property="article:tag" content="Local LLM">
+<meta property="article:tag" content="Stable Diffusion">
+<meta property="article:tag" content="Tutorial">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Run an LLM and Stable Diffusion Together on One GPU (2026)">
+<meta name="twitter:description" content="The VRAM math for chat + image generation on one GPU, and the setup that manages the model swapping for you.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+<link rel="canonical" href="https://locallyuncensored.com/blog/run-llm-and-stable-diffusion-together.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="../favicon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Run an LLM and Stable Diffusion Together on One GPU","description":"How to run a chat LLM and Stable Diffusion on the same GPU: the honest VRAM math, three setups compared (both loaded, manual stop/start, one studio with managed offload), and which model pairs work on 8, 12, 16 and 24 GB cards.","image":"https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png","datePublished":"2026-07-28","dateModified":"2026-07-28","author":{"@type":"Person","name":"PurpleDoubleD","url":"https://github.com/PurpleDoubleD"},"publisher":{"@type":"Organization","name":"Locally Uncensored","url":"https://locallyuncensored.com/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://locallyuncensored.com/blog/run-llm-and-stable-diffusion-together.html"},"keywords":"run llm and stable diffusion together, llm and stable diffusion on one gpu, ollama and comfyui same gpu, how much vram for llm and stable diffusion, local ai chat and image generation"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://locallyuncensored.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://locallyuncensored.com/blog/"},{"@type":"ListItem","position":3,"name":"Run an LLM and Stable Diffusion Together on One GPU","item":"https://locallyuncensored.com/blog/run-llm-and-stable-diffusion-together.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to run an LLM and Stable Diffusion together on one GPU","description":"Set up chat and image generation on a single GPU with Locally Uncensored: one installer, one interface, and the model swapping between Chat and Create handled inside the app.","totalTime":"PT15M","tool":[{"@type":"HowToTool","name":"Windows 10/11 PC (Linux builds on GitHub Releases)"},{"@type":"HowToTool","name":"NVIDIA GPU with 8+ GB VRAM recommended"}],"step":[{"@type":"HowToStep","position":1,"name":"Install Locally Uncensored","text":"Download the Windows installer from GitHub Releases and install it like any normal app. No Docker, no command line. Linux builds (deb, rpm, AppImage) are on the same releases page.","url":"https://github.com/PurpleDoubleD/locally-uncensored/releases/latest"},{"@type":"HowToStep","position":2,"name":"Let the setup wizard handle the engines","text":"On first launch the wizard scans for 12 local backends (Ollama, LM Studio, llama.cpp and others) and detects existing ComfyUI installs. If nothing is installed, the app sets up what it needs with one click."},{"@type":"HowToStep","position":3,"name":"Pick a chat model that fits your VRAM","text":"Open Model Manager, filter by VRAM tier, and download a GGUF one-click: a 7 to 8B model (~5 GB at Q4) for 8 GB cards, a 14B (~9 GB) for 12 GB cards."},{"@type":"HowToStep","position":4,"name":"Pick an image model in Create","text":"In the Create tab, install an image bundle with one click: Juggernaut XL (~7 GB, SDXL class) runs on 6+ GB VRAM, FLUX 2 Klein wants 8 to 10 GB."},{"@type":"HowToStep","position":5,"name":"Switch between Chat and Create","text":"Chat, then generate images, in one window on one GPU. The image backend loads and unloads its models as needed, and any chat model can be unloaded from VRAM with one click on its power icon in the model selector, without a terminal and without restarting anything."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I run an LLM and Stable Diffusion at the same time?","acceptedAnswer":{"@type":"Answer","text":"Truly at the same time — both models resident in VRAM — needs their combined footprint, which in practice means a 24 GB card for a useful pair, or two GPUs. On ordinary 8–16 GB cards you run them sequentially on the same GPU: the model you are using sits in VRAM, the other is unloaded, and switching takes seconds. For a single person alternating between chatting and generating, sequential feels close to simultaneous — asking the chat for a picture still works, because the image model is loaded just for that render."}},{"@type":"Question","name":"How much VRAM do I need for an LLM and Stable Diffusion?","acceptedAnswer":{"@type":"Answer","text":"8 GB is the honest entry point: a 7–8B chat model at Q4 (4–5 GB) plus SDXL-class image generation, run sequentially. 12 GB is the sweet spot — a 14B chat model (~9 GB) plus FLUX 2 Klein or Z-Image Turbo. 24 GB lets a small chat model and an image model stay loaded together. System RAM matters too: 16 GB is fine for chat plus images, and it is worth budgeting 32 GB if you add video generation."}},{"@type":"Question","name":"Does Ollama work with ComfyUI on one GPU?","acceptedAnswer":{"@type":"Answer","text":"Yes. Ollama unloads an idle model after about five minutes by default, and ComfyUI loads and unloads models as needed, so the two can share a GPU. The friction is the coordination: generate an image while the chat model is still warm and you get slow renders or an out-of-memory error, so you end up waiting out the keep-alive, running ollama stop, or tuning keep_alive yourself. Locally Uncensored fronts both from one interface and auto-detects existing Ollama and ComfyUI installs, so your models keep working."}},{"@type":"Question","name":"What about running video models on the same GPU?","acceptedAnswer":{"@type":"Answer","text":"Video is the heaviest lane: plan on 10–12 GB VRAM for text-to-video (Wan, LTX), while image-to-video with FramePack F1 runs on 6 GB. The same sequential logic applies — the video model gets the GPU while it renders. Wan 2.2 on a 12 GB card is covered step by step in our local video generation guide."}},{"@type":"Question","name":"Do I have to reinstall my models if I already use Ollama or ComfyUI?","acceptedAnswer":{"@type":"Answer","text":"No. Locally Uncensored auto-detects 12 local backends, including Ollama, and scans common paths for existing ComfyUI installs (including the ComfyUI Desktop App layout). Your downloaded models and checkpoints keep working; the app just becomes the one interface in front of them."}}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lu.css">
+<script defer src="/assets/lu.js"></script>
+  <script data-goatcounter="https://purple47.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<nav class="lu-nav">
+  <a class="lu-nav-brand" href="/" aria-label="Locally Uncensored">
+    <span class="lu-mono" data-mono="nav" data-size="40" aria-hidden="true"></span>
+    <span class="lu-nav-word">Locally <span class="accent">Uncensored</span></span>
+  </a>
+  <div class="lu-nav-links" id="lu-nav-links">
+    <a class="lu-nav-link" href="/">Home</a>
+    <a class="lu-nav-link" href="/pricing/">Pricing</a>
+    <a class="lu-nav-link" href="/blog/">Blog</a>
+    <a class="lu-nav-link" href="/guide/">Guide</a>
+    <a class="lu-nav-link" href="/remote-access/">Remote</a>
+  </div>
+  <div class="lu-nav-right">
+    <a class="lu-nav-icon" href="https://github.com/PurpleDoubleD/locally-uncensored" title="GitHub" aria-label="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.21.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5Z"/></svg><span class="lu-nav-badge">4200+&#8202;⭐</span></a>
+    <a class="lu-nav-icon discord" href="https://locallyuncensored.com/discord" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0c-.16-.38-.4-.87-.6-1.23a19.7 19.7 0 0 0-4.87 1.37C.55 8.9-.32 13.3.11 17.63a19.9 19.9 0 0 0 6 3.03c.48-.66.9-1.36 1.27-2.1-.7-.26-1.36-.58-1.99-.96.17-.12.33-.25.49-.38a14.2 14.2 0 0 0 12.24 0c.16.13.32.26.49.38-.63.38-1.3.7-2 .96.37.74.8 1.44 1.27 2.1a19.8 19.8 0 0 0 6-3.03c.5-5.03-.85-9.39-3.55-13.26ZM8.02 15c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.94 2.42-2.15 2.42Z"/></svg><span class="lu-nav-badge">1700+&#8202;<span style="font-size:0.715em">🟢</span></span></a>
+    <span class="lu-nav-sep"></span>
+    <div class="switch" id="theme-switch" role="button" aria-label="Toggle theme"></div>
+    <a class="he-cta" href="/pricing/" aria-label="LU Cloud plans and what they include"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>Cloud</a>
+    <a class="lu-nav-dl" href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download</a>
+    <button type="button" class="lu-nav-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<article class="lu-doc">
+<h1>Run an LLM and Stable Diffusion Together on One GPU</h1>
+<div class="meta">Published July 28, 2026 &middot; PurpleDoubleD &middot; 9 min read</div>
+
+<p>Yes &mdash; one GPU can run both a chat LLM and Stable Diffusion. What it usually cannot do is hold both in VRAM at the same time. The fix is sequential loading: the model you are using right now occupies the GPU, and the other one is unloaded until you switch. This guide covers the honest VRAM math, the three ways to set that up, and which model pairs actually work on 8, 12, 16 and 24 GB cards.</p>
+
+<h2>The Real Problem: VRAM Math</h2>
+
+<p>Chat models and image models are both VRAM-hungry, and their requirements add up. Rough numbers &mdash; deliberately ballpark, because quantization, resolution and context length move them, but not enough to change the conclusion:</p>
+
+<table>
+<tr><th>Model</th><th>Typical VRAM</th></tr>
+<tr><td>7&ndash;8B chat LLM, Q4 GGUF (e.g. Llama 3.1 8B)</td><td>4&ndash;5 GB, plus context</td></tr>
+<tr><td>14B chat LLM, Q4 (e.g. Qwen 3 14B)</td><td>~9 GB, plus context</td></tr>
+<tr><td>SDXL / Juggernaut XL</td><td>~7 GB checkpoint; 6&ndash;10 GB while generating</td></tr>
+<tr><td>FLUX 2 Klein</td><td>8&ndash;10 GB</td></tr>
+<tr><td>Z-Image Turbo</td><td>10&ndash;16 GB</td></tr>
+<tr><td>Video (Wan, LTX)</td><td>8 GB (Wan 1.3B) to 12+ GB (Wan 14B)</td></tr>
+</table>
+
+<p>Now add them. A 7B-class chat model at Q4 needs 4&ndash;5 GB; SDXL-class image generation wants 7&ndash;10 GB while rendering. Combined, that is 12&ndash;15 GB &mdash; already past a 12 GB card, and we have not counted the KV cache that grows with every conversation turn or the few hundred megabytes Windows reserves for the desktop itself. Step up to a 14B chat model (~9 GB) and there is no image model it coexists with on consumer hardware.</p>
+
+<p>So the question is not really &ldquo;can my GPU run both?&rdquo; &mdash; it is &ldquo;who unloads the model I am not using right now?&rdquo; There are three answers.</p>
+
+<h2>Three Ways to Run Both</h2>
+
+<h3>Option 1: Keep Both Loaded (24 GB+)</h3>
+
+<p>If you have a 24 GB card, the problem mostly disappears: a 5 GB chat model and an 8 GB image model sit in VRAM together with room left for context and rendering. Zero switching cost, simplest mental model. Below 24 GB this stops being fun &mdash; a small pair technically squeezes into 16 GB, but the first long conversation or high-resolution render pushes you into out-of-memory territory. The other genuine both-at-once setup is two GPUs, one per engine, which works but is its own project.</p>
+
+<h3>Option 2: Two Tools, Manual Stop/Start</h3>
+
+<p>The classic setup: <a href="/vs/ollama/">Ollama</a> serves chat from the terminal, ComfyUI or Automatic1111 generates images in a browser tab, both pointed at the same GPU. This genuinely works &mdash; Ollama unloads an idle model after about five minutes by default, and ComfyUI loads and unloads models as needed. If you already know both tools, it is a legitimate way to run them, and our <a href="comfyui-beginners-guide.html">ComfyUI beginners guide</a> covers the image side in depth.</p>
+
+<p>The cost is that you are the memory manager. Two installations, two interfaces, and the gap between them: generate an image while the chat model is still warm and you get a crawling render or a CUDA out-of-memory error. So you wait out the keep-alive, run <code>ollama stop</code>, or tune <code>keep_alive</code> yourself &mdash; every time you switch. Functional, but it turns &ldquo;draw me this&rdquo; into a small operations task.</p>
+
+<h3>Option 3: One Studio That Handles the Juggling</h3>
+
+<p><a href="/">Locally Uncensored</a> is an all-in-one local AI studio &mdash; chat, image, video and a coding agent in one installer &mdash; and it was built around exactly this constraint. Both engines live in one app on the same GPU, so switching between Chat and Create does not mean stopping one tool and starting another. The app installs and manages ComfyUI itself (or <a href="/vs/comfyui/">connects to your existing install</a>), and the image backend loads and unloads its models as needed. On the chat side, every model has a power icon in the model selector: green means loaded, one click unloads it from VRAM &mdash; no terminal, no restarting anything.</p>
+
+<p>It also keeps you from pairing models that can never fit: the Discover tab filters its one-click downloads by VRAM tier (Lightweight &le;10 GB, Mid-Range 10&ndash;16 GB, High-End &gt;16 GB) and recommends models based on your actual hardware.</p>
+
+<h2>Step by Step: Chat and Images in One App (Windows)</h2>
+
+<h3>Step 1: Install Locally Uncensored</h3>
+<p>Download the installer from <a href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest">GitHub Releases</a> and install it like any normal Windows app. No Docker, no command line, no config files. Linux builds (deb, rpm, AppImage) are on the same releases page.</p>
+
+<h3>Step 2: Let the Wizard Handle the Engines</h3>
+<p>On first launch the setup wizard scans for 12 local backends (Ollama, LM Studio, llama.cpp and others) and for existing ComfyUI installs, including the ComfyUI Desktop App layout. Whatever you already have keeps working; whatever is missing, the app sets up with one click.</p>
+
+<h3>Step 3: Pick a Chat Model That Fits</h3>
+<p>Open the Model Manager and filter by your VRAM tier. On an 8 GB card, a 7&ndash;8B GGUF at Q4 (~5 GB) is the right size; on 12 GB, a 14B (~9 GB) is the sweet spot. If you want models that answer without lectures, the <a href="abliterated-models-guide.html">abliterated models guide</a> has the best picks per VRAM class &mdash; all one-click downloads.</p>
+
+<h3>Step 4: Pick an Image Model in Create</h3>
+<p>Switch to the Create tab and install an image bundle: Juggernaut XL (one ~7 GB file, SDXL class, photorealism) runs on GPUs with 6+ GB VRAM; FLUX 2 Klein wants 8&ndash;10 GB. The app builds the ComfyUI workflows automatically &mdash; you get a prompt box and a Generate button, not a node graph.</p>
+
+<h3>Step 5: Switch Freely</h3>
+<p>Chat in the Chat tab, generate in Create, or just ask the chat for a picture and it draws one in the conversation &mdash; the image model is loaded for the render. The image backend frees what it no longer needs, and if you want the chat model out of VRAM immediately, its power icon unloads it in one click. What you never do: watch <code>nvidia-smi</code>, restart ComfyUI, or juggle a terminal window next to a browser tab.</p>
+
+<h2>What Pairs Work: 8 / 12 / 16 / 24 GB</h2>
+
+<p>All pairings below assume sequential use &mdash; one model in VRAM at a time, which is how a single person actually works. On 24 GB, the smaller pairs can stay resident together.</p>
+
+<table>
+<tr><th>VRAM</th><th>Chat model (GGUF)</th><th>Image model</th><th>Video?</th></tr>
+<tr><td>8 GB</td><td>7&ndash;8B at Q4 (~5 GB), e.g. Llama 3.1 8B</td><td>SDXL / Juggernaut XL</td><td>Image-to-video via FramePack F1 (6 GB); text-to-video is a stretch</td></tr>
+<tr><td>12 GB</td><td>14B at Q4 (~9 GB), e.g. Qwen 3 14B</td><td>Juggernaut XL, FLUX 2 Klein, Z-Image Turbo</td><td>Wan 2.1 1.3B, LTX; Wan 2.2 works &mdash; see the video guide</td></tr>
+<tr><td>16 GB</td><td>14B at Q5/Q6, or MoE models with small active sets (Gemma 4 26B MoE class)</td><td>Any of the above with headroom for larger renders</td><td>Wan 14B quants, HunyuanVideo 1.5</td></tr>
+<tr><td>24 GB</td><td>27&ndash;35B (Qwen 3.6 35B MoE territory)</td><td>Anything in the catalog; a small chat + image pair can stay loaded together</td><td>All supported lanes comfortably</td></tr>
+</table>
+
+<p>One more honest number from the video side: budget 32 GB of system RAM if video generation is part of your plan &mdash; the models need working memory beyond what sits on the GPU. For chat plus images, 16 GB of RAM is fine.</p>
+
+<h2>FAQ</h2>
+
+<h3>Can I run an LLM and Stable Diffusion at the same time?</h3>
+<p>Truly at the same time &mdash; both resident in VRAM &mdash; needs their combined footprint, which in practice means a 24 GB card for a useful pair, or two GPUs. On ordinary 8&ndash;16 GB cards you run them sequentially on the same GPU: the model you are using sits in VRAM, the other is unloaded, and switching takes seconds. For one person alternating between chatting and generating, that feels close to simultaneous.</p>
+
+<h3>How much VRAM do I need for both?</h3>
+<p>8 GB is the honest entry point: a 7&ndash;8B chat model plus SDXL-class images, sequentially. 12 GB is the sweet spot &mdash; a 14B chat model plus FLUX 2 Klein or Z-Image Turbo, and entry-level video. 24 GB removes the juggling entirely for small pairs.</p>
+
+<h3>Does Ollama work with ComfyUI on one GPU?</h3>
+<p>Yes &mdash; that is Option 2 above. Ollama idle-unloads after about five minutes by default and ComfyUI loads models as needed, so they can share a GPU; the friction is coordinating the handover yourself whenever you alternate quickly. Locally Uncensored auto-detects existing Ollama and ComfyUI installs and fronts both from one interface, so your downloaded models keep working. The full engine-vs-studio comparison is on the <a href="/vs/ollama/">Ollama page</a>.</p>
+
+<h3>What about video models?</h3>
+<p>Video is the heaviest lane: plan on 10&ndash;12 GB VRAM for text-to-video, while FramePack F1 does image-to-video on 6 GB. The same sequential logic applies &mdash; the video model gets the GPU while it renders. <a href="how-to-generate-ai-videos-locally.html">Our local video guide</a> covers Wan 2.2 on a 12 GB card step by step.</p>
+
+<h3>Do I have to reinstall my models if I already use Ollama or ComfyUI?</h3>
+<p>No. The app auto-detects 12 local backends and scans common paths for ComfyUI, including the Desktop App layout. Existing models and checkpoints keep working; you are only changing which interface sits in front of them.</p>
+
+<h2>Next Steps</h2>
+
+<ul>
+<li><a href="comfyui-beginners-guide.html">ComfyUI beginners guide</a> &mdash; what the image engine does under the hood</li>
+<li><a href="abliterated-models-guide.html">Abliterated models guide</a> &mdash; the best uncensored chat model for your VRAM</li>
+<li><a href="how-to-generate-ai-videos-locally.html">Generate AI videos locally</a> &mdash; Wan 2.2 and HunyuanVideo on a 12 GB GPU</li>
+<li><a href="https://lu-labs.ai/blog/how-much-ram-do-you-need-for-local-ai?src=luc-b-run-llm-and-stable-diff" target="_blank" rel="noopener">How much RAM local AI needs</a>, the size rules behind the VRAM budget above</li>
+</ul>
+
+<div class="cta">
+<h2>One Installer, Both Engines</h2>
+<p>Chat, image, video and a coding agent in one app &mdash; free, open source, AGPL-3.0.</p>
+<a href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest" class="btn">Download Locally Uncensored</a>
+<p style="margin-top:18px;margin-bottom:0;color:#888">No GPU? LU Cloud runs in a browser, paid from credit packs that start at 15 EUR and need no subscription. <a href="/pricing/">See what it costs</a>.</p>
+</div>
+    <h2>In the handbook</h2>
+
+    <ul>
+      <li><a href="/blog/how-to-run-flux-locally.html">How to run FLUX locally</a>, the step by step for the image model most people start with</li>
+      <li><a href="/guide/create/">Create: images, video, audio and characters</a>, image generation and editing, video, music and speech</li>
+      <li><a href="/guide/first-start/">First start: the setup wizard</a>, every step of the wizard, from the engine to the first model</li>
+    </ul>
+
+</article>
+<footer>
+  <div class="footer-row footer-meta"><span>&copy; 2026 &middot; Locally Uncensored &middot; AGPL-3.0</span></div>
+  <div class="footer-row footer-links">
+    <a href="https://locallyuncensored.com/blog/">Blog</a>
+    <a href="https://locallyuncensored.com/guide/">Guide</a>
+    <a href="https://locallyuncensored.com/pricing/">Pricing</a>
+    <a href="https://locallyuncensored.com/cloud/">LU Cloud</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-chat-online/">Uncensored AI chat online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-image-generator-online/">Image generator online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-video-generator-online/">Video generator online</a>
+    <a href="https://locallyuncensored.com/unrestricted-ai/">Unrestricted AI</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-coding-agent/">AI coding agent</a>
+    <a href="https://locallyuncensored.com/alternatives/">Alternatives</a>
+    <a href="https://locallyuncensored.com/is-locally-uncensored-safe/">Is it safe?</a>
+    <a href="https://locallyuncensored.com/remote-access/">Remote access</a>
+    <a href="https://locallyuncensored.com/discord" target="_blank" rel="noopener">Discord</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored">GitHub</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/discussions">Discussions</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/issues">Issues</a>
+    <a href="https://reddit.com/user/GroundbreakingMall54">Reddit</a>
+    <a href="https://www.linkedin.com/in/david-drobnitza-locallyuncensored/" rel="me noopener" target="_blank">LinkedIn</a>
+    <a href="https://locallyuncensored.com/privacy/">Privacy</a>
+    <a href="https://locallyuncensored.com/terms/">Terms</a>
+    <a href="https://locallyuncensored.com/impressum/">Impressum</a>
+  </div>
+</footer>
+</body>
+</html>

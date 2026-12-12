@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-iap-purchase"
+description = "Enables the iap_purchase command without any pre-configured scope."
+commands.allow = ["iap_purchase"]
+
+[[permission]]
+identifier = "deny-iap-purchase"
+description = "Denies the iap_purchase command without any pre-configured scope."
+commands.deny = ["iap_purchase"]

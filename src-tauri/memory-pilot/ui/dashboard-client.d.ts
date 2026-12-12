@@ -1,0 +1,3 @@
+export interface Session { owner:string;scope: Record<string,unknown>;room:string;generation:number;remainingMs:number;schema:number;fts:boolean;private:boolean;purposes:Record<"memory"|"index"|"learn"|"dream"|"library",boolean>;expiresAt:number }
+export interface Choice {room:string;index:boolean;learn:boolean;dream:boolean;library:boolean}
+export function createClient(invoke:(command:string,args:Record<string,unknown>)=>Promise<unknown>,changed:()=>void,clock?:()=>number):{open(choice:Choice):Promise<Session>;lock():Promise<void>;call(command:string,args?:Record<string,unknown>):Promise<unknown>;readonly session:Session|undefined;readonly generation:number;measurements():{operation:string;count:number;errors:number;lastMs:number;request:number}[]};

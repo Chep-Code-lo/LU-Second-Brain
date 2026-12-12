@@ -1,0 +1,175 @@
+{
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct",
+    "files": [
+      {
+        "name": "config.json",
+        "size": 660,
+        "sha256": null,
+        "git_blob": "f81ead14ab072d65a07817f83a3ee0e5a1890d10"
+      },
+      {
+        "name": "generation_config.json",
+        "size": 242,
+        "sha256": null,
+        "git_blob": "dfc11073787daf1b0f9c0f1499487ab5f4c93738"
+      },
+      {
+        "name": "merges.txt",
+        "size": 1671839,
+        "sha256": null,
+        "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+      },
+      {
+        "name": "model.safetensors",
+        "size": 3087467144,
+        "sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+        "git_blob": "9127f71e7314df0064f469223749e5f237e06463"
+      },
+      {
+        "name": "tokenizer.json",
+        "size": 7031645,
+        "sha256": null,
+        "git_blob": "443909a61d429dff23010e5bddd28ff530edda00"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "size": 7305,
+        "sha256": null,
+        "git_blob": "07bfe0640cb5a0037f9322287fbfc682806cf672"
+      },
+      {
+        "name": "vocab.json",
+        "size": 2776833,
+        "sha256": null,
+        "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569"
+      }
+    ]
+  },
+  "intfloat/multilingual-e5-small": {
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "mit",
+    "source": "https://huggingface.co/intfloat/multilingual-e5-small",
+    "files": [
+      {
+        "name": "onnx/model.onnx",
+        "size": 470268510,
+        "sha256": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665",
+        "git_blob": "f9c7ec44162ecb2ae1340185b24a43d83d606a00"
+      },
+      {
+        "name": "tokenizer.json",
+        "size": 17082730,
+        "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+        "git_blob": "c9b2fea3119ca8886380e5f47bffc5ea7a6e0ffa"
+      }
+    ]
+  },
+  "sentence-transformers/all-MiniLM-L6-v2": {
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+    "files": [
+      {
+        "name": "onnx/model_quint8_avx2.onnx",
+        "size": 23046789,
+        "sha256": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21",
+        "git_blob": "7e0ad450c70c457e3d1fb2164d5efd251939d8cb"
+      },
+      {
+        "name": "tokenizer.json",
+        "size": 466247,
+        "sha256": null,
+        "git_blob": "cb202bfe2e3c98645018a6d12f182a434c9d3e02"
+      }
+    ]
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct-GGUF": {
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "license": "apache-2.0",
+    "source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "files": [
+      {
+        "name": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "size": 1117320736,
+        "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+        "git_blob": "eca68f83004d8b86fa1742ee507ddee8f4b2abce"
+      }
+    ]
+  },
+  "Qwen/Qwen3-4B-Instruct-2507": {
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554",
+    "license": "apache-2.0",
+    "files": [
+      {
+        "name": "LICENSE",
+        "size": 11343,
+        "sha256": null,
+        "git_blob": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab"
+      },
+      {
+        "name": "config.json",
+        "size": 727,
+        "sha256": null,
+        "git_blob": "6988f134db143052042f2bd6e0c897bc6a605189"
+      },
+      {
+        "name": "generation_config.json",
+        "size": 238,
+        "sha256": null,
+        "git_blob": "432531a002c181a19de338313d2375e9d7494d7e"
+      },
+      {
+        "name": "merges.txt",
+        "size": 1671839,
+        "sha256": null,
+        "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+      },
+      {
+        "name": "model-00001-of-00003.safetensors",
+        "size": 3957900840,
+        "sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+        "git_blob": "764efb4175828b8bd28f879958c49b1ac23ad1f9"
+      },
+      {
+        "name": "model-00002-of-00003.safetensors",
+        "size": 3987450520,
+        "sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+        "git_blob": "3a3ba0f35dfed0f3500d80564496a11a1d19de18"
+      },
+      {
+        "name": "model-00003-of-00003.safetensors",
+        "size": 99630640,
+        "sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+        "git_blob": "a1d2a67eb5cb179e09df3e9cd5d0690e57434fc3"
+      },
+      {
+        "name": "model.safetensors.index.json",
+        "size": 32819,
+        "sha256": null,
+        "git_blob": "4747b0297d3109f14db49886972e3369c9a00b2a"
+      },
+      {
+        "name": "tokenizer.json",
+        "size": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "git_blob": "cd71f61a15a522601badb3dc960d800d9cb3766c"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "size": 9377,
+        "sha256": null,
+        "git_blob": "51c1be0d9192e7f6e6596de71d0f07d58fbc32ac"
+      },
+      {
+        "name": "vocab.json",
+        "size": 2776833,
+        "sha256": null,
+        "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569"
+      }
+    ]
+  }
+}

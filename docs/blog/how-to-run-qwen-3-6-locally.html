@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Run Qwen 3.6 Locally in 15 Minutes (8–24 GB VRAM)</title>
+<meta name="description" content="Two ways to run Qwen 3.6 on your own GPU: Ollama or a one-click installer. Direct GGUF downloads and the right quant for 8, 12, 16 or 24 GB VRAM — free.">
+<meta property="og:title" content="How to Run Qwen 3.6 Locally — 27B Dense, 35B MoE, and Coding Variants">
+<meta property="og:description" content="Step-by-step guide to running Qwen 3.6 locally — 27B dense, 35B MoE coding, NVFP4, BF16. Hardware requirements, GGUF links, one-click install.">
+<meta property="og:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+<meta property="og:url" content="https://locallyuncensored.com/blog/how-to-run-qwen-3-6-locally.html">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-04-23">
+<meta property="article:author" content="PurpleDoubleD">
+<meta property="article:tag" content="Qwen 3.6">
+<meta property="article:tag" content="Local LLM">
+<meta property="article:tag" content="Tutorial">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Run Qwen 3.6 Locally — Complete Setup Guide">
+<meta name="twitter:description" content="Complete guide to running Qwen 3.6 locally. 27B dense, 35B MoE, NVFP4, BF16 covered.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+<link rel="canonical" href="https://locallyuncensored.com/blog/how-to-run-qwen-3-6-locally.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="../favicon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Run Qwen 3.6 Locally — 27B Dense, 35B MoE, and Coding Variants Setup Guide","description":"A complete walkthrough for running Qwen 3.6 (27B dense, 35B MoE, coding NVFP4, BF16) locally on consumer hardware. Hardware requirements, GGUF download URLs, quant comparison table, and one-click install via Locally Uncensored.","image":"https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png","datePublished":"2026-04-23","dateModified":"2026-08-14","author":{"@type":"Person","name":"PurpleDoubleD","url":"https://github.com/PurpleDoubleD"},"publisher":{"@type":"Organization","name":"Locally Uncensored","url":"https://locallyuncensored.com/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://locallyuncensored.com/blog/how-to-run-qwen-3-6-locally.html"},"keywords":"how to run qwen 3.6 locally, qwen 3.6 setup, qwen 3.6 27b, qwen 3.6 35b moe, qwen 3.6 coding nvfp4, qwen 3.6 gguf download, qwen 3.6 hardware requirements, qwen 3.6 vs qwen 3.5"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Run Qwen 3.6 Locally","description":"Step-by-step instructions for running Qwen 3.6 on your own hardware via Ollama or Locally Uncensored, covering the 27B dense model and 35B MoE variants.","totalTime":"PT15M","tool":[{"@type":"HowToTool","name":"Windows 10/11 or Linux"},{"@type":"HowToTool","name":"NVIDIA GPU with 8 GB+ VRAM (16 GB recommended for 27B Q4_K_M)"},{"@type":"HowToTool","name":"Ollama or Locally Uncensored desktop app"}],"step":[{"@type":"HowToStep","position":1,"name":"Pick the right Qwen 3.6 variant for your hardware","text":"For 8 GB VRAM use Qwen 3.6 27B UD-IQ2_XXS (8.7 GB on disk). For 12 GB VRAM use Qwen 3.6 27B Q3_K_M (13 GB). For 16 GB+ use Qwen 3.6 27B Q4_K_M (16 GB) which is the recommended default."},{"@type":"HowToStep","position":2,"name":"Install Ollama or Locally Uncensored","text":"Download Ollama from ollama.com or grab Locally Uncensored from the GitHub Releases page. LU bundles a one-click Ollama installer if you don't already have it."},{"@type":"HowToStep","position":3,"name":"Pull the model","text":"With Ollama: run `ollama pull qwen3.6:27b` in a terminal. With Locally Uncensored: open Model Manager, switch to Discover, search Qwen 3.6, click the download arrow on the variant you want."},{"@type":"HowToStep","position":4,"name":"Verify the model loads","text":"Send a test prompt. The first response will take longer because the model loads into VRAM. Subsequent responses run at the typical tok/s for your hardware (15-25 tok/s on RTX 3060 for the 27B Q3_K_M)."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Qwen 3.6?","acceptedAnswer":{"@type":"Answer","text":"Qwen 3.6 is the latest generation of the Qwen open-weight language model series from Alibaba, released April 2026. It ships in two main flavours — a 27B dense model (recommended default) and a 35B Mixture-of-Experts model with 3B active parameters. Both support vision, agentic coding, thinking-mode preservation, and a 256K-token context window."}},{"@type":"Question","name":"What hardware do I need to run Qwen 3.6 locally?","acceptedAnswer":{"@type":"Answer","text":"For the recommended Qwen 3.6 27B Q4_K_M quant you need 16 GB VRAM or 16 GB system RAM with CPU offload. For 12 GB VRAM (RTX 3060) the Q3_K_M quant fits completely on GPU and runs at 15-25 tok/s. For 8 GB VRAM the UD-IQ2_XXS quant works at reduced quality. The 35B MoE variants need 24 GB VRAM for Q4_K_M, 22 GB for the NVFP4 quant on RTX 40-series."}},{"@type":"Question","name":"What is the difference between Qwen 3.6 27B dense and 35B MoE?","acceptedAnswer":{"@type":"Answer","text":"The 27B dense activates all 27B parameters per token — slower per token but consistent quality. The 35B MoE has 3B active parameters per token — faster per token, lower VRAM peak during inference, but the routing introduces variance. For coding tasks the 35B MoE coding-specialised variant outperforms the 27B dense on SWE-bench. For general chat and reasoning the 27B dense is the recommended default."}},{"@type":"Question","name":"How do I download Qwen 3.6 GGUF files?","acceptedAnswer":{"@type":"Answer","text":"From HuggingFace: unsloth/Qwen3.6-27B-GGUF for the dense model, with files Qwen3.6-27B-Q4_K_M.gguf (16 GB), Qwen3.6-27B-Q3_K_M.gguf (13 GB), Qwen3.6-27B-UD-IQ2_XXS.gguf (8.7 GB), Qwen3.6-27B-Q5_K_M.gguf (18 GB), Qwen3.6-27B-Q6_K.gguf (21 GB), Qwen3.6-27B-Q8_0.gguf (27 GB). For the 35B MoE pull via Ollama: ollama pull qwen3.6 (24 GB). All variants are also one-click downloadable in Locally Uncensored's Model Manager."}},{"@type":"Question","name":"Does Qwen 3.6 work with thinking mode?","acceptedAnswer":{"@type":"Answer","text":"Yes. Qwen 3.6 preserves thinking-mode reasoning, similar to QwQ and DeepSeek R1. In Locally Uncensored toggle the Think button in the chat input — the visible response keeps the model's reasoning chain hidden but the answer benefits from it. Works with both Ollama's native think parameter and direct provider APIs."}},{"@type":"Question","name":"How does Qwen 3.6 compare to Qwen 3.5?","acceptedAnswer":{"@type":"Answer","text":"Qwen 3.6 brings vision support, 256K context (up from Qwen 3.5's 128K), better agentic coding scores on SWE-bench, and thinking-mode preservation. The 27B dense Qwen 3.6 outperforms the 35B MoE Qwen 3.5 on most reasoning and coding benchmarks while using less VRAM."}},{"@type":"Question","name":"Can I run Qwen 3.6 without an NVIDIA GPU?","acceptedAnswer":{"@type":"Answer","text":"Yes via CPU offload but performance is limited. With 32 GB system RAM and a fast CPU you can run the Q4_K_M quant at 1-3 tok/s. AMD GPUs work via ROCm with Ollama. Apple Silicon runs the MLX BF16 variant natively at competitive speeds on M3/M4."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://locallyuncensored.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://locallyuncensored.com/blog/"},{"@type":"ListItem","position":3,"name":"How to Run Qwen 3.6 Locally: 27B Dense, 35B MoE, and Coding Variants","item":"https://locallyuncensored.com/blog/how-to-run-qwen-3-6-locally.html"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lu.css">
+<script defer src="/assets/lu.js"></script>
+  <script data-goatcounter="https://purple47.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<nav class="lu-nav">
+  <a class="lu-nav-brand" href="/" aria-label="Locally Uncensored">
+    <span class="lu-mono" data-mono="nav" data-size="40" aria-hidden="true"></span>
+    <span class="lu-nav-word">Locally <span class="accent">Uncensored</span></span>
+  </a>
+  <div class="lu-nav-links" id="lu-nav-links">
+    <a class="lu-nav-link" href="/">Home</a>
+    <a class="lu-nav-link" href="/pricing/">Pricing</a>
+    <a class="lu-nav-link" href="/blog/">Blog</a>
+    <a class="lu-nav-link" href="/guide/">Guide</a>
+    <a class="lu-nav-link" href="/remote-access/">Remote</a>
+  </div>
+  <div class="lu-nav-right">
+    <a class="lu-nav-icon" href="https://github.com/PurpleDoubleD/locally-uncensored" title="GitHub" aria-label="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.21.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5Z"/></svg><span class="lu-nav-badge">4200+&#8202;⭐</span></a>
+    <a class="lu-nav-icon discord" href="https://locallyuncensored.com/discord" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0c-.16-.38-.4-.87-.6-1.23a19.7 19.7 0 0 0-4.87 1.37C.55 8.9-.32 13.3.11 17.63a19.9 19.9 0 0 0 6 3.03c.48-.66.9-1.36 1.27-2.1-.7-.26-1.36-.58-1.99-.96.17-.12.33-.25.49-.38a14.2 14.2 0 0 0 12.24 0c.16.13.32.26.49.38-.63.38-1.3.7-2 .96.37.74.8 1.44 1.27 2.1a19.8 19.8 0 0 0 6-3.03c.5-5.03-.85-9.39-3.55-13.26ZM8.02 15c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.94 2.42-2.15 2.42Z"/></svg><span class="lu-nav-badge">1700+&#8202;<span style="font-size:0.715em">🟢</span></span></a>
+    <span class="lu-nav-sep"></span>
+    <div class="switch" id="theme-switch" role="button" aria-label="Toggle theme"></div>
+    <a class="he-cta" href="/pricing/" aria-label="LU Cloud plans and what they include"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>Cloud</a>
+    <a class="lu-nav-dl" href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download</a>
+    <button type="button" class="lu-nav-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<div class="container lu-doc">
+  <div class="breadcrumb"><a href="../">Locally Uncensored</a> / <a href="./">Blog</a> / This Post</div>
+
+  <div class="post-meta">
+    <span class="post-tag">Tutorial</span>
+    <span>April 23, 2026</span>
+    <span>&middot;</span>
+    <span>Updated August 14, 2026</span>
+    <span>&middot;</span>
+    <span>10 min read</span>
+  </div>
+
+  <article>
+    <h1>How to Run Qwen 3.6 Locally &mdash; 27B Dense, 35B MoE, and Coding Variants</h1>
+
+    <p><strong>Update, August 14, 2026:</strong> the wait is over. <a href="how-to-run-qwen-3-8-27b-locally.html">Qwen 3.8 27B</a> came out on August 13 under Apache 2.0, so on a 16 GB card or better it is now the newest Qwen you can run at home. Everything in this guide still applies to Qwen 3.6, which remains the better answer below 12 GB and is still the stronger choice if you want proven abliterated builds today. See <a href="qwen-3-8-vs-qwen-3-6.html">Qwen 3.8 vs Qwen 3.6</a> for the side by side.</p>
+
+    <p>Qwen 3.6 dropped on April 21 2026. Two main families: a <strong>27B dense</strong> model that activates every parameter per token and a <strong>35B MoE</strong> with 3B active per token. Both ship with vision, agentic coding, thinking-mode preservation, and a 256K context window. This guide covers everything you need to run them locally on consumer hardware. Qwen 3.6&rsquo;s abliterated builds are among the strongest <a href="run-uncensored-ai-locally.html">uncensored AI</a> models you can run fully offline today.</p>
+
+    <p>If you only have time for the short version: install <a href="https://github.com/PurpleDoubleD/locally-uncensored/releases">Locally Uncensored</a>, open Model Manager, click Discover, search <em>Qwen 3.6</em>, hit the download arrow on the variant that fits your VRAM. The rest of this post is the long version.</p>
+
+    <aside class="lu-cloud-box">
+      <span class="lu-cloud-kicker">No GPU? Run it online</span>
+      <p>Fifteen minutes and 8 GB of VRAM is the local path; the hosted one skips both and opens <a href="/uncensored-ai-chat-online/">40 chat models online</a> in a browser tab, all of them included in every plan and every credit pack. <a href="/pricing/">See what it costs</a>.</p>
+    </aside>
+
+    <h2>Which Qwen 3.6 Variant Should You Pick?</h2>
+
+    <p>The biggest decision is dense vs MoE. The second biggest is which quant. The third is whether you want the coding-specialised variant of the 35B MoE.</p>
+
+    <h3>Dense vs MoE</h3>
+
+    <p>The <strong>27B dense</strong> activates all 27B parameters for every token. Slower per token, but every token gets the full model. Quality is consistent. This is the recommended default for general chat, reasoning, and most coding work.</p>
+
+    <p>The <strong>35B MoE</strong> only activates 3B parameters per token via routing. Much faster per token (often 2-3x the throughput of the dense at similar quants). VRAM peak during inference is lower than the model size suggests. But routing introduces variance &mdash; some tokens get the wrong expert and quality dips. The MoE wins on coding benchmarks (SWE-bench specifically) when you pick the coding-specialised variant.</p>
+
+    <h3>Quant Comparison Table</h3>
+
+    <p>All sizes below are the disk footprint of the GGUF file. VRAM usage during inference is roughly file size + 1-2 GB of overhead.</p>
+
+    <table>
+      <thead>
+        <tr><th>Variant</th><th>Quant</th><th>Disk</th><th>VRAM Target</th><th>Quality</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>27B dense</td><td>UD-IQ2_XXS</td><td>8.7 GB</td><td>8 GB GPU</td><td>Good (low-VRAM lifesaver)</td></tr>
+        <tr><td>27B dense</td><td>Q3_K_M</td><td>13 GB</td><td>12 GB GPU</td><td>Very good (RTX 3060 sweet spot)</td></tr>
+        <tr><td>27B dense</td><td>Q4_K_M</td><td>16 GB</td><td>16 GB GPU</td><td>Recommended default</td></tr>
+        <tr><td>27B dense</td><td>UD-Q4_K_XL</td><td>16 GB</td><td>16 GB GPU</td><td>Better quality per GB than Q4_K_M</td></tr>
+        <tr><td>27B dense</td><td>Q5_K_M</td><td>18 GB</td><td>20 GB GPU</td><td>High</td></tr>
+        <tr><td>27B dense</td><td>Q6_K</td><td>21 GB</td><td>24 GB GPU</td><td>Near-lossless</td></tr>
+        <tr><td>27B dense</td><td>Q8_0</td><td>27 GB</td><td>32 GB GPU</td><td>Effectively lossless</td></tr>
+        <tr><td>35B MoE</td><td>Q4_K_M</td><td>24 GB</td><td>24 GB GPU</td><td>Recommended for MoE</td></tr>
+        <tr><td>35B MoE</td><td>NVFP4</td><td>22 GB</td><td>22 GB GPU (RTX 40+)</td><td>Smallest with full quality on Blackwell</td></tr>
+        <tr><td>35B MoE coding NVFP4</td><td>NVFP4</td><td>22 GB</td><td>22 GB GPU (RTX 40+)</td><td>Best coding-bench-per-GB</td></tr>
+        <tr><td>35B MoE</td><td>BF16</td><td>71 GB</td><td>96 GB GPU</td><td>Reference quality</td></tr>
+        <tr><td>35B MoE</td><td>MLX BF16</td><td>70 GB</td><td>Apple Silicon M3/M4</td><td>MLX-optimised</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Recommendation by Hardware</h3>
+
+    <ul>
+      <li><strong>8 GB VRAM (RTX 3060 8GB, RTX 4060 8GB):</strong> 27B UD-IQ2_XXS &mdash; the only quant that fits</li>
+      <li><strong>12 GB VRAM (RTX 3060 12GB, RTX 3080 Ti, RTX 4070):</strong> 27B Q3_K_M &mdash; sweet spot, ~15-25 tok/s</li>
+      <li><strong>16 GB VRAM (RTX 4070 Ti Super, RTX 4080):</strong> 27B Q4_K_M or UD-Q4_K_XL &mdash; the recommended default</li>
+      <li><strong>24 GB VRAM (RTX 3090, RTX 4090, RTX 5090):</strong> 27B Q6_K for max dense quality, OR 35B MoE Q4_K_M for coding</li>
+      <li><strong>RTX 40-series Blackwell (5090, 6000 Ada):</strong> 35B MoE NVFP4 wins &mdash; smallest size with native quality</li>
+      <li><strong>Apple Silicon M3/M4:</strong> Qwen 3.6 35B MoE MLX BF16 via MLX runtime</li>
+      <li><strong>CPU only with 32 GB RAM:</strong> 27B Q4_K_M at 1-3 tok/s &mdash; usable for short tasks</li>
+    </ul>
+
+    <p>If your machine is not on that list, LU Labs walks through <a href="https://lu-labs.ai/blog/how-much-ram-do-you-need-for-local-ai?src=luc-b-how-to-run-qwen-3-6-loc" target="_blank" rel="noopener">how much RAM local AI needs</a> tier by tier, including how quantization changes the numbers.</p>
+
+    <h2>Installation Path 1 &mdash; Ollama (CLI)</h2>
+
+    <p>Ollama is the no-frills route if you don&rsquo;t want a GUI.</p>
+
+    <ol>
+      <li>Install Ollama from <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a></li>
+      <li>Pull the model: <code>ollama pull qwen3.6:27b</code> (dense Q4_K_M, 16 GB) or <code>ollama pull qwen3.6</code> (35B MoE Q4_K_M, 24 GB)</li>
+      <li>For variants: <code>ollama pull qwen3.6:35b-a3b-coding-nvfp4</code> for the NVFP4 coding model</li>
+      <li>Chat: <code>ollama run qwen3.6:27b</code></li>
+    </ol>
+
+    <p>Ollama&rsquo;s default 4096-token context window is conservative for Qwen 3.6&rsquo;s 256K capability. To enable the long context create a Modelfile:</p>
+
+    <pre><code>FROM qwen3.6:27b
+PARAMETER num_ctx 32768</code></pre>
+
+    <p>Then <code>ollama create qwen3.6-long -f Modelfile</code> and use that. 32K is a sane starting point &mdash; full 256K eats VRAM aggressively.</p>
+
+    <h2>Installation Path 2 &mdash; Locally Uncensored (GUI)</h2>
+
+    <p>If you want a one-click experience plus chat, agent mode, image generation, and a/b model compare in the same window, use <a href="https://github.com/PurpleDoubleD/locally-uncensored/releases">Locally Uncensored</a>.</p>
+
+    <ol>
+      <li>Download the v2.4.0 installer for your OS from GitHub Releases</li>
+      <li>Run the installer (Windows: NSIS .exe; Linux: deb / rpm / AppImage)</li>
+      <li>The first-launch wizard auto-detects Ollama if you have it. If not, the wizard offers a one-click Ollama install.</li>
+      <li>Open the Model Manager, switch to the Discover tab, sub-tab Text</li>
+      <li>Search <em>Qwen 3.6</em> &mdash; you&rsquo;ll see all variants with size + hardware tags</li>
+      <li>Click the download arrow on the variant matching your VRAM. The download badge in the header shows progress</li>
+      <li>Once done, switch to Chat, the model picker shows <em>qwen3.6:27b</em> (or your variant). Type a prompt</li>
+    </ol>
+
+    <p>The new <a href="locally-uncensored-v2-4-0-release.html">v2.4.0 Settings &gt; Model Storage</a> section lets you redirect the GGUF folder to a custom path &mdash; useful for dual-boot setups or NAS-mounted model libraries.</p>
+
+    <h2>Performance Numbers</h2>
+
+    <p>Tested on RTX 3060 12 GB (Windows 11, CUDA 12.1) with Qwen 3.6 27B Q3_K_M, 4096-token context, fp16 KV cache:</p>
+
+    <table>
+      <thead>
+        <tr><th>Workload</th><th>tok/s</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Cold first response (model load)</td><td>~3</td><td>Includes load_duration</td></tr>
+        <tr><td>Warm chat (50-token answers)</td><td>22-26</td><td>Steady state</td></tr>
+        <tr><td>Long-form generation (1000 tokens)</td><td>18-20</td><td>Sustained</td></tr>
+        <tr><td>Thinking-mode enabled</td><td>15-18</td><td>Includes hidden chain-of-thought tokens</td></tr>
+      </tbody>
+    </table>
+
+    <p>For comparison, <a href="best-uncensored-ai-models-2026.html">our broader benchmark of 2026 local models</a> covers the same hardware against Llama 4, GPT-OSS, GLM 4.7, and DeepSeek R1.</p>
+
+    <h2>Thinking Mode</h2>
+
+    <p>Qwen 3.6 preserves the thinking-mode lineage from QwQ and DeepSeek R1. The model produces a hidden chain-of-thought before the visible answer. In Locally Uncensored toggle the <strong>Think</strong> button in the chat input. With Ollama set <code>think: true</code> in the request body. Without thinking the model still answers but skips the deliberation step &mdash; faster but lower quality on hard reasoning prompts.</p>
+
+    <p>Note: thinking mode adds 1.5-3x to response latency depending on prompt complexity. Worth it for code review, math, multi-step planning. Skip it for casual chat.</p>
+
+    <h2>Vision Support</h2>
+
+    <p>Both 27B dense and 35B MoE accept image input. Drag-and-drop a screenshot, photo, or chart into the LU chat input. The model returns a description, transcribes text, identifies objects, or answers questions about the image.</p>
+
+    <p>VRAM cost for vision inference is +1-2 GB on top of the base model. So 27B Q3_K_M with vision needs ~14 GB &mdash; doesn&rsquo;t fit on 12 GB GPUs. Use Q3_K_M for text only or step down to UD-IQ2_XXS for vision on 12 GB GPUs.</p>
+
+    <h2>Coding Performance</h2>
+
+    <p>The 35B MoE coding-specialised variants (<code>qwen3.6:35b-a3b-coding-nvfp4</code>, <code>qwen3.6:35b-a3b-coding-mxfp8</code>) are tuned on the SWE-bench training data. On the SWE-bench-verified benchmark the coding NVFP4 variant scores in the same ballpark as Claude 3.5 Sonnet at a fraction of the inference cost.</p>
+
+    <p>For day-to-day coding inside <a href="codex-cli-universal-model-support.html">LU&rsquo;s Coding Agent</a>, the 27B dense Q4_K_M is the better default &mdash; consistent quality, no MoE-routing variance. Switch to the 35B MoE coding variant for hard refactors or when SWE-bench-style multi-file changes are involved.</p>
+
+    <h2>Comparison &mdash; Qwen 3.6 vs Qwen 3.5</h2>
+
+    <table>
+      <thead>
+        <tr><th>Feature</th><th>Qwen 3.5</th><th>Qwen 3.6</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Vision</td><td>No</td><td>Yes (both 27B and 35B)</td></tr>
+        <tr><td>Context window</td><td>128K</td><td>256K</td></tr>
+        <tr><td>Thinking mode</td><td>QwQ-only</td><td>Preserved across variants</td></tr>
+        <tr><td>Coding-specific MoE</td><td>No</td><td>Yes (35B-a3b-coding)</td></tr>
+        <tr><td>NVFP4 quant</td><td>No</td><td>Yes (35B MoE)</td></tr>
+        <tr><td>MLX variant for Apple Silicon</td><td>No</td><td>Yes (35B MoE BF16 MLX)</td></tr>
+        <tr><td>Best dense size</td><td>27B</td><td>27B (denser per benchmark)</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Troubleshooting</h2>
+
+    <h3>Out of memory on Q4_K_M</h3>
+
+    <p>Step down one quant level. Q4_K_M &rarr; Q3_K_M (12 GB), Q3_K_M &rarr; UD-IQ2_XXS (8 GB). Or reduce context window size in the Modelfile.</p>
+
+    <h3>"does not support thinking" HTTP 400 error</h3>
+
+    <p>You&rsquo;re on an Ollama version older than 0.3.10 with thinking enabled in LU. Update Ollama. v2.4.0 of LU also retries automatically without the thinking flag and warns in-app.</p>
+
+    <h3>Slow first response, fast subsequent</h3>
+
+    <p>Normal. The first prompt loads the model into VRAM (load_duration in the Ollama response). Keep the model warm by setting <code>OLLAMA_KEEP_ALIVE=24h</code> as an env var, or in LM Studio set "Keep model loaded for" to infinite.</p>
+
+    <h3>HuggingFace download 404</h3>
+
+    <p>If you&rsquo;re downloading via LU&rsquo;s search box (not the curated list) and hit a 404, you may have hit the pre-v2.4.0 filename heuristic bug. Update LU to v2.4.0 &mdash; <a href="locally-uncensored-v2-4-0-release.html">that release fixes the doubled-quant-tag issue</a>.</p>
+
+    <h2>Related Reading</h2>
+
+    <ul>
+      <li><a href="best-uncensored-ai-models-2026.html">Best uncensored AI models 2026</a> &mdash; Qwen 3.6 in the broader landscape</li>
+      <li><a href="abliterated-models-guide.html">Abliterated models guide</a> &mdash; direct GGUF downloads for the uncensored Qwen 3.6, Gemma 4 and Llama variants</li>
+      <li><a href="best-local-ai-apps-2026.html">Best local AI apps 2026</a> &mdash; how the Ollama / LM Studio / LU stack compares</li>
+      <li><a href="run-uncensored-ai-locally.html">How to run uncensored AI locally</a> &mdash; full setup walkthrough including abliterated variants</li>
+      <li><a href="locally-uncensored-v2-4-0-release.html">v2.4.0 release notes</a> &mdash; configurable HF download path, single-instance lock, more</li>
+    </ul>
+
+    <hr>
+
+    <p><em>Locally Uncensored is AGPL-3.0 licensed. Built by <a href="https://github.com/PurpleDoubleD">PurpleDoubleD</a>. Bug reports and feature requests on <a href="https://github.com/PurpleDoubleD/locally-uncensored/discussions">GitHub Discussions</a> or in the <a href="https://locallyuncensored.com/discord">Discord</a>.</em></p>
+    <h2>In the handbook</h2>
+
+    <ul>
+      <li><a href="/qwen/">All Qwen guides</a>, every generation on one page</li>
+      <li><a href="/guide/install/">Install and update</a>, the SmartScreen warning and how updates arrive</li>
+      <li><a href="/guide/chat/">Chat</a>, the model picker, the context window and thinking mode</li>
+      <li><a href="/guide/faq-and-glossary/">FAQ and glossary</a>, answers to the questions people really ask</li>
+    </ul>
+
+  </article>
+
+  <div class="post-footer">
+    <p>One-click Qwen 3.6 install plus 75+ other models in Locally Uncensored</p>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/releases" class="cta-btn" target="_blank">
+      Download Locally Uncensored
+    </a>
+    <p style="margin-top:14px;margin-bottom:0">No GPU? LU Cloud runs in a browser, paid from credit packs that start at 15 EUR and need no subscription. <a href="/pricing/">See what it costs</a>.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-row footer-meta"><span>&copy; 2026 &middot; Locally Uncensored &middot; AGPL-3.0</span></div>
+  <div class="footer-row footer-links">
+    <a href="https://locallyuncensored.com/blog/">Blog</a>
+    <a href="https://locallyuncensored.com/guide/">Guide</a>
+    <a href="https://locallyuncensored.com/pricing/">Pricing</a>
+    <a href="https://locallyuncensored.com/cloud/">LU Cloud</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-chat-online/">Uncensored AI chat online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-image-generator-online/">Image generator online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-video-generator-online/">Video generator online</a>
+    <a href="https://locallyuncensored.com/unrestricted-ai/">Unrestricted AI</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-coding-agent/">AI coding agent</a>
+    <a href="https://locallyuncensored.com/alternatives/">Alternatives</a>
+    <a href="https://locallyuncensored.com/is-locally-uncensored-safe/">Is it safe?</a>
+    <a href="https://locallyuncensored.com/remote-access/">Remote access</a>
+    <a href="https://locallyuncensored.com/discord" target="_blank" rel="noopener">Discord</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored">GitHub</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/discussions">Discussions</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/issues">Issues</a>
+    <a href="https://reddit.com/user/GroundbreakingMall54">Reddit</a>
+    <a href="https://www.linkedin.com/in/david-drobnitza-locallyuncensored/" rel="me noopener" target="_blank">LinkedIn</a>
+    <a href="https://locallyuncensored.com/privacy/">Privacy</a>
+    <a href="https://locallyuncensored.com/terms/">Terms</a>
+    <a href="https://locallyuncensored.com/impressum/">Impressum</a>
+  </div>
+</footer>
+</body>
+</html>

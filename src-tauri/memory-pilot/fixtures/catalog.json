@@ -1,0 +1,67 @@
+[
+  {
+    "size": 330,
+    "name": "atlas.md",
+    "slot": "atlas",
+    "digest": "7172720837268e268aaab01be2d268410b7cd930010213356170e233d445b258",
+    "mime": "text/markdown"
+  },
+  {
+    "size": 330,
+    "name": "atlas-copy.md",
+    "slot": "atlas",
+    "digest": "7172720837268e268aaab01be2d268410b7cd930010213356170e233d445b258",
+    "mime": "text/markdown"
+  },
+  {
+    "size": 335,
+    "name": "atlas-v2.md",
+    "slot": "atlas",
+    "digest": "85d6b700e9fcc32b03dce3538043645461d63bd258819c8f54256d73bd2264c0",
+    "mime": "text/markdown"
+  },
+  {
+    "size": 116,
+    "name": "island.txt",
+    "slot": "island.txt",
+    "digest": "9f2ea43f1f29e5d9d5012c11118a1b5d79715ea96c2e5e069f12bfffd5f200c3",
+    "mime": "text/plain"
+  },
+  {
+    "size": 77,
+    "name": "sample.rs",
+    "slot": "sample.rs",
+    "digest": "f925c6a7ebc4b8577282f6fbd8f916a2a3d4b48f4c3af118b724312b5ea225c8",
+    "mime": "text/x-rust"
+  },
+  {
+    "size": 67,
+    "name": "guide.txt",
+    "slot": "guide.txt",
+    "digest": "304f89384ee0344dfbbef2cdd9651bdfc760461b291d735509abd39becf0724b",
+    "mime": "text/plain"
+  },
+  {
+    "size": 604,
+    "name": "brief.pdf",
+    "slot": "brief.pdf",
+    "digest": "55e881a924c240dfa6b50939c0e1ce0c4844bdab371f5de52f8d944115ded2e3",
+    "mime": "application/pdf",
+    "parsed_digest": "5f635a0ab92e571221bbc15e8b8a9847faba91b41cb91fa25ee06d7e06bd953f"
+  },
+  {
+    "size": 1080,
+    "name": "brief.docx",
+    "slot": "brief.docx",
+    "digest": "b1a0fe3a629b6eeb8b790551274d6a376498b8468ceba4d97f913d2cbe589b33",
+    "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "parsed_digest": "27f6b79bd42ecd58d27229c735f218c4b12027af92323b4b92c35b36c10d7815"
+  },
+  {
+    "name": "cycle.md",
+    "slot": "cycle",
+    "size": 234,
+    "digest": "e84fd41da24ca8a5ce94d40105a60e1e17e1d8953838632aafc8d542fd7df8d8",
+    "mime": "text/markdown"
+  }
+]

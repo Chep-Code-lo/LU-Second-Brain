@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-import-model-cancel"
+description = "Enables the import_model_cancel command without any pre-configured scope."
+commands.allow = ["import_model_cancel"]
+
+[[permission]]
+identifier = "deny-import-model-cancel"
+description = "Denies the import_model_cancel command without any pre-configured scope."
+commands.deny = ["import_model_cancel"]

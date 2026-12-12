@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ComfyUI for Beginners: First AI Image in 5 Minutes, No Nodes</title>
+<meta name="description" content="ComfyUI without wrestling the node editor: install it, skip the graph, and generate your first local AI image in five minutes — free, on your own GPU.">
+<meta name="keywords" content="comfyui beginners guide, comfyui tutorial 2026, comfyui getting started, comfyui first image, comfyui easy setup">
+<meta property="og:title" content="ComfyUI Beginners Guide — Your First AI Image in 5 Minutes">
+<meta property="og:description" content="Get started with ComfyUI for AI image generation. Setup, first image, and workflow basics in 5 minutes.">
+<meta property="og:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+<meta property="og:url" content="https://locallyuncensored.com/blog/comfyui-beginners-guide.html">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-04-02">
+<meta property="article:author" content="PurpleDoubleD">
+<meta property="article:tag" content="ComfyUI">
+<meta property="article:tag" content="AI Image Generation">
+<meta property="article:tag" content="Tutorial">
+<meta property="article:tag" content="Beginners">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ComfyUI Beginners Guide — Your First AI Image in 5 Minutes">
+<meta name="twitter:description" content="Get started with ComfyUI. Your first AI image in 5 minutes.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png">
+<link rel="canonical" href="https://locallyuncensored.com/blog/comfyui-beginners-guide.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="../favicon.png">
+<!-- Privacy: No external fonts loaded. Using system fonts. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"ComfyUI Beginners Guide — Your First AI Image in 5 Minutes","description":"Get started with ComfyUI for AI image generation. This beginners guide walks you through setup, your first image, and the basics of workflows — in 5 minutes.","image":"https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/social-preview.png","datePublished":"2026-04-02","dateModified":"2026-07-14","author":{"@type":"Person","name":"PurpleDoubleD","url":"https://github.com/PurpleDoubleD"},"publisher":{"@type":"Organization","name":"Locally Uncensored","url":"https://locallyuncensored.com/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://locallyuncensored.com/blog/comfyui-beginners-guide.html"},"keywords":"comfyui beginners guide, comfyui tutorial 2026, comfyui getting started, comfyui first image, comfyui easy setup"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://locallyuncensored.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://locallyuncensored.com/blog/"},{"@type":"ListItem","position":3,"name":"ComfyUI Beginners Guide","item":"https://locallyuncensored.com/blog/comfyui-beginners-guide.html"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lu.css">
+<script defer src="/assets/lu.js"></script>
+  <script data-goatcounter="https://purple47.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<nav class="lu-nav">
+  <a class="lu-nav-brand" href="/" aria-label="Locally Uncensored">
+    <span class="lu-mono" data-mono="nav" data-size="40" aria-hidden="true"></span>
+    <span class="lu-nav-word">Locally <span class="accent">Uncensored</span></span>
+  </a>
+  <div class="lu-nav-links" id="lu-nav-links">
+    <a class="lu-nav-link" href="/">Home</a>
+    <a class="lu-nav-link" href="/pricing/">Pricing</a>
+    <a class="lu-nav-link" href="/blog/">Blog</a>
+    <a class="lu-nav-link" href="/guide/">Guide</a>
+    <a class="lu-nav-link" href="/remote-access/">Remote</a>
+  </div>
+  <div class="lu-nav-right">
+    <a class="lu-nav-icon" href="https://github.com/PurpleDoubleD/locally-uncensored" title="GitHub" aria-label="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.21.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5Z"/></svg><span class="lu-nav-badge">4200+&#8202;⭐</span></a>
+    <a class="lu-nav-icon discord" href="https://locallyuncensored.com/discord" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0c-.16-.38-.4-.87-.6-1.23a19.7 19.7 0 0 0-4.87 1.37C.55 8.9-.32 13.3.11 17.63a19.9 19.9 0 0 0 6 3.03c.48-.66.9-1.36 1.27-2.1-.7-.26-1.36-.58-1.99-.96.17-.12.33-.25.49-.38a14.2 14.2 0 0 0 12.24 0c.16.13.32.26.49.38-.63.38-1.3.7-2 .96.37.74.8 1.44 1.27 2.1a19.8 19.8 0 0 0 6-3.03c.5-5.03-.85-9.39-3.55-13.26ZM8.02 15c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.94 2.42-2.15 2.42Z"/></svg><span class="lu-nav-badge">1700+&#8202;<span style="font-size:0.715em">🟢</span></span></a>
+    <span class="lu-nav-sep"></span>
+    <div class="switch" id="theme-switch" role="button" aria-label="Toggle theme"></div>
+    <a class="he-cta" href="/pricing/" aria-label="LU Cloud plans and what they include"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>Cloud</a>
+    <a class="lu-nav-dl" href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download</a>
+    <button type="button" class="lu-nav-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<article class="lu-doc">
+<h1>ComfyUI Beginners Guide</h1>
+<div class="meta">Published April 2, 2026 &middot; Updated July 14, 2026 &middot; PurpleDoubleD &middot; 8 min read</div>
+
+<p>ComfyUI is the most powerful open-source backend for AI image and video generation. It supports every major model architecture -- Stable Diffusion 1.5, SDXL, FLUX, Wan 2.1, HunyuanVideo -- and offers fine-grained control over every step of the generation process. The catch: its default interface is a node-based graph editor that overwhelms most beginners. This guide explains what ComfyUI is, how it works, and how to generate your first image without touching a single node.</p>
+
+<aside class="lu-cloud-box">
+  <span class="lu-cloud-kicker">No GPU? Run it online</span>
+  <p>If you would rather skip the install and the node graph for a first picture, the hosted <a href="/uncensored-ai-image-generator-online/">image generator online</a> renders from a prompt box, with uncensored models costing from 1,000 credits per image once the account changes its own content policy setting. <a href="/pricing/">See what it costs</a>.</p>
+</aside>
+
+<h2>What Is ComfyUI?</h2>
+
+<p>ComfyUI is a modular inference engine for AI image and video generation. Think of it as the engine under the hood. You give it a model, a prompt, and a set of parameters. It runs the diffusion process and produces the output.</p>
+
+<p>What makes ComfyUI different from alternatives like Automatic1111 or Fooocus:</p>
+
+<ul>
+<li><strong>Node-based architecture</strong> -- Every operation (loading a model, encoding a prompt, sampling, decoding) is a separate node. Nodes connect together to form a workflow.</li>
+<li><strong>Universal model support</strong> -- One backend for SD 1.5, SDXL, FLUX, video models, and more. No need to switch tools when you switch architectures.</li>
+<li><strong>600+ built-in nodes</strong> -- From basic generation to advanced operations like ControlNet, IP-Adapter, regional prompting, and upscaling.</li>
+<li><strong>Lightweight and fast</strong> -- Written in Python with efficient VRAM management. It loads and unloads models as needed.</li>
+</ul>
+
+<p>The node editor is powerful but not beginner-friendly. For most people, the learning curve is the only real barrier to using ComfyUI.</p>
+
+<h2>The Easy Path: Skip the Node Editor</h2>
+
+<p><a href="https://github.com/PurpleDoubleD/locally-uncensored">Locally Uncensored</a> solves the complexity problem by providing a conventional UI on top of ComfyUI. It builds the workflows automatically based on which model you select. You interact with a prompt box, a parameter panel, and a generate button -- the same interface pattern you know from Midjourney or DALL-E, but running entirely on your machine.</p>
+
+<p>Here is how the abstraction works:</p>
+
+<ul>
+<li>You select a model (e.g., Juggernaut XL, FLUX schnell, Wan 2.1)</li>
+<li>The app classifies the model type (SDXL, FLUX, Wan, HunyuanVideo)</li>
+<li>It queries ComfyUI's <code>/object_info</code> endpoint to discover available nodes</li>
+<li>It builds the correct workflow graph automatically, selecting the right loader, sampler, VAE, and text encoders</li>
+<li>It submits the workflow to ComfyUI and polls for results</li>
+</ul>
+
+<p>You get the full power of ComfyUI without needing to understand the node graph. If you later want to create custom workflows, that option is available through the Workflow Finder.</p>
+
+<h2>Installing ComfyUI</h2>
+
+<h3>Windows (Portable Release)</h3>
+<p>The easiest method. Download the latest portable release from the <a href="https://github.com/comfyanonymous/ComfyUI">ComfyUI GitHub repository</a>. Extract the archive to any location. The portable release bundles Python, PyTorch, and all dependencies. No separate installation needed.</p>
+
+<h3>Manual Installation (Any OS)</h3>
+<p>If you prefer a manual setup or are on Linux/macOS:</p>
+
+<pre><code>git clone https://github.com/comfyanonymous/ComfyUI.git
+cd ComfyUI
+pip install -r requirements.txt
+python main.py</code></pre>
+
+<p>Ensure you have Python 3.10+ and PyTorch with CUDA support installed. ComfyUI starts a local web server on port 8188 by default.</p>
+
+<h3>Automatic Detection</h3>
+<p>When you launch Locally Uncensored, it scans common paths on your system to find ComfyUI. If it is already installed, the app connects to it automatically. If not found, you can specify the path manually in Settings, or let the app guide you through setup.</p>
+
+<h2>Your First Image in 5 Minutes</h2>
+
+<p>Follow these steps to go from zero to your first generated image:</p>
+
+<h3>Minute 1-2: Install</h3>
+<pre><code>git clone https://github.com/PurpleDoubleD/locally-uncensored.git
+cd locally-uncensored
+npm install
+npm run dev</code></pre>
+
+<h3>Minute 2-3: Download a Model</h3>
+<p>Open the <strong>Model Manager</strong> tab. Under Image models, click <strong>Install All</strong> on the <strong>Juggernaut XL V9</strong> bundle. This is a single file (about 7 GB) that includes everything needed for high-quality SDXL generation. It works on GPUs with 6+ GB VRAM.</p>
+
+<p>Wait for the download to complete. The progress bar shows download speed and remaining time.</p>
+
+<h3>Minute 3-4: Generate</h3>
+<p>Switch to the <strong>Create</strong> tab. Your newly downloaded model appears in the model dropdown on the right panel. Select it.</p>
+
+<p>Type a prompt in the text box at the bottom:</p>
+
+<pre><code>portrait of an astronaut in a lush garden, golden hour lighting, detailed, sharp focus</code></pre>
+
+<p>Click <strong>Generate</strong>. The app builds the workflow, sends it to ComfyUI, and shows a progress indicator. On a modern GPU, a 1024x1024 SDXL image takes about 10-15 seconds.</p>
+
+<h3>Minute 4-5: Iterate</h3>
+<p>Your image appears in the gallery above the prompt box. Try changing the prompt, adjusting the seed (for variation), or tweaking the step count in the right panel. Each generation adds to your gallery, so you can compare results side by side.</p>
+
+<h2>Understanding Workflows (Conceptually)</h2>
+
+<p>Even if you never edit a workflow manually, understanding the concept helps you make better decisions about parameters. Every AI image generation follows this pipeline:</p>
+
+<table>
+<tr><th>Step</th><th>Node Type</th><th>What It Does</th></tr>
+<tr><td>1</td><td>Model Loader</td><td>Loads the diffusion model weights into GPU memory</td></tr>
+<tr><td>2</td><td>Text Encoder (CLIP)</td><td>Converts your text prompt into numerical embeddings the model understands</td></tr>
+<tr><td>3</td><td>Latent Image</td><td>Creates the initial noise pattern (controlled by the seed)</td></tr>
+<tr><td>4</td><td>Sampler</td><td>Iteratively denoises the latent image using the model and prompt embeddings</td></tr>
+<tr><td>5</td><td>VAE Decoder</td><td>Converts the final latent representation into a visible pixel image</td></tr>
+</table>
+
+<p>Parameters you control in the UI map directly to these nodes:</p>
+
+<ul>
+<li><strong>Steps</strong> -- How many denoising iterations the sampler runs. More steps generally means more detail, with diminishing returns past 25-30.</li>
+<li><strong>CFG Scale</strong> -- How strongly the model follows your prompt vs exploring freely. Low values (1-3) produce natural but loose results. High values (7-12) produce tight prompt adherence but can look artificial.</li>
+<li><strong>Seed</strong> -- The random starting point. Same seed + same parameters = same image. Change the seed to explore variations.</li>
+<li><strong>Sampler</strong> -- The algorithm used for denoising. <code>euler</code> is the default and works well for most cases. <code>dpmpp_2m</code> is a common alternative with slightly different characteristics.</li>
+<li><strong>Resolution</strong> -- The output image size. Stick to the model's training resolution (1024x1024 for SDXL and FLUX) for best results.</li>
+</ul>
+
+<h2>When You Might Want Custom Workflows</h2>
+
+<p>The automatic workflow builder covers standard text-to-image and text-to-video generation. For advanced use cases, you can import custom ComfyUI workflows:</p>
+
+<ul>
+<li><strong>ControlNet</strong> -- Guide generation with reference images (poses, edges, depth maps)</li>
+<li><strong>IP-Adapter</strong> -- Use a reference image to influence the style or subject</li>
+<li><strong>Inpainting</strong> -- Edit specific regions of an existing image</li>
+<li><strong>Upscaling</strong> -- Increase resolution of generated images with dedicated upscaling models</li>
+<li><strong>LoRA</strong> -- Apply fine-tuned style or subject modifications on top of base models</li>
+</ul>
+
+<p>Locally Uncensored includes a <strong>Workflow Finder</strong> that lets you search and import workflows from CivitAI. The app parses the workflow, identifies which parameters can be adjusted, and presents them in the UI. This gives you the flexibility of custom workflows without manually editing the node graph.</p>
+
+<h2>ComfyUI vs Other Backends</h2>
+
+<table>
+<tr><th>Feature</th><th>ComfyUI</th><th>Automatic1111</th><th>Fooocus</th></tr>
+<tr><td>Model Support</td><td>SD 1.5, SDXL, FLUX, Video</td><td>SD 1.5, SDXL</td><td>SDXL only</td></tr>
+<tr><td>Interface</td><td>Node graph (or frontend apps)</td><td>Web UI</td><td>Simplified Web UI</td></tr>
+<tr><td>VRAM Efficiency</td><td>Excellent</td><td>Good</td><td>Good</td></tr>
+<tr><td>Custom Workflows</td><td>Full node editor</td><td>Extensions/scripts</td><td>Limited</td></tr>
+<tr><td>Video Generation</td><td class="check">Yes</td><td class="cross">No</td><td class="cross">No</td></tr>
+<tr><td>Active Development</td><td>Very active</td><td>Slowing</td><td>Moderate</td></tr>
+</table>
+
+<p>ComfyUI has become the standard backend for a reason. It supports more model architectures than any alternative, receives updates faster when new models release, and its modular design means new capabilities are added as nodes without breaking existing workflows.</p>
+
+<h2>Next Steps</h2>
+
+<p>Once you are comfortable generating images, explore these topics:</p>
+
+<ul>
+<li><a href="how-to-run-flux-locally.html">Run FLUX locally</a> for state-of-the-art image quality</li>
+<li><a href="how-to-generate-ai-videos-locally.html">Generate AI videos</a> with Wan 2.1 and HunyuanVideo</li>
+<li><a href="best-uncensored-ai-models-2026.html">Best uncensored models in 2026</a> for a complete overview of available models</li>
+<li><a href="https://lu-labs.ai/blog/generate-ai-images-on-your-own-computer?src=luc-b-comfyui-beginners-guide" target="_blank" rel="noopener">Generate AI images on your own computer</a> for the short version, without a node graph</li>
+</ul>
+
+<div class="cta">
+<h2>Try Locally Uncensored</h2>
+<p>Free, open source, AGPL-3.0 licensed. One command to get started.</p>
+<a href="https://github.com/PurpleDoubleD/locally-uncensored" class="btn">View on GitHub</a>
+<p style="margin-top:18px;margin-bottom:0;color:#888">No GPU? LU Cloud runs in a browser, paid from credit packs that start at 15 EUR and need no subscription. <a href="/pricing/">See what it costs</a>.</p>
+</div>
+    <h2>In the handbook</h2>
+
+    <ul>
+      <li><a href="/blog/how-to-run-flux-locally.html">How to run FLUX locally</a>, the step by step for the image model most people start with</li>
+      <li><a href="/guide/create/">Create: images, video, audio and characters</a>, image generation and editing, video, music and speech</li>
+      <li><a href="/guide/first-start/">First start: the setup wizard</a>, every step of the wizard, from the engine to the first model</li>
+    </ul>
+
+</article>
+<footer>
+  <div class="footer-row footer-meta"><span>&copy; 2026 &middot; Locally Uncensored &middot; AGPL-3.0</span></div>
+  <div class="footer-row footer-links">
+    <a href="https://locallyuncensored.com/blog/">Blog</a>
+    <a href="https://locallyuncensored.com/guide/">Guide</a>
+    <a href="https://locallyuncensored.com/pricing/">Pricing</a>
+    <a href="https://locallyuncensored.com/cloud/">LU Cloud</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-chat-online/">Uncensored AI chat online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-image-generator-online/">Image generator online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-video-generator-online/">Video generator online</a>
+    <a href="https://locallyuncensored.com/unrestricted-ai/">Unrestricted AI</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-coding-agent/">AI coding agent</a>
+    <a href="https://locallyuncensored.com/alternatives/">Alternatives</a>
+    <a href="https://locallyuncensored.com/is-locally-uncensored-safe/">Is it safe?</a>
+    <a href="https://locallyuncensored.com/remote-access/">Remote access</a>
+    <a href="https://locallyuncensored.com/discord" target="_blank" rel="noopener">Discord</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored">GitHub</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/discussions">Discussions</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/issues">Issues</a>
+    <a href="https://reddit.com/user/GroundbreakingMall54">Reddit</a>
+    <a href="https://www.linkedin.com/in/david-drobnitza-locallyuncensored/" rel="me noopener" target="_blank">LinkedIn</a>
+    <a href="https://locallyuncensored.com/privacy/">Privacy</a>
+    <a href="https://locallyuncensored.com/terms/">Terms</a>
+    <a href="https://locallyuncensored.com/impressum/">Impressum</a>
+  </div>
+</footer>
+</body>
+</html>

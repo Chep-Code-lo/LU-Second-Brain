@@ -1,0 +1,331 @@
+name: SignPath signing probe (Windows)
+
+# Runs the three SignPath stages of a release by hand, with the test policy,
+# so that the lane can be tried and shown to SignPath before a release depends
+# on it. The stages are the same actions a release uses
+# (.github/actions/windows-signpath, -installers, -finish); their order is in
+# the header of the first.
+#
+#   stage build       builds the commit the run is started on and submits the
+#                     app binary. The run page names the label of this probe,
+#                     probe-<run id>.
+#   stage installers  with that label: packs the installers around the signed
+#                     binary and submits them.
+#   stage finish      with that label: fetches the signed installers, writes
+#                     updater files with a key made in the run, verifies, and
+#                     keeps the result as a workflow artifact for 7 days.
+#
+# Each stage is started by hand; the watcher of windows-signpath.yml looks at
+# release tags only. A stage started twice does its work once (see
+# scripts/signpath-stages.mjs).
+#
+# What it never does: it creates no release, attaches nothing to one, and
+# does not read or write the update manifest. The updater signatures it
+# writes are made with a key generated in the run and thrown away with it, so
+# the release updater key is not used here and no installed app would accept
+# these files as an update. Its token reads, it does not write.
+#
+# Only the test policy signs here. Its certificate is self-signed; Windows
+# does not trust it, and the probe accepts exactly that. A certificate Windows
+# trusts is issued for release tags only (refs/tags/vX.Y.Z), through
+# release.yml and windows-signpath.yml.
+
+run-name: ${{ format('SignPath probe {0} {1}', inputs.stage, inputs.label || format('probe-{0}', github.run_id)) }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: 'build: build and submit the app binary. installers, finish: the next stage of the probe named in label.'
+        type: choice
+        options: [build, installers, finish]
+        default: build
+      label:
+        description: 'For installers and finish: the label the build stage printed (probe-<run id>).'
+        required: false
+        default: ''
+      signing-policy-slug:
+        description: 'SignPath signing policy slug'
+        required: true
+        default: 'test-signing'
+      allow-test-certificate:
+        description: 'Accept a self-signed certificate that Windows does not trust'
+        type: boolean
+        default: true
+      expected-publisher:
+        description: 'Text the certificate subject must contain (empty: not checked)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  # Same pin as release.yml and sidecar-windows.yml; bump the three together.
+  VULKAN_SDK_VERSION: '1.4.357.0'
+  # sha256 of the Windows installer of exactly that version. The installer is
+  # run on the build machine, so it is checked before it starts. Read from
+  # the publisher's own list on 2026-11-21:
+  #   https://sdk.lunarg.com/sdk/sha/1.4.357.0/windows/vulkansdk-windows-X64-1.4.357.0.exe.txt
+  # Bump it with the version, in the same three files.
+  VULKAN_SDK_SHA256: '81f474711e9042f4cd22b31b2f7a8870db2e428b21586fb43dd80150be97310d'
+  LABEL: ${{ inputs.label || format('probe-{0}', github.run_id) }}
+
+jobs:
+  # Before anything is checked out or any secret is read.
+  lock:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Only the test policy signs in the probe
+        if: ${{ inputs.signing-policy-slug != 'test-signing' }}
+        shell: bash
+        run: |
+          echo "::error::The probe signs with the policy test-signing only. A release is signed on its tag, by release.yml and windows-signpath.yml."
+          exit 1
+
+      - name: A later stage names the probe it continues
+        if: ${{ inputs.stage != 'build' }}
+        shell: bash
+        env:
+          GIVEN: ${{ inputs.label }}
+          STAGE: ${{ inputs.stage }}
+        run: |
+          if [[ ! "$GIVEN" =~ ^probe-[0-9]+$ ]]; then
+            echo "::error::Stage $STAGE continues a probe: give the label its build stage printed, probe-<run id>."
+            exit 1
+          fi
+
+  build:
+    needs: lock
+    if: ${{ inputs.stage == 'build' }}
+    # SignPath accepts builds from GitHub-hosted runners only.
+    runs-on: windows-latest
+    timeout-minutes: 120
+    env:
+      SIDECAR_TRIPLE: x86_64-pc-windows-msvc
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+
+      - name: Which SignPath values are present
+        id: signcfg
+        shell: bash
+        env:
+          SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+          SIGNPATH_ORGANIZATION_ID: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          SIGNPATH_PROJECT_SLUG: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          SIGNPATH_SIGNING_POLICY_SLUG: ${{ inputs.signing-policy-slug }}
+        run: bash scripts/signing-config.sh windows
+
+      - name: Stop when the SignPath values are incomplete
+        if: steps.signcfg.outputs.signpath != 'true'
+        shell: bash
+        run: |
+          echo "::error::The probe needs the secret SIGNPATH_API_TOKEN and the repository variables SIGNPATH_ORGANIZATION_ID and SIGNPATH_PROJECT_SLUG."
+          exit 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: Install Rust stable
+        uses: dtolnay/rust-toolchain@29eef336d9b2848a0b548edc03f92a220660cdb8 # stable
+
+      # Dependencies only: the cache drops the app's own build before it
+      # saves (swatinem/rust-cache, src/save.ts and src/cleanup.ts).
+      - name: Rust cache
+        uses: swatinem/rust-cache@e18b497796c12c097a38f9edb9d0641fb99eee32 # v2
+        with:
+          workspaces: './src-tauri -> target'
+
+      # The bundled llama.cpp server has to exist before the app builds
+      # (tauri-build fails on a missing externalBin). Built from source, as on
+      # the signed release leg: no sidecar cache.
+      - name: Install Vulkan SDK
+        shell: pwsh
+        run: |
+          curl.exe -fL --retry 3 -o "$env:RUNNER_TEMP\VulkanSDK-Installer.exe" `
+            "https://sdk.lunarg.com/sdk/download/${env:VULKAN_SDK_VERSION}/windows/vulkansdk-windows-X64-${env:VULKAN_SDK_VERSION}.exe"
+          if ($LASTEXITCODE -ne 0) { throw "Vulkan SDK download failed" }
+          $got = (Get-FileHash -Algorithm SHA256 "$env:RUNNER_TEMP\VulkanSDK-Installer.exe").Hash.ToLower()
+          if ($got -ne $env:VULKAN_SDK_SHA256) { throw "Vulkan SDK installer has sha256 $got, expected $env:VULKAN_SDK_SHA256. It was not run." }
+          & "$env:RUNNER_TEMP\VulkanSDK-Installer.exe" --accept-licenses --default-answer --confirm-command install
+          Add-Content $env:GITHUB_ENV "VULKAN_SDK=C:\VulkanSDK\${env:VULKAN_SDK_VERSION}"
+
+      - name: Build llama-server sidecar
+        shell: bash
+        env:
+          BUILD_JOBS: 2
+          LLAMA_BUILD_CACHE: 'D:/lb'
+        run: bash scripts/build-llama.sh "$SIDECAR_TRIPLE"
+
+      - name: Assert sidecar exists
+        shell: bash
+        run: test -f "src-tauri/bin/lu-llama-server-$SIDECAR_TRIPLE.exe"
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Build the app and submit it to SignPath (stage 1)
+        id: signpath
+        uses: ./.github/actions/windows-signpath
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ inputs.signing-policy-slug }}
+          label: ${{ env.LABEL }}
+
+  installers:
+    needs: lock
+    if: ${{ inputs.stage == 'installers' }}
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: Is the app binary signed, and the installers not yet submitted
+        id: plan
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+          SIGNPATH_ORGANIZATION_ID: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+        run: node scripts/signpath-stages.mjs plan installers "$LABEL"
+
+      - name: Install Rust stable
+        if: steps.plan.outputs.run == 'true'
+        uses: dtolnay/rust-toolchain@29eef336d9b2848a0b548edc03f92a220660cdb8 # stable
+
+      - name: Install npm dependencies
+        if: steps.plan.outputs.run == 'true'
+        run: npm ci
+
+      - name: Pack the installers around the signed app binary and submit them
+        if: steps.plan.outputs.run == 'true'
+        uses: ./.github/actions/windows-signpath-installers
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ vars.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ inputs.signing-policy-slug }}
+          label: ${{ env.LABEL }}
+          app-request-id: ${{ steps.plan.outputs.app-request-id }}
+          build-run-id: ${{ steps.plan.outputs.build-run-id }}
+          version: ${{ steps.plan.outputs.version }}
+
+  finish:
+    needs: lock
+    if: ${{ inputs.stage == 'finish' }}
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+
+      - name: Are the installers signed, and the probe not yet finished
+        id: plan
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+          SIGNPATH_ORGANIZATION_ID: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+        run: node scripts/signpath-stages.mjs plan publish "$LABEL" "$RUNNER_TEMP/signpath/chain"
+
+      - name: Install npm dependencies
+        if: steps.plan.outputs.run == 'true'
+        run: npm ci
+
+      # Not the release key: one that exists for this run only.
+      - name: Generate a throwaway updater key
+        id: probe-key
+        if: steps.plan.outputs.run == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          npx tauri signer generate --ci -w "$RUNNER_TEMP/probe-updater.key" > /dev/null
+          key="$(cat "$RUNNER_TEMP/probe-updater.key")"
+          echo "::add-mask::$key"
+          echo "key=$key" >> "$GITHUB_OUTPUT"
+
+      - name: Fetch the signed installers and write their updater files
+        id: signpath
+        if: steps.plan.outputs.run == 'true'
+        uses: ./.github/actions/windows-signpath-finish
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ vars.SIGNPATH_ORGANIZATION_ID }}
+          installers-request-id: ${{ steps.plan.outputs.installers-request-id }}
+          expected-publisher: ${{ inputs.expected-publisher }}
+          allow-test-certificate: ${{ inputs.allow-test-certificate }}
+          updater-private-key: ${{ steps.probe-key.outputs.key }}
+
+      - name: Put the llama.cpp provenance record next to the installers
+        if: steps.plan.outputs.run == 'true'
+        shell: bash
+        env:
+          DIST: ${{ steps.signpath.outputs.dist }}
+        run: cp "$RUNNER_TEMP/signpath/chain/installers/llama-cpp-provenance.json" "$DIST/"
+
+      - name: Keep the signed installers as a workflow artifact
+        if: steps.plan.outputs.run == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: windows-signpath-probe
+          path: ${{ steps.signpath.outputs.dist }}
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Write the state of the last stage
+        id: state
+        if: steps.plan.outputs.run == 'true'
+        shell: bash
+        env:
+          INSTALLERS_REQUEST_ID: ${{ steps.plan.outputs.installers-request-id }}
+          PUBLISHER: ${{ steps.signpath.outputs.publisher }}
+        run: |
+          node scripts/signpath-stages.mjs write-state "$RUNNER_TEMP/signpath/state-published" "$LABEL" published \
+            "installersRequestId=$INSTALLERS_REQUEST_ID" "publisher=$PUBLISHER"
+
+      - name: Keep the state of the last stage
+        if: steps.plan.outputs.run == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ steps.state.outputs.name }}
+          path: ${{ steps.state.outputs.dir }}
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Say on the run page what was signed
+        if: steps.plan.outputs.run == 'true'
+        shell: bash
+        env:
+          POLICY: ${{ inputs.signing-policy-slug }}
+          PUBLISHER: ${{ steps.signpath.outputs.publisher }}
+          APP_REQUEST: ${{ steps.plan.outputs.app-request-url }}
+          INSTALLERS_REQUEST: ${{ steps.plan.outputs.installers-request-url }}
+        run: |
+          {
+            echo "SignPath probe $LABEL with signing policy \`$POLICY\`: both requests completed, publisher \`$PUBLISHER\`."
+            echo "Signing requests: [app binary]($APP_REQUEST), [installers]($INSTALLERS_REQUEST)."
+            echo "Nothing was published. The signed installers are in the workflow artifact \`windows-signpath-probe\`."
+          } >> "$GITHUB_STEP_SUMMARY"

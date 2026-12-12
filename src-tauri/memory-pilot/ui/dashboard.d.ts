@@ -1,0 +1,1 @@
+export function bindDashboard(document: Document, invoke: (command: string, args: Record<string, unknown>) => Promise<unknown>): {go(route: string, params?: Record<string, unknown>, recordHistory?: boolean):void; lock():Promise<void>; dispose():Promise<void>};

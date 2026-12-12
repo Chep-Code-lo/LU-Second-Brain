@@ -1,0 +1,287 @@
+name: Windows sidecar build + boot smoke
+
+# Proves the bundled llama.cpp sidecar builds and BOOTS on Windows without
+# waiting for a full release: runs when the build script, LU's llama.cpp
+# patches (or this workflow) change, weekly against runner-image drift, and
+# on demand. The GGML Vulkan build keeps its CPU backend, so /health comes up
+# on the GPU-less runner.
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'scripts/build-llama.sh'
+      - 'scripts/llama-patches/**'
+      - '.github/workflows/sidecar-windows.yml'
+  pull_request:
+    paths:
+      - 'scripts/build-llama.sh'
+      - 'scripts/llama-patches/**'
+      - '.github/workflows/sidecar-windows.yml'
+  schedule:
+    - cron: '17 4 * * 1' # Mondays 04:17 UTC
+  workflow_dispatch:
+
+env:
+  # Reviewed MSVC toolset for the Windows llama.cpp sidecar (3.1.2): the
+  # windows-latest image defaults to 14.52 since 19.11.2026, which
+  # verify-sidecar-isa.sh does not trust (WINDOWS_REVIEWED_LINKER_VERSIONS).
+  # 14.44 is reviewed and still installed on the image
+  # (Microsoft.VisualStudio.Component.VC.14.44.17.14.x86.x64). Read only by
+  # scripts/build-llama.sh for x86_64-pc-windows-msvc. Same value in
+  # release.yml and sidecar-windows.yml.
+  LLAMA_MSVC_TOOLSET: 'v143,version=14.44'
+  VULKAN_SDK_VERSION: '1.4.357.0'
+  # sha256 of the Windows installer of exactly that version. The installer is
+  # run on the build machine, so it is checked before it starts. Read from
+  # the publisher's own list on 2026-11-21:
+  #   https://sdk.lunarg.com/sdk/sha/1.4.357.0/windows/vulkansdk-windows-X64-1.4.357.0.exe.txt
+  # Bump it with the version, in the same three files.
+  VULKAN_SDK_SHA256: '81f474711e9042f4cd22b31b2f7a8870db2e428b21586fb43dd80150be97310d'
+  # Short build root, exactly like the release lane. llama.cpp's Vulkan backend
+  # configures vulkan-shaders-gen as a nested ExternalProject, whose TryCompile
+  # .tlog paths run ~250 chars deep on their own; under the default workspace
+  # path (D:\a\locally-uncensored\locally-uncensored\.llama-build, 52 chars)
+  # they cross MAX_PATH and MSBuild FileTracker dies with FTK1011 — which is
+  # exactly how this lane broke on 2026-07-27 while release.yml (already fixed)
+  # kept building. Keep the two lanes in sync.
+  LLAMA_BUILD_CACHE: 'D:/lb'
+
+  # BLOCKER A1 (review-integ.md, Teil (a)): same pin as release.yml's env:
+  # block, for the same reason (see the comment there for the full sourcing:
+  # commit and sha256 both read off huggingface.co, size and MIT license
+  # named). Bump both files together; there is no shared config between these
+  # two separate workflow files to enforce that today (same limitation as
+  # VULKAN_SDK_VERSION two lines up, F-c2).
+  STORIES260K_REVISION: '499bc8821c6b12b4e53c5bffcb21ec206f212d81'
+  STORIES260K_SHA256: '270cba1bd5109f42d03350f60406024560464db173c0e387d91f0426d3bd256d'
+
+# Only reads the repository (OpenSSF Scorecard, Token-Permissions).
+permissions:
+  contents: read
+
+jobs:
+  sidecar-windows:
+    runs-on: windows-latest
+    # BLOCKER A1: this job had no ceiling, so a hang anywhere in it (the boot
+    # smoke's own download included) could ride GitHub's 360-minute default
+    # out, the exact shape that hung release.yml's Linux lane for six hours
+    # on 2026-08-15. This job builds one platform with no signing step, so
+    # its ceiling sits below release.yml's build-tauri (90 minutes).
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+
+      - name: Sidecar build cache
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: D:/lb
+          key: llama-${{ hashFiles('scripts/build-llama.sh', 'scripts/llama-patches/**') }}-x86_64-pc-windows-msvc-v1
+
+      - name: Install Vulkan SDK
+        shell: pwsh
+        run: |
+          # LunarG's 1.4.x Windows installer is vulkansdk-windows-X64-<ver>.exe —
+          # the old VulkanSDK-<ver>-Installer.exe name 404s.
+          curl.exe -fL --retry 3 -o "$env:RUNNER_TEMP\VulkanSDK-Installer.exe" `
+            "https://sdk.lunarg.com/sdk/download/${env:VULKAN_SDK_VERSION}/windows/vulkansdk-windows-X64-${env:VULKAN_SDK_VERSION}.exe"
+          if ($LASTEXITCODE -ne 0) { throw "Vulkan SDK download failed" }
+          $got = (Get-FileHash -Algorithm SHA256 "$env:RUNNER_TEMP\VulkanSDK-Installer.exe").Hash.ToLower()
+          if ($got -ne $env:VULKAN_SDK_SHA256) { throw "Vulkan SDK installer has sha256 $got, expected $env:VULKAN_SDK_SHA256. It was not run." }
+          & "$env:RUNNER_TEMP\VulkanSDK-Installer.exe" --accept-licenses --default-answer --confirm-command install
+          Add-Content $env:GITHUB_ENV "VULKAN_SDK=C:\VulkanSDK\${env:VULKAN_SDK_VERSION}"
+
+      - name: Build llama-server (x86_64-pc-windows-msvc, static Vulkan)
+        shell: bash
+        run: bash scripts/build-llama.sh x86_64-pc-windows-msvc
+
+      # review-k1-avx.md R1-R6: the Windows half of verify-sidecar-isa.sh
+      # needs dumpbin.exe, which is not on PATH on a plain runner shell (it
+      # lives under a versioned VC\Tools\MSVC directory that only a
+      # Developer Command Prompt adds). The guard's own find_dumpbin()
+      # locates it via vswhere as a fallback, but setting up the dev
+      # environment here is the same thing every other MSVC-toolchain step
+      # in this repo would need, so do it once, explicitly, rather than
+      # depend on that fallback matching whatever this runner image ships
+      # next. msvc-dev-cmd writes to GITHUB_PATH/GITHUB_ENV, which later
+      # `shell: bash` steps pick up the same as `shell: pwsh` ones.
+      - name: Set up MSVC dev tools (dumpbin, for the K1 ISA guard)
+        uses: ilammy/msvc-dev-cmd@0b201ec74fa43914dc39ae48a89fd1d8cb592756 # v1.13.0
+        with:
+          arch: x64
+
+      - name: Verify sidecar ISA layout (K1)
+        shell: bash
+        run: bash scripts/verify-sidecar-isa.sh x86_64-pc-windows-msvc
+
+      # Review input for a red guard: the toolset pin and the dominance rule
+      # can only be re-reviewed against the runner's own dumpbin output (the
+      # box has an older toolset that decodes differently), so keep the
+      # disassembly and the linker maps as an artifact whenever the guard
+      # ran, green or red.
+      - name: Keep dumpbin disassembly and maps for review
+        if: always()
+        shell: bash
+        run: |
+          set -u
+          out=isa-review; mkdir -p "$out"
+          for f in src-tauri/resources/llama/x86_64-pc-windows-msvc/*.dll src-tauri/bin/lu-llama-server-x86_64-pc-windows-msvc.exe; do
+            [ -f "$f" ] || continue
+            b=$(basename "$f")
+            MSYS2_ARG_CONV_EXCL='/disasm;/nologo;/headers' dumpbin /nologo /disasm "$f" > "$out/$b.disasm.txt" 2>"$out/$b.disasm.err" || true
+            MSYS2_ARG_CONV_EXCL='/disasm;/nologo;/headers' dumpbin /nologo /headers "$f" > "$out/$b.headers.txt" 2>/dev/null || true
+          done
+          find "${LLAMA_BUILD_CACHE:-.llama-build}" -name '*.map' -exec cp {} "$out"/ \; 2>/dev/null || true
+          ls -la "$out" | head -40
+      - name: Upload ISA review input
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: isa-review-x86_64-pc-windows-msvc
+          path: isa-review/
+          retention-days: 7
+          if-no-files-found: warn
+
+      - name: Boot smoke — real model load + /health
+        shell: pwsh
+        # BLOCKER A1: bounds the whole step, including the download.
+        timeout-minutes: 5
+        run: |
+          $bin = (Resolve-Path "src-tauri\bin\lu-llama-server-x86_64-pc-windows-msvc.exe").Path
+          if (-not (Test-Path $bin)) { throw "sidecar binary missing" }
+          # K1 (3.0.1): the binary is dynamic now: GGML_BACKEND_DL loads its
+          # CPU-variant and Vulkan kernels from ggml-cpu-*/ggml-vulkan DLLs
+          # that live in src-tauri\resources\llama\<triple>\, not next to the
+          # exe (see scripts/build-llama.sh, engine.rs's
+          # resolve_engine_backend_dir/apply_engine_backend_dir). Running the
+          # bare exe from src-tauri\bin, as this step did before K1, would
+          # prove nothing about the layout a real install actually has;
+          # ggml_backend_load_all() only scans the executable's own directory
+          # and the process's CURRENT directory, so the working directory has
+          # to be the resource layout, exactly like the app spawns it.
+          $runDir = (Resolve-Path "src-tauri\resources\llama\x86_64-pc-windows-msvc").Path
+          Push-Location $runDir
+          & $bin --version
+          if ($LASTEXITCODE -ne 0) { throw "llama-server --version exited $LASTEXITCODE (run from $runDir)" }
+          Pop-Location
+          # Pinned, hashed and bounded: see BLOCKER A1 in this file's env:
+          # block for the sourcing and the license. Tiny (~1.2 MB) public
+          # GGUF so /health proves a real model load, not just the HTTP
+          # layer. Lands in the cached build root, so the sidecar cache step
+          # keeps it across runs.
+          $model = "D:\lb\stories260K.gguf"
+          if (-not (Test-Path $model)) {
+            curl.exe -fsSL --retry 3 --max-time 60 -o $model `
+              "https://huggingface.co/ggml-org/models/resolve/$env:STORIES260K_REVISION/tinyllamas/stories260K.gguf"
+            if ($LASTEXITCODE -ne 0) { throw "smoke model download failed" }
+          }
+          $actualHash = (Get-FileHash -Path $model -Algorithm SHA256).Hash
+          if ($actualHash.ToLower() -ne $env:STORIES260K_SHA256.ToLower()) {
+            throw "stories260K.gguf did not match the pinned sha256 (expected $env:STORIES260K_SHA256, got $actualHash)"
+          }
+          # F-a2 (review-integ.md): --version exits before
+          # ggml_backend_load_all() ever runs (it cannot prove a CPU module
+          # loaded, which is why /health below carries the real proof), and
+          # --list-devices' own printed list excludes CPU on purpose
+          # (llama.cpp common/arg.cpp). What DOES name a loaded CPU module
+          # unconditionally, even in a release/NDEBUG build, is
+          # ggml-backend-reg.cpp's load_backend() success log line, so the
+          # server's own stderr is captured here and checked for it.
+          #
+          # BLOCKER A2 (review-integ.md, Nachpruefung): that line is
+          # GGML_LOG_INFO, mapped to LOG_LEVEL_TRACE (4), while the default
+          # verbosity threshold is LOG_LEVEL_INFO (3), so a healthy server
+          # never prints it without -lv 4. Belongs on the server start
+          # itself here, not on a --version/--list-devices call, since the
+          # grep below reads the SERVER's own log.
+          $serverLog = "$env:RUNNER_TEMP\boot-smoke.log"
+          $proc = Start-Process -FilePath $bin -ArgumentList "-lv","4","--host","127.0.0.1","--port","8129","-m",$model -WorkingDirectory $runDir -PassThru -NoNewWindow -RedirectStandardOutput "$serverLog.out" -RedirectStandardError "$serverLog.err"
+          $ok = $false
+          foreach ($i in 1..40) {
+            Start-Sleep -Milliseconds 400
+            try {
+              Invoke-WebRequest -UseBasicParsing -Uri "http://127.0.0.1:8129/health" -TimeoutSec 2 | Out-Null
+              $ok = $true; break
+            } catch { }
+          }
+          # Release night 3.0.1: llama.cpp 049326a answered /health without
+          # ever printing the load_backend() line, even at -lv 4, so the log
+          # grep alone would fail a healthy server. The proof that carries is
+          # the same one the Linux round r14 used through /proc/<pid>/maps:
+          # read the module list of the LIVE process and require a
+          # ggml-cpu-*.dll in it. Read it before the process is stopped.
+          $cpuModules = @()
+          if ($ok) {
+            try {
+              $cpuModules = @((Get-Process -Id $proc.Id -ErrorAction Stop).Modules | Where-Object { $_.ModuleName -like 'ggml-cpu-*.dll' } | ForEach-Object { $_.FileName })
+            } catch { Write-Host "module list unavailable: $_" }
+          }
+          Stop-Process -Id $proc.Id -Force -ErrorAction SilentlyContinue
+          if (-not $ok) {
+            Write-Host "---- llama-server output ----"
+            Get-Content "$serverLog.out","$serverLog.err" -ErrorAction SilentlyContinue
+            throw "llama-server /health never came up"
+          }
+          $loggedLine = Select-String -Path "$serverLog.out","$serverLog.err" -Pattern "loaded CPU backend from" -ErrorAction SilentlyContinue | Select-Object -First 1
+          if ($loggedLine) { Write-Host "log: $($loggedLine.Line)" } else { Write-Host "log: no load_backend line at -lv 4 (informational only)" }
+          if ($cpuModules.Count -eq 0) {
+            Get-Content "$serverLog.out","$serverLog.err" -ErrorAction SilentlyContinue
+            throw "the running llama-server had no ggml-cpu-*.dll mapped; ggml_backend_load_all() found no CPU module in $runDir"
+          }
+          $cpuModules | ForEach-Object { Write-Host "loaded CPU module: $_" }
+          if ($cpuModules -notmatch [regex]::Escape($runDir)) {
+            throw "a ggml-cpu-*.dll was loaded from outside the resource layout: $($cpuModules -join ', ')"
+          }
+          Write-Host "OK - sidecar boots from the resource layout, loads a model, answers /health, and has a ggml-cpu-*.dll from $runDir mapped"
+
+      # E1, P11: the vector tool is an exe of the server build (LU patch 0002)
+      # and the app starts it from the companions directory like the server
+      # (engine.rs prepare_tool_command). A real run on the tiny model: it
+      # writes a control vector, prints the progress line the app reads (patch
+      # 0003) and measures the layer lengths single-neuron doses are counted
+      # in (LU_LAYER_NORMS, patch 0004).
+      - name: "Vector tool computes from the resource layout (P11)"
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
+          $tool = (Resolve-Path "src-tauri\bin\lu-llama-cvector-generator-x86_64-pc-windows-msvc.exe").Path
+          $runDir = (Resolve-Path "src-tauri\resources\llama\x86_64-pc-windows-msvc").Path
+          $model = "D:\lb\stories260K.gguf"
+          if (-not (Test-Path $model)) { throw "the boot smoke's model is missing: $model" }
+          $work = "$env:RUNNER_TEMP\cvector"
+          New-Item -ItemType Directory -Force -Path $work | Out-Null
+          Set-Content -Path "$work\more.txt" -Value 'Once upon a time there was a happy dog.', 'The sun was bright and everyone smiled.'
+          Set-Content -Path "$work\less.txt" -Value 'Once upon a time there was a sad dog.', 'The rain fell and everyone cried.'
+          Push-Location $runDir
+          & $tool -m $model --positive-file "$work\more.txt" --negative-file "$work\less.txt" -o "$work\direction.gguf" --method mean -c 256 *> "$work\cvector.log"
+          $vectorExit = $LASTEXITCODE
+          $env:LU_LAYER_NORMS = '1'
+          & $tool -m $model --positive-file "$work\more.txt" --negative-file "$work\less.txt" -o "$work\norms.gguf" --method mean -c 256 *> "$work\cvector-norms.log"
+          $normsExit = $LASTEXITCODE
+          Remove-Item Env:\LU_LAYER_NORMS
+          Pop-Location
+          Get-Content "$work\cvector.log", "$work\cvector-norms.log"
+          if ($vectorExit -ne 0) { throw "lu-llama-cvector-generator exited $vectorExit (run from $runDir)" }
+          if (-not (Test-Path "$work\direction.gguf")) { throw "no control vector written" }
+          if (-not (Select-String -Path "$work\cvector.log" -Pattern 'Evaluating prompt[2/2]' -SimpleMatch -Quiet)) { throw "no progress line for the last prompt (patch 0003)" }
+          if ($normsExit -ne 0) { throw "the measuring mode (LU_LAYER_NORMS, patch 0004) exited $normsExit" }
+          $norms = @(Select-String -Path "$work\cvector-norms.log" -Pattern '^LU norm [0-9]+ [0-9]+\.[0-9]{6}$').Count
+          if ($norms -lt 1 -or (Test-Path "$work\norms.gguf")) { throw "LU_LAYER_NORMS printed $norms 'LU norm' lines (want at least 1) or wrote a vector" }
+          Write-Host "OK - the vector tool computes a control vector from $runDir and measures $norms layer lengths"
+
+      - name: Upload sidecar artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lu-llama-server-x86_64-pc-windows-msvc
+          # K1: the exe alone cannot run any more, it needs the companion
+          # ggml-cpu-*/ggml-vulkan DLLs staged next to it (see above):
+          # shipping only the exe from this artifact would be shipping
+          # something that cannot boot.
+          # P11, E1: the Neuron tweaker's vector tool is an exe of the same
+          # server build, needs the same companions and ships with the app.
+          path: |
+            src-tauri/bin/lu-llama-server-x86_64-pc-windows-msvc.exe
+            src-tauri/bin/lu-llama-cvector-generator-x86_64-pc-windows-msvc.exe
+            src-tauri/resources/llama/x86_64-pc-windows-msvc/*
+          retention-days: 14

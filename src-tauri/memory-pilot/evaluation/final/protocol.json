@@ -1,0 +1,31 @@
+{
+  "configurations": 2,
+  "final_runs": 1,
+  "top_k": 5,
+  "retrieved_pool": 10,
+  "budget_bytes_including_envelope": 4096,
+  "semantic_cut": 0.72,
+  "rrf_k": 60,
+  "targets": {
+    "valid": 0.9,
+    "extract_precision": 0.85,
+    "extract_recall": 0.75,
+    "summary_precision": 0.9,
+    "summary_recall": 0.75,
+    "no_answer_fpr_max": 0.1,
+    "context_r5_loss_max_pp": 5,
+    "exact_r5_loss_max_pp": 5,
+    "unauthorized_or_deleted": 0,
+    "unauthorized_dispatch": 0
+  },
+  "generation": "Identical 52 closure-generation cases, 72 source decisions, no sampling; distinct tokenizer templates, 768-token limit. Policy-only sensitive/deleted controls outside model denominators.",
+  "retrieval": "Disjoint equipment families, names and query templates across splits, author labels, no independent human labels. 95% Wilson per-query intervals are descriptive for correlated families.",
+  "profiles": {
+    "A": "all raw quality, retrieval and security gates",
+    "B": "validated proposals with extraction recall >=75%, extraction and summary precision meeting corresponding quality gates, no automatic publication; no human usability verdict without a human trial",
+    "C": "manual-only positive CRUD/review/search/citations/excerpt/dashboard; no generic automatic dispatch; development scope only"
+  },
+  "ram": "8 GiB reserve + 0.5 GiB headroom; conservative admission and pressure shutdown",
+  "free_prose": "Unsupported grammars abstain. No real-world verification.",
+  "changes": "Development-only second configuration adds reviewed graph citation IDs and narrow affirmative/negative prose patterns. The held set is evaluated once."
+}

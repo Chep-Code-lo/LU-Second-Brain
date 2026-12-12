@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-bg-download-forget"
+description = "Enables the bg_download_forget command without any pre-configured scope."
+commands.allow = ["bg_download_forget"]
+
+[[permission]]
+identifier = "deny-bg-download-forget"
+description = "Denies the bg_download_forget command without any pre-configured scope."
+commands.deny = ["bg_download_forget"]

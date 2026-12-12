@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Local AI Apps in 2026: Run AI on Your Own Hardware</title>
+<meta name="description" content="Best local AI apps 2026: GPT4All, Open WebUI, LM Studio, Locally Uncensored, Jan, and more compared. Only one generates text, images, and video.">
+<meta name="keywords" content="best local ai apps 2026, run ai locally, local llm apps, ollama frontend, best ai desktop app, local ai chat, local image generation, gpt4all alternative, open webui alternative, lm studio alternative, text-generation-webui, oobabooga, privacy ai">
+<meta property="og:title" content="Best Local AI Apps in 2026: Run AI on Your Own Hardware">
+<meta property="og:description" content="9 local AI apps compared. Only one generates text, images, AND video in one app. Full 2026 comparison with features, pros, and cons.">
+<meta property="og:url" content="https://locallyuncensored.com/blog/best-local-ai-apps-2026.html">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://locallyuncensored.com/blog/best-local-ai-apps-2026.html">
+<meta name="robots" content="index, follow">
+<!-- Privacy: No external fonts loaded. Using system fonts. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Best Local AI Apps in 2026: Run AI on Your Own Hardware","author":{"@type":"Person","name":"PurpleDoubleD"},"datePublished":"2026-03-30","dateModified":"2026-07-16","publisher":{"@type":"Organization","name":"Locally Uncensored"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best local AI app in 2026?","acceptedAnswer":{"@type":"Answer","text":"It depends on your needs. Locally Uncensored is best for all-in-one text, image, and video generation. Open WebUI is best for teams. LM Studio is best for model discovery. GPT4All is best for document chat. Kobold.cpp is best for creative writing."}},{"@type":"Question","name":"Can I run AI locally without internet?","acceptedAnswer":{"@type":"Answer","text":"Yes. All apps on this list run AI models entirely on your own hardware after initial model download. No internet connection is needed for inference, and no data leaves your machine."}},{"@type":"Question","name":"Which local AI app supports image generation?","acceptedAnswer":{"@type":"Answer","text":"Locally Uncensored is the only desktop app that offers full image and video generation via ComfyUI integration. Kobold.cpp has basic image generation via SD.cpp. Most other local AI apps focus exclusively on text chat."}},{"@type":"Question","name":"What hardware do I need to run local AI?","acceptedAnswer":{"@type":"Answer","text":"For text chat with 7B parameter models, 8GB RAM is sufficient. For image generation, a GPU with 6GB+ VRAM is recommended. For video generation, 12GB+ VRAM is ideal. All apps on this list support CPU-only inference as well, just slower."}},{"@type":"Question","name":"Are local AI apps free?","acceptedAnswer":{"@type":"Answer","text":"Locally Uncensored, Open WebUI, GPT4All, Kobold.cpp, and SillyTavern are completely free and open source. Jan.ai is free but AGPL licensed. LM Studio and Msty are proprietary with some features behind a paywall."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://locallyuncensored.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://locallyuncensored.com/blog/"},{"@type":"ListItem","position":3,"name":"Best Local AI Apps in 2026","item":"https://locallyuncensored.com/blog/best-local-ai-apps-2026.html"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/lu.css">
+<script defer src="/assets/lu.js"></script>
+  <script data-goatcounter="https://purple47.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<nav class="lu-nav">
+  <a class="lu-nav-brand" href="/" aria-label="Locally Uncensored">
+    <span class="lu-mono" data-mono="nav" data-size="40" aria-hidden="true"></span>
+    <span class="lu-nav-word">Locally <span class="accent">Uncensored</span></span>
+  </a>
+  <div class="lu-nav-links" id="lu-nav-links">
+    <a class="lu-nav-link" href="/">Home</a>
+    <a class="lu-nav-link" href="/pricing/">Pricing</a>
+    <a class="lu-nav-link" href="/blog/">Blog</a>
+    <a class="lu-nav-link" href="/guide/">Guide</a>
+    <a class="lu-nav-link" href="/remote-access/">Remote</a>
+  </div>
+  <div class="lu-nav-right">
+    <a class="lu-nav-icon" href="https://github.com/PurpleDoubleD/locally-uncensored" title="GitHub" aria-label="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.05-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.21.7.82.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5Z"/></svg><span class="lu-nav-badge">4200+&#8202;⭐</span></a>
+    <a class="lu-nav-icon discord" href="https://locallyuncensored.com/discord" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.45 3c-.2.36-.44.85-.6 1.23a18.3 18.3 0 0 0-5.7 0c-.16-.38-.4-.87-.6-1.23a19.7 19.7 0 0 0-4.87 1.37C.55 8.9-.32 13.3.11 17.63a19.9 19.9 0 0 0 6 3.03c.48-.66.9-1.36 1.27-2.1-.7-.26-1.36-.58-1.99-.96.17-.12.33-.25.49-.38a14.2 14.2 0 0 0 12.24 0c.16.13.32.26.49.38-.63.38-1.3.7-2 .96.37.74.8 1.44 1.27 2.1a19.8 19.8 0 0 0 6-3.03c.5-5.03-.85-9.39-3.55-13.26ZM8.02 15c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.95 2.42-2.15 2.42Zm7.96 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.2 0 2.17 1.09 2.15 2.43 0 1.33-.94 2.42-2.15 2.42Z"/></svg><span class="lu-nav-badge">1700+&#8202;<span style="font-size:0.715em">🟢</span></span></a>
+    <span class="lu-nav-sep"></span>
+    <div class="switch" id="theme-switch" role="button" aria-label="Toggle theme"></div>
+    <a class="he-cta" href="/pricing/" aria-label="LU Cloud plans and what they include"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>Cloud</a>
+    <a class="lu-nav-dl" href="https://github.com/PurpleDoubleD/locally-uncensored/releases/latest"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Download</a>
+    <button type="button" class="lu-nav-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+<article class="lu-doc">
+<h1>Best Local AI Apps in 2026</h1>
+<div class="meta">Published March 30, 2026 &middot; Updated July 16, 2026 &middot; 10 min read</div>
+
+<p>Running AI on your own hardware has gone from niche hobby to mainstream. In 2026, you can run large language models, generate images, and even create videos without sending a single byte to the cloud. Your data stays on your machine, you have zero API costs, and there is no censorship filter between you and your AI. If you want to learn more about the uncensored angle, read our guide on <a href="run-uncensored-ai-locally.html">how to run uncensored AI locally</a>.</p>
+
+<p>But which app should you use? The landscape has exploded with options. Here is our honest breakdown of the best local AI desktop apps in 2026, what each one does best, and which one fits your workflow. Completely new to this? Our <a href="how-to-run-ai-locally.html">5-minute beginner guide to running AI locally</a> covers setup without a command line, and if you are specifically replacing one app, see the <a href="lm-studio-alternatives.html">LM Studio alternatives comparison</a>.</p>
+
+<h2>Quick Comparison</h2>
+<table>
+<thead>
+<tr><th>App</th><th>LLM Chat</th><th>Image Gen</th><th>Video Gen</th><th>License</th><th>Framework</th></tr>
+</thead>
+<tbody>
+<tr><td class="hl">Locally Uncensored</td><td><span class="check">Yes</span></td><td><span class="check">Yes</span></td><td><span class="check">Yes</span></td><td>AGPL-3.0</td><td>Tauri</td></tr>
+<tr><td>Open WebUI</td><td><span class="check">Yes</span></td><td><span class="cross">No</span></td><td><span class="cross">No</span></td><td>MIT</td><td>Web (Svelte)</td></tr>
+<tr><td>LM Studio</td><td><span class="check">Yes</span></td><td><span class="cross">No</span></td><td><span class="cross">No</span></td><td>Proprietary</td><td>Electron</td></tr>
+<tr><td>GPT4All</td><td><span class="check">Yes</span></td><td><span class="cross">No</span></td><td><span class="cross">No</span></td><td>MIT</td><td>Qt/C++</td></tr>
+<tr><td>Jan.ai</td><td><span class="check">Yes</span></td><td><span class="cross">No</span></td><td><span class="cross">No</span></td><td>AGPL v3</td><td>Electron</td></tr>
+<tr><td>Kobold.cpp</td><td><span class="check">Yes</span></td><td><span class="check">Basic</span></td><td><span class="cross">No</span></td><td>AGPL v3</td><td>Web</td></tr>
+<tr><td>SillyTavern</td><td><span class="check">Yes</span></td><td><span class="check">Via ext.</span></td><td><span class="cross">No</span></td><td>AGPL v3</td><td>Web (Node)</td></tr>
+<tr><td>text-generation-webui</td><td><span class="check">Yes</span></td><td><span class="check">Yes</span></td><td><span class="cross">No</span></td><td>AGPL v3</td><td>Web (Gradio)</td></tr>
+<tr><td>Msty</td><td><span class="check">Yes</span></td><td><span class="cross">No</span></td><td><span class="cross">No</span></td><td>Proprietary</td><td>Electron</td></tr>
+</tbody>
+</table>
+
+<div class="app-card">
+<h3>1. Locally Uncensored: Best All-in-One Local AI App</h3>
+<span class="tag">LLM Chat</span><span class="tag">Image Gen</span><span class="tag">Video Gen</span><span class="tag">Coding Agent</span><span class="tag">MCP Tools</span><span class="tag">Vision</span><span class="tag">Personas</span><span class="tag">AGPL-3.0</span>
+<p style="margin-top:12px">A desktop app that combines LLM chat, image generation, and video generation (via a bundled ComfyUI) in a single native application: a plug-and-play local AI studio. The setup wizard auto-detects 12 local backends (Ollama, LM Studio, vLLM, and more) or installs one for you, and models download with one click. On top of chat you get a full Coding Agent, an Agent Mode with 28 tools and MCP, file upload with vision, thinking mode, granular permissions, voice, and remote access from your phone over LAN or an internet tunnel. Built with Tauri and React for a lightweight footprint.</p>
+<p><strong>Best for:</strong> Users who want text, image, and video AI plus a coding agent and tool integrations in one app.</p>
+<p><a href="https://github.com/PurpleDoubleD/locally-uncensored">GitHub</a> &middot; <a href="https://locallyuncensored.com/">Website</a></p>
+</div>
+
+<div class="app-card">
+<h3>2. Open WebUI: Best Browser-Based LLM Interface</h3>
+<span class="tag">LLM Chat</span><span class="tag">RAG</span><span class="tag">Multi-user</span><span class="tag">MIT</span>
+<p style="margin-top:12px">Open WebUI is the go-to web-based frontend for Ollama. It runs in your browser with a polished ChatGPT-like interface, supports RAG for document chat, and has multi-user support perfect for teams. Docker-based setup makes deployment straightforward.</p>
+<p><strong>Best for:</strong> Teams and self-hosters who want a web-based ChatGPT clone with multi-user support.</p>
+<p><a href="locally-uncensored-vs-open-webui.html">Full comparison: Locally Uncensored vs Open WebUI</a></p>
+</div>
+
+<div class="app-card">
+<h3>3. LM Studio: Best for Model Discovery</h3>
+<span class="tag">LLM Chat</span><span class="tag">Model Browser</span><span class="tag">API Server</span><span class="tag">Proprietary</span>
+<p style="margin-top:12px">LM Studio has the best model discovery and download experience. Browse HuggingFace models, see compatibility ratings for your hardware, and start chatting. Built-in API server makes it a convenient local inference backend. The downside: it is proprietary and closed-source.</p>
+<p><strong>Best for:</strong> Users who want the easiest model discovery and download experience.</p>
+<p><a href="locally-uncensored-vs-lm-studio.html">Full comparison: Locally Uncensored vs LM Studio</a></p>
+</div>
+
+<div class="app-card">
+<h3>4. GPT4All: Best for Document Chat (RAG)</h3>
+<span class="tag">LLM Chat</span><span class="tag">LocalDocs</span><span class="tag">MIT</span>
+<p style="margin-top:12px">GPT4All by Nomic AI stands out with its LocalDocs feature that lets you chat with your own files and documents using local embeddings. With 70K+ GitHub stars, it has the largest community among local AI apps. Solid choice if document-based AI is your primary use case.</p>
+<p><strong>Best for:</strong> Users who want to chat with their own documents and files locally.</p>
+<p><a href="locally-uncensored-vs-gpt4all.html">Full comparison: Locally Uncensored vs GPT4All</a></p>
+</div>
+
+<div class="app-card">
+<h3>5. Jan.ai: Best Chat UI for Local + Cloud</h3>
+<span class="tag">LLM Chat</span><span class="tag">Cloud APIs</span><span class="tag">Extensions</span><span class="tag">AGPL v3</span>
+<p style="margin-top:12px">Jan has one of the most polished chat interfaces and uniquely supports both local models and cloud APIs (OpenAI, Anthropic, Google) in the same app. The extension system adds flexibility. However, its Electron base makes it heavier than Tauri-based alternatives.</p>
+<p><strong>Best for:</strong> Users who want a clean interface for both local and cloud AI models.</p>
+<p><a href="locally-uncensored-vs-jan.html">Full comparison: Locally Uncensored vs Jan.ai</a></p>
+</div>
+
+<div class="app-card">
+<h3>6. Kobold.cpp: Best for Creative Writing</h3>
+<span class="tag">LLM Chat</span><span class="tag">Story Mode</span><span class="tag">Basic Image Gen</span><span class="tag">AGPL v3</span>
+<p style="margin-top:12px">If your focus is creative writing, roleplay, or interactive fiction, Kobold.cpp is hard to beat. It offers story mode, adventure mode, and the most granular text generation controls of any local AI app. Ships as a single executable with zero dependencies.</p>
+<p><strong>Best for:</strong> Writers, roleplayers, and anyone who needs fine-grained text generation control.</p>
+<p><a href="locally-uncensored-vs-koboldcpp.html">Full comparison: Locally Uncensored vs Kobold.cpp</a></p>
+</div>
+
+<div class="app-card">
+<h3>7. SillyTavern: Best for Character AI</h3>
+<span class="tag">LLM Chat</span><span class="tag">Characters</span><span class="tag">Image Gen</span><span class="tag">Extensions</span><span class="tag">AGPL v3</span>
+<p style="margin-top:12px">SillyTavern is the king of character-based AI chat. It supports character cards, lorebooks, world-building tools, and a massive extension ecosystem. Works as a frontend for multiple backends including Ollama, Kobold.cpp, and cloud APIs. Image generation is available via the Stable Diffusion / ComfyUI extension: similar to how Locally Uncensored treats it as a built-in flow.</p>
+<p><strong>Best for:</strong> Character AI enthusiasts who want deep customization and roleplay features.</p>
+<p><a href="locally-uncensored-vs-sillytavern.html">Full comparison: Locally Uncensored vs SillyTavern</a></p>
+</div>
+
+<div class="app-card">
+<h3>8. text-generation-webui (oobabooga): Best for Advanced Users</h3>
+<span class="tag">LLM Chat</span><span class="tag">Image Gen</span><span class="tag">Training</span><span class="tag">Extensions</span><span class="tag">AGPL v3</span>
+<p style="margin-top:12px">Also known as "oobabooga," text-generation-webui is the Swiss Army knife of local AI tools. It is a Gradio-based web UI that supports virtually every model format (GGUF, GPTQ, AWQ, EXL2, HQQ) and every inference backend (llama.cpp, ExLlamaV2, Transformers, AutoGPTQ). It also supports image generation via stable-diffusion-webui integration and has an extension system for LoRA training, multimodal input, and more. The tradeoff is complexity -- setup and configuration require more technical knowledge than any other app on this list.</p>
+<p><strong>Best for:</strong> Advanced users who want maximum flexibility, multi-backend support, and fine-tuning capabilities.</p>
+<p><a href="https://github.com/oobabooga/text-generation-webui">GitHub</a></p>
+</div>
+
+<div class="app-card">
+<h3>9. Msty: Best Multi-Provider Hub</h3>
+<span class="tag">LLM Chat</span><span class="tag">Knowledge Stacks</span><span class="tag">Multi-Provider</span><span class="tag">Proprietary</span>
+<p style="margin-top:12px">Msty connects to the most AI providers of any desktop app: Ollama, LM Studio, OpenAI, Anthropic, Google, Mistral, and more. Knowledge Stacks let you chat with documents, and side-by-side comparison helps evaluate models. The catch: it is proprietary with some features behind a paywall.</p>
+<p><strong>Best for:</strong> Power users who work across many AI providers and want one unified interface.</p>
+<p><a href="locally-uncensored-vs-msty.html">Full comparison: Locally Uncensored vs Msty</a></p>
+</div>
+
+<h2>How to Choose</h2>
+<ul>
+<li><strong>Want text + image + video generation?</strong> <a href="https://locallyuncensored.com/">Locally Uncensored</a> is currently the only app that does all three.</li>
+<li><strong>Want the most polished chat UI?</strong> Jan.ai or LM Studio.</li>
+<li><strong>Want to chat with your documents?</strong> GPT4All (LocalDocs) or Msty (Knowledge Stacks).</li>
+<li><strong>Want creative writing tools?</strong> Kobold.cpp or SillyTavern.</li>
+<li><strong>Want a web-based solution for your team?</strong> Open WebUI.</li>
+<li><strong>Care about open source?</strong> Locally Uncensored is AGPL-3.0 licensed. Open WebUI and GPT4All are MIT. Jan, Kobold.cpp, and SillyTavern are AGPL. LM Studio and Msty are proprietary.</li>
+</ul>
+
+<h2>The Bottom Line</h2>
+<p>The local AI space in 2026 is more competitive than ever. Every app on this list is good at what it does. The real question is what you need: if you just need a chat interface, you have plenty of options. But if you want the full creative AI experience with text, images, and video running entirely on your own hardware, the options narrow down significantly.</p>
+<p>If your shortlist is down to the two most popular names, LU Labs has an <a href="https://lu-labs.ai/blog/ollama-vs-lm-studio-vs-lu-labs?src=luc-b-best-local-ai-apps-2026" target="_blank" rel="noopener">Ollama vs LM Studio comparison</a>.</p>
+
+<div class="faq">
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is the best local AI app in 2026?</h3>
+<p>It depends on your needs. Locally Uncensored is best for all-in-one text, image, and video generation. Open WebUI is best for teams. LM Studio is best for model discovery. GPT4All is best for document chat. Kobold.cpp is best for creative writing.</p>
+
+<h3>Can I run AI locally without internet?</h3>
+<p>Yes. All apps on this list run AI models entirely on your own hardware after initial model download. No internet connection is needed for inference, and no data leaves your machine.</p>
+
+<h3>Which local AI app supports image generation?</h3>
+<p>Locally Uncensored is the only desktop app that offers full image and video generation via ComfyUI integration. Kobold.cpp has basic image generation via SD.cpp. Most other local AI apps focus exclusively on text chat.</p>
+
+<h3>What hardware do I need to run local AI?</h3>
+<p>For text chat with 7B parameter models, 8GB RAM is sufficient. For image generation, a GPU with 6GB+ VRAM is recommended. For video generation, 12GB+ VRAM is ideal. All apps on this list support CPU-only inference as well, just slower.</p>
+
+<h3>Are local AI apps free?</h3>
+<p>Locally Uncensored (AGPL-3.0), Open WebUI (MIT), GPT4All (MIT), Kobold.cpp (AGPL), and SillyTavern (AGPL) are completely free and open source. Jan.ai is free but AGPL licensed. LM Studio and Msty are proprietary with some features behind a paywall.</p>
+</div>
+
+<div class="cta">
+<h2>Try Locally Uncensored</h2>
+<p>Text, image, and video AI. One app. Your hardware. AGPL-3.0 licensed.</p>
+<a href="https://github.com/PurpleDoubleD/locally-uncensored" class="btn">View on GitHub</a>
+<p style="margin-top:18px;margin-bottom:0;color:#888">No GPU? LU Cloud runs in a browser, paid from credit packs that start at 15 EUR and need no subscription. <a href="/pricing/">See what it costs</a>.</p>
+</div>
+    <h2>More comparisons</h2>
+
+    <ul>
+      <li><a href="/alternatives/">Alternatives and comparisons</a>, every head to head on one page</li>
+      <li><a href="/vs/lm-studio/">Locally Uncensored vs LM Studio</a>, the most asked comparison</li>
+      <li><a href="/vs/ollama/">Locally Uncensored vs Ollama</a>, app against engine</li>
+      <li><a href="/guide/what-it-is/">What Locally Uncensored is</a>, what runs on your own machine and what runs on LU Cloud</li>
+    </ul>
+
+</article>
+<footer>
+  <div class="footer-row footer-meta"><span>&copy; 2026 &middot; Locally Uncensored &middot; AGPL-3.0</span></div>
+  <div class="footer-row footer-links">
+    <a href="https://locallyuncensored.com/blog/">Blog</a>
+    <a href="https://locallyuncensored.com/guide/">Guide</a>
+    <a href="https://locallyuncensored.com/pricing/">Pricing</a>
+    <a href="https://locallyuncensored.com/cloud/">LU Cloud</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-chat-online/">Uncensored AI chat online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-image-generator-online/">Image generator online</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-video-generator-online/">Video generator online</a>
+    <a href="https://locallyuncensored.com/unrestricted-ai/">Unrestricted AI</a>
+    <a href="https://locallyuncensored.com/uncensored-ai-coding-agent/">AI coding agent</a>
+    <a href="https://locallyuncensored.com/alternatives/">Alternatives</a>
+    <a href="https://locallyuncensored.com/is-locally-uncensored-safe/">Is it safe?</a>
+    <a href="https://locallyuncensored.com/remote-access/">Remote access</a>
+    <a href="https://locallyuncensored.com/discord" target="_blank" rel="noopener">Discord</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored">GitHub</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/discussions">Discussions</a>
+    <a href="https://github.com/PurpleDoubleD/locally-uncensored/issues">Issues</a>
+    <a href="https://reddit.com/user/GroundbreakingMall54">Reddit</a>
+    <a href="https://www.linkedin.com/in/david-drobnitza-locallyuncensored/" rel="me noopener" target="_blank">LinkedIn</a>
+    <a href="https://locallyuncensored.com/privacy/">Privacy</a>
+    <a href="https://locallyuncensored.com/terms/">Terms</a>
+    <a href="https://locallyuncensored.com/impressum/">Impressum</a>
+  </div>
+</footer>
+</body>
+</html>

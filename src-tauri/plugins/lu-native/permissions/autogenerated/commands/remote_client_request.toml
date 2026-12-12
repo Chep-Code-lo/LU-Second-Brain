@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-remote-client-request"
+description = "Enables the remote_client_request command without any pre-configured scope."
+commands.allow = ["remote_client_request"]
+
+[[permission]]
+identifier = "deny-remote-client-request"
+description = "Denies the remote_client_request command without any pre-configured scope."
+commands.deny = ["remote_client_request"]
